@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "D:\\fpgaproject\\filter\\filter_1_hls",
+    "arguments": [
+      "D:\\amd\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=D:\\amd\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=D:\\amd\\Vitis\\2024.2\\common\\technology\\autopilot",
+      "-fhlstoplevel=filter2d_accel",
+      "-c",
+      "D:\\fpgaproject\\filter\\filter_1_hls\\filter2d.cpp"
+    ],
+    "file": "D:\\fpgaproject\\filter\\filter_1_hls\\filter2d.cpp"
+  },
+  {
+    "directory": "D:\\fpgaproject\\filter\\filter_1_hls",
+    "arguments": [
+      "D:\\amd\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=D:\\amd\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=D:\\amd\\Vitis\\2024.2\\include",
+      "-c",
+      "D:\\fpgaproject\\filter\\filter_1_hls\\filter2d_test.cpp"
+    ],
+    "file": "D:\\fpgaproject\\filter\\filter_1_hls\\filter2d_test.cpp"
+  }
+]

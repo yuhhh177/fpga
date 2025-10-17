@@ -1,0 +1,171 @@
+
+
+================================================================
+== Vitis HLS Report for 'Filter2D'
+================================================================
+* Date:           Mon Oct 13 19:55:52 2025
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        filter_2_hls
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.299 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-------+-------+---------+
+    |  Latency (cycles) |  Latency (absolute) |    Interval   | Pipeline|
+    |   min   |   max   |    min   |    max   |  min  |  max  |   Type  |
+    +---------+---------+----------+----------+-------+-------+---------+
+    |    15899|    15899|  0.159 ms|  0.159 ms|  15899|  15899|       no|
+    +---------+---------+----------+----------+-------+-------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 5
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 7.26>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%p_loc45 = alloca i64 1"   --->   Operation 6 'alloca' 'p_loc45' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%p_loc44 = alloca i64 1"   --->   Operation 7 'alloca' 'p_loc44' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%p_loc43 = alloca i64 1"   --->   Operation 8 'alloca' 'p_loc43' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%p_loc42 = alloca i64 1"   --->   Operation 9 'alloca' 'p_loc42' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%p_loc41 = alloca i64 1"   --->   Operation 10 'alloca' 'p_loc41' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%p_loc40 = alloca i64 1"   --->   Operation 11 'alloca' 'p_loc40' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%p_loc39 = alloca i64 1"   --->   Operation 12 'alloca' 'p_loc39' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%p_loc38 = alloca i64 1"   --->   Operation 13 'alloca' 'p_loc38' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%p_loc = alloca i64 1"   --->   Operation 14 'alloca' 'p_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] ( I:3.63ns O:3.63ns )   --->   "%width_3 = read i32 @_ssdm_op_Read.ap_fifo.i32P0A, i32 %width"   --->   Operation 15 'read' 'width_3' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_1 : Operation 16 [1/1] ( I:3.63ns O:3.63ns )   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.i32P0A, i32 %width_c, i32 %width_3"   --->   Operation 16 'write' 'write_ln0' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_1 : Operation 17 [1/1] ( I:3.63ns O:3.63ns )   --->   "%height_3 = read i32 @_ssdm_op_Read.ap_fifo.i32P0A, i32 %height"   --->   Operation 17 'read' 'height_3' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_1 : Operation 18 [1/1] ( I:3.63ns O:3.63ns )   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.i32P0A, i32 %height_c, i32 %height_3"   --->   Operation 18 'write' 'write_ln0' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%fence_ln151 = fence void @_ssdm_op_Fence, i32 %width, i32 %width_c, i32 %height, i32 %height_c, i32 4294967295, i8 %coefs_stream" [filter2d.cpp:151]   --->   Operation 19 'fence' 'fence_ln151' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 20 [2/2] (0.00ns)   --->   "%call_ln0 = call void @Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1, i8 %coefs_stream, i8 %p_loc, i8 %p_loc38, i8 %p_loc39, i8 %p_loc40, i8 %p_loc41, i8 %p_loc42, i8 %p_loc43, i8 %p_loc44, i8 %p_loc45"   --->   Operation 20 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 3 <SV = 2> <Delay = 4.91>
+ST_3 : Operation 21 [1/2] (4.91ns)   --->   "%call_ln0 = call void @Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1, i8 %coefs_stream, i8 %p_loc, i8 %p_loc38, i8 %p_loc39, i8 %p_loc40, i8 %p_loc41, i8 %p_loc42, i8 %p_loc43, i8 %p_loc44, i8 %p_loc45"   --->   Operation 21 'call' 'call_ln0' <Predicate = true> <Delay = 4.91> <CoreType = "Generic">   --->   Generic Core
+
+State 4 <SV = 3> <Delay = 0.00>
+ST_4 : Operation 22 [1/1] (0.00ns)   --->   "%fence_ln0 = fence void @_ssdm_op_Fence, i8 %coefs_stream, i32 4294967295, i72 %window_stream, i8 %output_stream"   --->   Operation 22 'fence' 'fence_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 23 [1/1] (0.00ns)   --->   "%p_loc_load = load i8 %p_loc"   --->   Operation 23 'load' 'p_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 24 [1/1] (0.00ns)   --->   "%p_loc38_load = load i8 %p_loc38"   --->   Operation 24 'load' 'p_loc38_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 25 [1/1] (0.00ns)   --->   "%p_loc39_load = load i8 %p_loc39"   --->   Operation 25 'load' 'p_loc39_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 26 [1/1] (0.00ns)   --->   "%p_loc40_load = load i8 %p_loc40"   --->   Operation 26 'load' 'p_loc40_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 27 [1/1] (0.00ns)   --->   "%p_loc41_load = load i8 %p_loc41"   --->   Operation 27 'load' 'p_loc41_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 28 [1/1] (0.00ns)   --->   "%p_loc42_load = load i8 %p_loc42"   --->   Operation 28 'load' 'p_loc42_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 29 [1/1] (0.00ns)   --->   "%p_loc43_load = load i8 %p_loc43"   --->   Operation 29 'load' 'p_loc43_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 30 [1/1] (0.00ns)   --->   "%p_loc44_load = load i8 %p_loc44"   --->   Operation 30 'load' 'p_loc44_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 31 [1/1] (0.00ns)   --->   "%p_loc45_load = load i8 %p_loc45"   --->   Operation 31 'load' 'p_loc45_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 32 [1/1] (0.00ns)   --->   "%fence_ln160 = fence void @_ssdm_op_Fence, i32 %width, i32 %width_c, i32 %height, i32 %height_c, i8 %coefs_stream, i32 4294967295, i72 %window_stream, i8 %output_stream" [filter2d.cpp:160]   --->   Operation 32 'fence' 'fence_ln160' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 33 [2/2] (0.00ns)   --->   "%call_ln0 = call void @Filter2D_Pipeline_Loop1_Loop2, i72 %window_stream, i8 %p_loc38_load, i8 %p_loc45_load, i8 %p_loc39_load, i8 %p_loc41_load, i8 %p_loc42_load, i8 %p_loc40_load, i8 %p_loc44_load, i8 %p_loc43_load, i8 %p_loc_load, i8 %output_stream"   --->   Operation 33 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 5 <SV = 4> <Delay = 0.00>
+ST_5 : Operation 34 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %width, void @ap_fifo_str, i32 0, i32 0, void @p_str94, i32 0, i32 0, void @p_str95, void @p_str96, void @p_str97, i32 2, i32 2, i32 16, i32 16, void @p_str98, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 34 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 35 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %width_c, void @ap_fifo_str, i32 0, i32 0, void @p_str69, i32 0, i32 0, void @p_str70, void @p_str71, void @p_str72, i32 2, i32 2, i32 16, i32 16, void @p_str73, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 35 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %height, void @ap_fifo_str, i32 0, i32 0, void @p_str37, i32 0, i32 0, void @p_str38, void @p_str39, void @p_str40, i32 2, i32 2, i32 16, i32 16, void @p_str41, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 37 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %height_c, void @ap_fifo_str, i32 0, i32 0, void @p_str12, i32 0, i32 0, void @p_str13, void @p_str14, void @p_str15, i32 2, i32 2, i32 16, i32 16, void @p_str16, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 37 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 38 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %output_stream, void @empty_15, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 38 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 39 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i72 %window_stream, void @empty_15, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 39 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 40 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %coefs_stream, void @empty_15, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 40 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 41 [1/2] (0.00ns)   --->   "%call_ln0 = call void @Filter2D_Pipeline_Loop1_Loop2, i72 %window_stream, i8 %p_loc38_load, i8 %p_loc45_load, i8 %p_loc39_load, i8 %p_loc41_load, i8 %p_loc42_load, i8 %p_loc40_load, i8 %p_loc44_load, i8 %p_loc43_load, i8 %p_loc_load, i8 %output_stream"   --->   Operation 41 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_5 : Operation 42 [1/1] (0.00ns)   --->   "%ret_ln191 = ret" [filter2d.cpp:191]   --->   Operation 42 'ret' 'ret_ln191' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 7.268ns
+The critical path consists of the following:
+	fifo read operation ('width') on port 'width' [18]  (3.634 ns)
+	fifo write operation ('write_ln0') on port 'width_c' [20]  (3.634 ns)
+
+ <State 2>: 0.000ns
+The critical path consists of the following:
+
+ <State 3>: 4.911ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1' [29]  (4.911 ns)
+
+ <State 4>: 0.000ns
+The critical path consists of the following:
+
+ <State 5>: 0.000ns
+The critical path consists of the following:
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

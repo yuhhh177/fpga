@@ -1,0 +1,503 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_filter2d_accel_ir
+Args:            
+  - Callee:          'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_filter2d_accel_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Sequential '
+  - Direction:       read
+  - String:          ' of length '
+  - Length:          '3'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        scevgepseq
+  - ArrayName:       img_in
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_40_4
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:40:25'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      load
+    DebugLoc:        { File: filter2d.cpp, Line: 41, Column: 22 }
+  - OrigDirection:   read
+  - OrigID:          for.inc.load.8
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 24 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Sequential '
+  - Direction:       read
+  - String:          ' of length '
+  - Length:          '9'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        kernel6seq
+  - ArrayName:       kernel
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_39_3
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:39:24'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      load
+    DebugLoc:        { File: filter2d.cpp, Line: 41, Column: 51 }
+  - OrigDirection:   read
+  - OrigID:          for.inc.load.13
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: filter2d.cpp, Line: 35, Column: 19 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Sequential '
+  - Direction:       write
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        scevgep7seq
+  - ArrayName:       img_out
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_35_2
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:35:19'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      store
+    DebugLoc:        { File: filter2d.cpp, Line: 44, Column: 35 }
+  - OrigDirection:   write
+  - OrigID:          for.inc33.store.6
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            IncompatibleStride
+DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          Stride is incompatible
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+  - OrigDirection:   read
+  - OrigID:          scevgepseq
+  - ArrayName:       img_in
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_39_3
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:39:24'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            CouldNotAnalyzePattern
+DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 24 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          Could not analyze pattern
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 24 }
+  - OrigDirection:   read
+  - OrigID:          kernel6seq
+  - ArrayName:       kernel
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_35_2
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:35:19'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            IncompatibleStride
+DebugLoc:        { File: filter2d.cpp, Line: 35, Column: 19 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          Stride is incompatible
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 35, Column: 19 }
+  - OrigDirection:   write
+  - OrigID:          scevgep7seq
+  - ArrayName:       img_out
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_32_1
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:32:19'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: filter2d.cpp, Line: 35, Column: 19 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i32
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 35, Column: 19 }
+  - OrigDirection:   write
+  - OrigID:          scevgep7seq
+  - ArrayName:       img_out
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_35_2
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:35:19'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i32
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+  - OrigDirection:   read
+  - OrigID:          scevgepseq
+  - ArrayName:       img_in
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_40_4
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:40:25'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 24 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i32
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 24 }
+  - OrigDirection:   read
+  - OrigID:          kernel6seq
+  - ArrayName:       kernel
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_40_4
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:40:25'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_35_2
+  - String:          '> at '
+  - LoopLoc:         'filter2d.cpp:35:19'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 24 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_39_3
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_40_4
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_39_3
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:39:24'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          filter2d_accel
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_40_4
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:40:25'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          filter2d_accel
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_40_4
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:40:25'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          filter2d_accel
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_40_4
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:40:25'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          filter2d_accel
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            BurstConflict
+DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 24 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Could not burst due to multiple potential '
+  - Direction:       reads
+  - String:          ' to the same bundle in the same region.'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 24 }
+  - OrigDirection:   read
+  - OrigID:          seq1
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredVerboseSummary
+DebugLoc:        { File: filter2d.cpp, Line: 35, Column: 19 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       writes
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length and bit width '
+  - Width:           '32'
+  - String:          ' has been inferred.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        seq
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_35_2
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:35:19'
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredSummary
+DebugLoc:        { File: filter2d.cpp, Line: 35, Column: 19 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       writes
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length and bit width '
+  - Width:           '32'
+  - String:          ' in loop '''
+  - LoopName:        VITIS_LOOP_35_2
+  - String:          '''('
+  - LoopLoc:         'filter2d.cpp:35:19'
+  - String:          ')'
+  - String:          ' has been inferred on bundle '''
+  - BundleName:      gmem
+  - String:          '''.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredVerboseSummary
+DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of length '
+  - Length:          '3'
+  - String:          ' and bit width '
+  - Width:           '32'
+  - String:          ' has been inferred.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        seq3
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredSummary
+DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of length '
+  - Length:          '3'
+  - String:          ' and bit width '
+  - Width:           '32'
+  - String:          ' has been inferred on bundle '''
+  - BundleName:      gmem
+  - String:          '''.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredVerboseSummary
+DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of length '
+  - Length:          '3'
+  - String:          ' and bit width '
+  - Width:           '32'
+  - String:          ' has been inferred.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        seq4
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - Function:        'filter2d_accel(int*, int*, int*, int, int)'
+    DebugLoc:        { File: filter2d.cpp, Line: 24, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredSummary
+DebugLoc:        { File: filter2d.cpp, Line: 40, Column: 25 }
+Function:        _Z14filter2d_accelPiS_S_ii
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of length '
+  - Length:          '3'
+  - String:          ' and bit width '
+  - Width:           '32'
+  - String:          ' has been inferred on bundle '''
+  - BundleName:      gmem
+  - String:          '''.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+...

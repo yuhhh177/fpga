@@ -1,0 +1,73 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "1 2 4 3",
+    "file": "filter2d.cpp",
+    "fileloc": 197,
+    "instructions": 37,
+    "name": "filter2d_accel",
+    "total_instructions": 417
+  },
+  "1": {
+    "basicblocks": 7,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 16,
+    "instructions": 41,
+    "loads": {
+      "L": 1
+    },
+    "name": "ReadFromMem",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 41
+  },
+  "2": {
+    "basicblocks": 8,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 71,
+    "instructions": 122,
+    "loads": {
+      "G": 1,
+      "L": 3
+    },
+    "name": "Window2D",
+    "stores": {
+      "G": 1,
+      "L": 3
+    },
+    "total_instructions": 122
+  },
+  "3": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 46,
+    "instructions": 28,
+    "loads": {
+      "L": 1
+    },
+    "name": "WriteToMem",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 28
+  },
+  "4": {
+    "basicblocks": 23,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 134,
+    "instructions": 189,
+    "loads": {
+      "L": 2
+    },
+    "name": "Filter2D",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 189
+  }
+}

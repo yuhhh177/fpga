@@ -1,0 +1,1555 @@
+Execute     source -notrace -encoding utf-8 D:/amd/Vitis/2024.2/tps/tcl/tcl8.6/clock.tcl 
+Execute       source -encoding utf-8 D:/amd/Vitis/2024.2/tps/tcl/tcl8/8.5/msgcat-1.6.1.tm 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/amazon-s3/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/asn/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/base32/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/base64/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/bee/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/bench/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/bibtex/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/cache/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/cmdline/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/comm/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/control/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/counter/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/crc/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/csv/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/dns/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/docstrip/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/doctools/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/exif/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/fileutil/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ftp/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ftpd/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/fumagic/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/grammar_fa/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/grammar_me/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/grammar_peg/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/html/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/htmlparse/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/http/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ident/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/inifile/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/interp/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/irc/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/javascript/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/jpeg/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/json/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ldap/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/log/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/map/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/mapproj/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/math/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/md4/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/md5/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/md5crypt/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/mime/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/multiplexer/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ncgi/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/nmea/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/nns/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/nntp/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ntp/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/otp/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/page/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/pluginmgr/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/png/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/pop3/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/pop3d/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/profiler/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/rcs/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/report/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ripemd/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/sasl/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/sha1/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/simulation/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/smtpd/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/snit/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/soundex/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/stooop/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/stringprep/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/struct/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/tar/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/term/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/textutil/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/tie/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/tiff/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/transfer/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/treeql/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/try/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/uev/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/units/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/uri/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/uuid/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/wip/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/yaml/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tk8.6/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcl8.6/http1.0/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcl8.6/opt0.4/pkgIndex.tcl 
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcl8.6/pkgs/win/thread2.8.7/pkgIndex.tcl 
+Command       ap_source done; 0.166 sec.
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/amazon-s3/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/asn/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/base32/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/base64/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/bee/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/bench/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/bibtex/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/cache/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/cmdline/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/comm/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/control/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/counter/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/crc/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/csv/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/dns/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/docstrip/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/doctools/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/exif/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/fileutil/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ftp/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ftpd/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/fumagic/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/grammar_fa/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/grammar_me/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/grammar_peg/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/html/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/htmlparse/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/http/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ident/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/inifile/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/interp/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/irc/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/javascript/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/jpeg/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/json/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ldap/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/log/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/map/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/mapproj/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/math/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/md4/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/md5/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/md5crypt/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/mime/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/multiplexer/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ncgi/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/nmea/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/nns/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/nntp/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ntp/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/otp/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/page/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/pluginmgr/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/png/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/pop3/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/pop3d/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/profiler/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/rcs/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/report/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/ripemd/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/sasl/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/sha1/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/simulation/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/smtpd/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/snit/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/soundex/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/stooop/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/stringprep/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/struct/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/tar/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/term/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/textutil/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/tie/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/tiff/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/transfer/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/treeql/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/try/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/uev/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/units/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/uri/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/uuid/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/wip/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/yaml/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tk8.6/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcl8.6/http1.0/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcl8.6/opt0.4/pkgIndex.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcl8.6/pkgs/win/thread2.8.7/pkgIndex.tcl 
+Command     ap_source done; 0.334 sec.
+INFO-FLOW: Workspace D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls opened at Mon Oct 13 19:55:28 +0800 2025
+Execute     send_msg_by_id INFO @200-1505@%s%s default  vivado 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Command   open_solution done; 0.368 sec.
+Execute   apply_ini D:/fpgaproject/filter/filter_2_hls/hls_config.cfg 
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=filter2d.cpp' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(8) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=filter2d.cpp' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(8)
+Execute     add_files D:/fpgaproject/filter/filter_2_hls/filter2d.cpp 
+INFO: [HLS 200-10] Adding design file 'D:/fpgaproject/filter/filter_2_hls/filter2d.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.file=filter2d.h' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(9) 
+INFO: [HLS 200-1465] Applying ini 'syn.file=filter2d.h' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(9)
+Execute     add_files D:/fpgaproject/filter/filter_2_hls/filter2d.h 
+INFO: [HLS 200-10] Adding design file 'D:/fpgaproject/filter/filter_2_hls/filter2d.h' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'tb.file=filter2d_test.cpp' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(10) 
+INFO: [HLS 200-1465] Applying ini 'tb.file=filter2d_test.cpp' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(10)
+Execute     add_files -tb D:/fpgaproject/filter/filter_2_hls/filter2d_test.cpp 
+INFO: [HLS 200-10] Adding test bench file 'D:/fpgaproject/filter/filter_2_hls/filter2d_test.cpp' to the project
+Execute     send_msg_by_id INFO @200-1465@%s 'syn.top=filter2d_accel' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(7) 
+INFO: [HLS 200-1465] Applying ini 'syn.top=filter2d_accel' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(7)
+Execute     set_top filter2d_accel 
+Execute     send_msg_by_id INFO @200-1465@%s 'flow_target=vivado' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(4) 
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(4)
+Execute     send_msg_by_id INFO @200-1505@%s%s  vivado 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Execute     send_msg_by_id INFO @200-1465@%s 'part=xc7z020clg400-1' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(1) 
+INFO: [HLS 200-1465] Applying ini 'part=xc7z020clg400-1' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(1)
+Execute     set_part xc7z020clg400-1 
+Execute       create_platform xc7z020clg400-1 -board  
+DBG:HLSDevice: Trying to load device library: D:/amd/Vitis/2024.2\lib\win64.o\xv_hlsvwrap.dll
+DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: D:/amd/Vivado/2024.2/data/parts/arch.xml
+DBG:HLSDevice: init success
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+Command       create_platform done; 4.859 sec.
+Execute       source D:/amd/Vitis/2024.2/common/technology/xilinx/common/xilinx.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/plb46.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/axi4.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/saxilite.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/ip/util.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/ip/xfft.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/ip/xfir.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/DSP48/dsp48.gen 
+Execute       ap_part_info -name xc7z020-clg400-1 -data info 
+Execute       config_compile -quiet -complex-mul-dsp=0 
+Command     set_part done; 5.014 sec.
+Execute     send_msg_by_id INFO @200-1465@%s 'package.output.format=ip_catalog' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(5) 
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from D:/fpgaproject/filter/filter_2_hls/hls_config.cfg(5)
+Execute     config_export -format=ip_catalog 
+Command   apply_ini done; 5.059 sec.
+Execute   apply_ini D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/config.cmdline 
+Execute   ::AP::init_summary_file csynth 
+Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
+Execute   csynth_design 
+INFO-FLOW: Running SLX 'csynth' proc: ::SLX::run_csynth
+Execute     elaborate -effort=medium -skip_syncheck=0 -keep_printf=0 -skip_cdt=0 -skip_transform=0 -ng=0 -g=0 -opt_fp=0 -from_csynth_design=1 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 4 seconds. CPU system time: 4 seconds. Elapsed time: 6.67 seconds; current allocated memory: 621.039 MB.
+Execute       set_directive_top filter2d_accel -name=filter2d_accel 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/yaml/huddle.tcl 
+Execute       source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/yaml/json2huddle.tcl 
+INFO: [HLS 200-10] Analyzing design file 'filter2d.cpp' ... 
+INFO-FLOW: Compiling one TU...
+INFO-FLOW: Handling filter2d.cpp as C++
+Execute       ap_part_info -name xc7z020-clg400-1 -data info 
+INFO-FLOW: Running: GCC PP 39
+INFO-FLOW: Source preprocessing
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/clang filter2d.cpp -foptimization-record-file=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.cpp.clang.diag.yml -mllvm -pass-remarks-missed=reflow|pasta|unroll|inline -mllvm -pass-remarks=reflow|pasta|unroll|inline -fno-limit-debug-info --sysroot D:/amd/Vitis/2024.2/tps/mingw/8.3.0/win64.o/nt -fhls -fno-exceptions -insert-hls-directive=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/all.directive.json -E -fno-math-errno -c -emit-llvm -mllvm -disable-llvm-optzns -Werror=implicit-function-declaration -Werror=implicit-hls-streams -Werror=return-type -Wpragmas -Wunused-parameter -Wdump-hls-pragmas -Wno-error=dump-hls-pragmas -hls-clock-period=10 -fno-threadsafe-statics -fno-use-cxa-atexit -std=gnu++14 -target fpga64-xilinx-mingw32 -fno-threadsafe-statics -fno-use-cxa-atexit -D__VITIS_HLS__ -DAESL_SYN -D__SYNTHESIS__ -D__HLS_SYN__ -I D:/amd/Vitis/2024.2/common/technology/autopilot -I D:/amd/Vitis/2024.2/common/technology/autopilot/ap_sysc -include etc/autopilot_ssdm_op.h -D__DSP48E1__ -I /usr/include/x86_64-linux-gnu -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp {-hls-platform-db-name=D:/amd/Vitis/2024.2\common/technology\xilinx/common/platform.db} -hls-platform-name=zynq_slow -device-resource-info=BRAM_280.000000_DSP_220.000000_FF_106400.000000_LUT_53200.000000_SLICE_13300.000000_URAM_0.000000 -device-name-info=xc7z020clg400-1 > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.cpp.clang.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.cpp.clang.err.log
+INFO-FLOW: Done: GCC PP 39 time: 0.6 seconds per iteration
+INFO-FLOW: Source syntax check for synthesis
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/clang -foptimization-record-file=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/clang.diag.yml -mllvm -pass-remarks-missed=reflow|pasta|unroll|inline -mllvm -pass-remarks=reflow|pasta|unroll|inline -fsyntax-only -fhls -target fpga64-xilinx-linux-gnu D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp {-hls-platform-db-name=D:/amd/Vitis/2024.2\common/technology\xilinx/common/platform.db} -hls-platform-name=zynq_slow -device-resource-info=BRAM_280.000000_DSP_220.000000_FF_106400.000000_LUT_53200.000000_SLICE_13300.000000_URAM_0.000000 -device-name-info=xc7z020clg400-1 > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/clang.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/clang.err.log
+Execute       clang_tidy xilinx-systemc-detector -desc systemc-detector D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp std=gnu++14 -target fpga  -directive=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/.systemc_flag 
+INFO-FLOW: exec D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/clang-tidy -header-filter=.* --checks=-*,xilinx-systemc-detector -import-directive=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/.systemc_flag -fix-errors D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp -- -std=gnu++14 -target fpga -fhls -ferror-limit=0
+Command       clang_tidy done; 0.255 sec.
+INFO-FLOW: Running: clang-tidy CDT preprocess 39
+Execute       clang_tidy xilinx-directive2pragma -desc directive2pragma D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp std=gnu++14 -target fpga  -directive=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/all.directive.json 
+INFO-FLOW: exec D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/clang-tidy -header-filter=.* --checks=-*,xilinx-directive2pragma -import-directive=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/all.directive.json -fix-errors D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp -- -std=gnu++14 -target fpga -fhls -ferror-limit=0
+Command       clang_tidy done; 0.409 sec.
+INFO-FLOW: Done: clang-tidy CDT preprocess 39 time: 0.4 seconds per iteration
+INFO-FLOW: Calling xilinx-label-all-loops ... 
+INFO-FLOW: Calling xilinx-aggregate-on-hls-vector ... 
+Execute       clang_tidy -errorcheck -desc loop-label xilinx-label-all-loops,xilinx-aggregate-on-hls-vector,,xilinx-warn-mayneed-no-ctor-attribute D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp std=gnu++14 -target fpga  
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/clang-tidy -export-fixes=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp.clang-tidy.loop-label.diag.yml -header-filter=.* --checks=-*,xilinx-label-all-loops,xilinx-aggregate-on-hls-vector,,xilinx-warn-mayneed-no-ctor-attribute -fix-errors D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp -- -std=gnu++14 -target fpga -fhls -ferror-limit=0 > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp.clang-tidy.loop-label.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp.clang-tidy.loop-label.err.log
+Execute         source D:/amd/Vitis/2024.2/tps/tcl/tcllib1.11.1/yaml/yaml.tcl 
+Command       clang_tidy done; 0.485 sec.
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/xilinx-dataflow-lawyer -export-fixes=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp.xilinx-dataflow-lawyer.diag.yml D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp -- -std=gnu++14 -target fpga -fhls -ferror-limit=0 -fstrict-dataflow > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp.xilinx-dataflow-lawyer.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp.xilinx-dataflow-lawyer.err.log
+Execute       ap_part_info -name xc7z020-clg400-1 -data info 
+INFO-FLOW: compiling source code to llvm bc
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/clang -foptimization-record-file=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp.clang.diag.yml -mllvm -pass-remarks-missed=reflow|pasta|unroll|inline -mllvm -pass-remarks=reflow|pasta|unroll|inline -fno-limit-debug-info -fhls -flto -fno-exceptions -Wno-error=c++11-narrowing -hls-emit-hint-scope D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp -fno-math-errno -c -emit-llvm -mllvm -disable-llvm-optzns -Werror=implicit-function-declaration -Werror=implicit-hls-streams -Werror=return-type -Wpragmas -Wunused-parameter -Wdump-hls-pragmas -Wno-error=dump-hls-pragmas -hls-clock-period=10 -fno-threadsafe-statics -fno-use-cxa-atexit -std=gnu++14 -target fpga64-xilinx-linux-gnu -D__VITIS_HLS__ -DAESL_SYN -D__SYNTHESIS__ -D__HLS_SYN__ -I D:/amd/Vitis/2024.2/common/technology/autopilot -I D:/amd/Vitis/2024.2/common/technology/autopilot/ap_sysc -include etc/autopilot_ssdm_op.h -D__DSP48E1__ -g -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.bc {-hls-platform-db-name=D:/amd/Vitis/2024.2\common/technology\xilinx/common/platform.db} -hls-platform-name=zynq_slow -device-resource-info=BRAM_280.000000_DSP_220.000000_FF_106400.000000_LUT_53200.000000_SLICE_13300.000000_URAM_0.000000 -device-name-info=xc7z020clg400-1 > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp.clang.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp.clang.err.log
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.541 seconds; current allocated memory: 623.758 MB.
+INFO-FLOW: Linking Debug ...
+INFO-FLOW: Linking dut bc code.
+Execute       run_link_or_opt -out D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.0.bc -args  "D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.g.bc"  
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/llvm-link D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.g.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.0.bc > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.0.bc.llvm-link.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.0.bc.llvm-link.err.log
+Execute       run_link_or_opt -opt -out D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.1.lower.bc -args D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.0.bc -reflow-lower-math-intrinsics 
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/opt -pass-remarks-missed=reflow|pasta|unroll|inline -pass-remarks=reflow|pasta|unroll|inline -pass-remarks-output=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.1.lower.bc.opt.diag.yml D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.0.bc -reflow-lower-math-intrinsics -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.1.lower.bc > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.1.lower.bc.opt.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.1.lower.bc.opt.err.log
+INFO-FLOW: Running: gen_design_size_report post-opt
+INFO-FLOW: Done: gen_design_size_report post-opt time: 0 seconds per iteration
+INFO-FLOW: Linking math bc lib
+Execute       run_link_or_opt -out D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.2.m1.bc -args D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.1.lower.bc -only-needed D:/amd/Vitis/2024.2/win64/lib/libhlsm_39.bc D:/amd/Vitis/2024.2/win64/lib/libhlsmc++_39.bc 
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/llvm-link D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.1.lower.bc -only-needed D:/amd/Vitis/2024.2/win64/lib/libhlsm_39.bc D:/amd/Vitis/2024.2/win64/lib/libhlsmc++_39.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.2.m1.bc > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.2.m1.bc.llvm-link.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.2.m1.bc.llvm-link.err.log
+Command       run_link_or_opt done; 1.701 sec.
+Execute       run_link_or_opt -opt -out D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.3.fpc.bc -args D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.2.m1.bc -reflow-globaldce -hls-top-function-name=filter2d_accel -reflow-float-conversion 
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/opt -pass-remarks-missed=reflow|pasta|unroll|inline -pass-remarks=reflow|pasta|unroll|inline -pass-remarks-output=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.3.fpc.bc.opt.diag.yml D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.2.m1.bc -reflow-globaldce -hls-top-function-name=filter2d_accel -reflow-float-conversion -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.3.fpc.bc > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.3.fpc.bc.opt.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.3.fpc.bc.opt.err.log
+INFO-FLOW: Running: gen_design_size_report post-opt
+INFO-FLOW: Done: gen_design_size_report post-opt time: 0 seconds per iteration
+Command       run_link_or_opt done; 0.794 sec.
+Execute       run_link_or_opt -out D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.4.m2.bc -args D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.3.fpc.bc -only-needed D:/amd/Vitis/2024.2/win64/lib/libfloatconversion_39.bc 
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/llvm-link D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.3.fpc.bc -only-needed D:/amd/Vitis/2024.2/win64/lib/libfloatconversion_39.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.4.m2.bc > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.4.m2.bc.llvm-link.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.4.m2.bc.llvm-link.err.log
+Execute       run_link_or_opt -opt -out D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.5.gdce.bc -args D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.4.m2.bc -reflow-globaldce -hls-top-function-name=filter2d_accel 
+INFO-FLOW: run_clang exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/opt -pass-remarks-missed=reflow|pasta|unroll|inline -pass-remarks=reflow|pasta|unroll|inline -pass-remarks-output=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.5.gdce.bc.opt.diag.yml D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.4.m2.bc -reflow-globaldce -hls-top-function-name=filter2d_accel -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.5.gdce.bc > D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.5.gdce.bc.opt.out.log 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.5.gdce.bc.opt.err.log
+INFO-FLOW: Running: gen_design_size_report post-opt
+INFO-FLOW: Done: gen_design_size_report post-opt time: 0 seconds per iteration
+Execute       send_msg_by_id INFO @200-777@%s Vivado 
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+Execute       is_m_axi_addr64 
+INFO-FLOW: Doing LTO.
+INFO-FLOW: run_clang (background poll_ms 5000) exec: D:/amd/Vitis/2024.2/win64/tools/clang-3.9-csynth/bin/clang -foptimization-record-file=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.0.bc.clang.reflow.diag.yml -mllvm -pass-remarks-missed=reflow|pasta|unroll|inline -mllvm -pass-remarks=reflow|pasta|unroll|inline -fhls -mllvm -hls-top-function-name=filter2d_accel -mllvm -hls-db-dir -mllvm D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -emit-llvm -c -target fpga64-xilinx-none -mllvm -xcl-xmlinfo=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/kernel.internal.xml -mllvm -top-io-mapping-info=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/top-io-fe.xml -mllvm -hls-bitcode-version=3.1 -mllvm -reflow-enable-slave-interface-default-setting=true -mllvm -gen-kernel-xml=false -mllvm -default-maxi-offset=slave -mllvm -maxi-latency=0 -mllvm -hls-maxi-data-size-in-bits=8 -mllvm -hls-maxi-max-data-size-in-bits=1024 -mllvm -hls-max-widen-size-in-bits=0 -mllvm -xcl-kernel-max-mem-ports=0 -mllvm -maxi-read-trans=16 -mllvm -maxi-write-trans=16 -mllvm -maxi-read-burst-len=16 -mllvm -maxi-write-burst-len=16 -mllvm -reflow-enable-saxi-64bits=0 -mllvm -reflow-basic-block-instr-threshold=200000 -mllvm -reflow-auto-pipeline-threshold=64 -mllvm -reflow-enable-maxi-auto-id-channel=0 -mllvm -reflow-bdd-simplify-threshold=1048576 -mllvm -reflow-fanout-threshold=16 -mllvm -reflow-complete-threshold=4 -mllvm -reflow-array-promotion-threshold=64 -mllvm -assume-maxi-align=1 -mllvm -reflow-enable-dataflow-strict-mode-checking=1 -ftime-report -mllvm -time-passes -mllvm -reflow-auto-array-partition-mode=default -mllvm -reflow-enable-auto-small-array-partition=true -mllvm -reflow-enable-auto-array-promotion=true -mllvm -reflow-enable-auto-array-partition-for-flatten=true -mllvm -reflow-enable-auto-parallel-performance-driven=true -mllvm -reflow-enable-partition-for-automation=true -mllvm -reflow-aggregate-bitwidth-threshold=4096 -mllvm -reflow-reserved-saxilite-registers=0 -mllvm -enable-reflow-auto-loop-pipeline -mllvm -reflow-max-unroll-threshold=409600 -mllvm -auto-unroll-tripcount-threshold=0 -mllvm -reflow-assume-no-address-wrap=true -mllvm -reflow-enable-occurrence-inference=true -mllvm -reflow-emit-hint-scope=true -mllvm -reflow-enable-codegen-with-if=true -mllvm -reflow-enable-dataflow-canon=true -mllvm -reflow-enable-dataflow-canon2=true -mllvm -hls -mllvm -disable-inlined-alloca-merging=true -mllvm -default-clock-period=10 -mllvm -use_read_first_ram_in_loop=1 -mllvm -default-clock-uncertainty=2.7 -x ir D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.5.gdce.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.lto.bc {-hls-platform-db-name=D:/amd/Vitis/2024.2\common/technology\xilinx/common/platform.db} -hls-platform-name=zynq_slow -device-resource-info=BRAM_280.000000_DSP_220.000000_FF_106400.000000_LUT_53200.000000_SLICE_13300.000000_URAM_0.000000 -device-name-info=xc7z020clg400-1 2> D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.ld.0.bc.clang.reflow.err.log bg_poll_cmd: ::AP::poll_clang_39_closed_source
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 436 Compile/Link D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 436 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 391 Unroll/Inline (step 1) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 391 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 242 Unroll/Inline (step 2) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 242 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 232 Unroll/Inline (step 3) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 232 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 232 Unroll/Inline (step 4) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 232 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 270 Array/Struct (step 1) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 270 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 262 Array/Struct (step 2) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 262 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 264 Array/Struct (step 3) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 264 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 336 Array/Struct (step 4) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 336 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 360 Array/Struct (step 5) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 360 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 360 Performance (step 1) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 360 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 341 Performance (step 2) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 341 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 341 Performance (step 3) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 341 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 341 Performance (step 4) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 341 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 352 HW Transforms (step 1) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 352 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+Execute       send_msg_by_id INFO @200-1995@%s%s%s 417 HW Transforms (step 2) D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt 
+INFO: [HLS 200-1995] There were 417 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth_design_size.rpt
+INFO: [HLS 214-291] Loop 'Loop3' is marked as complete unroll implied by the pipeline pragma (filter2d.cpp:174:20)
+INFO: [HLS 214-291] Loop 'Loop4' is marked as complete unroll implied by the pipeline pragma (filter2d.cpp:178:24)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_105_1' is marked as complete unroll implied by the pipeline pragma (filter2d.cpp:105:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_106_2' is marked as complete unroll implied by the pipeline pragma (filter2d.cpp:106:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_113_3' is marked as complete unroll implied by the pipeline pragma (filter2d.cpp:113:27)
+WARNING: [HLS 214-398] Updating loop lower bound from 0 to 126 for loop 'Loop2' (filter2d.cpp:165:16) in function 'Filter2D'. (filter2d.cpp:141:0)
+WARNING: [HLS 214-398] Updating loop lower bound from 0 to 126 for loop 'Loop1' (filter2d.cpp:160:12) in function 'Filter2D'. (filter2d.cpp:141:0)
+INFO: [HLS 214-186] Unrolling loop 'Loop3' (filter2d.cpp:174:20) in function 'Filter2D' completely with a factor of 3 (filter2d.cpp:141:0)
+INFO: [HLS 214-186] Unrolling loop 'Loop4' (filter2d.cpp:178:24) in function 'Filter2D' completely with a factor of 3 (filter2d.cpp:141:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_105_1' (filter2d.cpp:105:27) in function 'Window2D' completely with a factor of 3 (filter2d.cpp:76:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_106_2' (filter2d.cpp:106:31) in function 'Window2D' completely with a factor of 2 (filter2d.cpp:76:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_113_3' (filter2d.cpp:113:27) in function 'Window2D' completely with a factor of 2 (filter2d.cpp:76:0)
+INFO: [HLS 214-178] Inlining function 'void hls::print<int>(char const*, int)' into 'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)' (filter2d.cpp:52:0)
+INFO: [HLS 214-178] Inlining function 'void hls::print<unsigned char>(char const*, unsigned char)' into 'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)' (filter2d.cpp:52:0)
+INFO: [HLS 214-248] Applying array_partition to 'LineBuffer': Complete partitioning on dimension 1. (filter2d.cpp:78:8)
+INFO: [HLS 214-248] Applying array_partition to 'coeffs': Complete partitioning on dimension 1. Complete partitioning on dimension 2. (filter2d.cpp:146:10)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'window_stream' with compact=bit mode in 72-bits (filter2d.cpp:219:27)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< write_image> at filter2d.cpp:60:18 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< read_coefs> at filter2d.cpp:29:17 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< read_image> at filter2d.cpp:39:17 
+INFO: [HLS 214-115] Multiple burst reads of variable length and bit width 8 in loop 'read_image'(filter2d.cpp:39:17) has been inferred on bundle 'msrc'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (filter2d.cpp:39:17)
+INFO-FLOW: DBG:PUTS: copy_raw_kernel_xml ap_link_39: kernel.xml not generated: D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/kernel.internal.xml
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 8.519 seconds; current allocated memory: 626.668 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.006 seconds; current allocated memory: 626.668 MB.
+Execute       opt_and_import_c a -opt_level=2 -skip_syncheck=0 -ng=0 -keep_printf=0 
+Execute         cleanup_all_models 
+INFO: [HLS 200-10] Starting code transformations ...
+INFO-FLOW: Running Standard Transforms...
+Execute         transform -hls -share-std-xform -demangle-name -inline-byval-memcpy -always-inline -promote-dbg-pointer -interface-preproc -mem2reg -scalarrepl -mem2reg -keep-read-access -instcombine -dce -promote-dbg-pointer -bitop-raise -loop-simplify -indvarspre -indvars -loop-simplify -constprop -instcombine -simplifycfg -indvars -simplifycfg -dce -globaldce -basicaa -simplifycfg -mem2reg -globalopt -global-constprop -deadargelim -instcombine -simplifycfg -scalarrepl -instcombine -reassociate -licm -simplifycfg -loop-simplify -indvars -instcombine -simplifycfg -mem2reg -loop-simplify -indvars -instcombine -gvn -gvn -instcombine -adce -break-crit-edges -simplifycfg -loop-delete -global-array-opt -dce -dse -adce -find-syn-modules -top filter2d_accel -deadargelim -mem2reg -instcombine -dce -presyn-prepare -interface-preproc -syn-check -check-rec-only -find-region -simplifycfg -func-extr -function-inline -globaldce -mem2reg -instcombine -dce -gvn -globaldce -adce -adse -constprop -instcombine -bit-constprop -instcombine -dce -simplifycfg -bitop-raise -simplifycfg -dce -loop-delete -reassociate -globalopt -global-privatize -mem2reg -dce -global-constprop -pointer-simplify -constprop -dce -promote-dbg-pointer -norm-name D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.0.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.1.bc -f -phase std-opt 
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.042 seconds; current allocated memory: 632.223 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO-FLOW: Checking Synthesizability 1/2..
+Execute         transform -hls -syn-check -check-rec-only -scalarrepl -norm-name -dce -mem2reg -instcombine -directive-preproc -mem2reg -dse -dce -dce -pag -array-normalize -instcombine -dce -array-seg-normalize -instcombine -dce -data-pack -instcombine -dce -inst-simplify -array-flatten -instcombine -dce -array-burst -dce -deadargelim -promote-global-argument -simplifycfg -mem2reg -globaldce -dce -deadargelim -dce -instcombine -function-inline -globaldce -dce -doublePtrSimplify -doublePtrElim -dce -doublePtrSimplify -promote-dbg-pointer -dce -scalarrepl -dse -adse -instcombine -ptrLegalization -simplifycfg -dce -instcombine -pointer-simplify -ptrArgReplace -dce -instcombine -resolve-double-ptr -scalarrepl -norm-name -dce -mem2reg -instcombine -ptrLegalization -simplifycfg -deadargelim -instcombine -dce -inst-simplify -directive-preproc -mem2reg -dse -dce -globaldce D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.1.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.2.prechk.bc -f 
+INFO-FLOW: Checking Synthesizability 2/2..
+Execute         transform -syn-check D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.2.prechk.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.2.bc -f -phase syn-check 
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 635.168 MB.
+INFO-FLOW: Compiler optimizing ...
+INFO-FLOW: Share syncheck's 1.bc for syn flow: copy D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.g.1.bc to D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.o.1.bc
+INFO-FLOW: Presyn 1...
+Execute         transform -hls -tmp D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -interface-port-rename -directive-preproc -mem2reg -dse -dce -scalarrepl -norm-name -deadargelim -dce -hls-dead-arg-elim -deadargelim -mem2reg -instcombine -dce -simplifycfg -dce -resource-proc -clib-intrinsic-prepare -dce -func-buffer -dce -pag -array-normalize -func-legal -instcombine -gvn -constprop -dce -simplifycfg -mem2reg -globaldce -resolve-double-ptr -dce -deadargelim -dce -instcombine -ptrArgReplace -mem2reg -dce -array-seg-normalize -deadargelim -instcombine -dce -directive-preproc -mem2reg -dse -dce -pointer-simplify -dce -port-alignment -dce -interface-preproc -data-pack -instcombine -dce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -gvn -gvn -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -adse -adce -loop-simplify -indvars -instcombine -gvn -loop-simplify -mem2reg -dce -find-region -instcombine -inst-simplify -interface-preproc -cfgopt -instcombine -indvars -loop-simplify -loop-bound -constprop -instcombine -simplifycfg -indvars -simplifycfg -dce -globaldce -clean-region -attach-range -gvn -inst-simplify -constprop -simplifycfg -dce -pointer-simplify -dce -globalopt -constprop -dce -ptrArgReplace -mem2reg -simplifycfg -dce -instcombine -dce -array-transform-check -array-reshape -instcombine -simplifycfg -dce -ptrArgReplace -deadargelim -mem2reg -instcombine -simplifycfg -dce -indvars -loop-simplify -loop-bound -constprop -instcombine -simplifycfg -indvars -simplifycfg -dce -globaldce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -duplicate-dataflow-processes -globaldce -instcombine -array-partition -prepare-dynamic-array-partition -instcombine -simplifycfg -dce -ptrArgReplace -global-constprop -deadargelim -mem2reg -func-legal -dce -global-constprop -deadargelim -mem2reg -simplifycfg -dce -merge-param -deadargelim -globalopt -constprop -dce -ptrArgReplace -mem2reg -simplifycfg -dce -mem-intrinsic-preproc -dce -global-internalize -global-privatize -mem2reg -globaldce -lcssa -loop-simplify -phi-select-elim -promote-global-argument -ptrArgReplace -mem2reg -dce -globalopt -mergereturn -simplify-global-access -mem2reg -dce -pointer-simplify -dce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -functionattrs -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -gvn -gvn -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -adse -adce -dce -norm-name -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -accesses-merge -function-inline -complex-op-raise -inst-simplify -globaldce -func-legal -dce -loop-bound -arraycheck -bitwidthmin2 -bitwidthmin2 -on-by-dataflow -loop-delete -instcombine -simplifycfg -globaldce -dce -gvn -deadargelim -dce -loop-simplify -clean-region -simplifycfg -propagate-stable-arguments -instcombine -simplifycfg -dce -globaldce -duplicate-dataflow-processes -stream-intrinsic-preproc -dce -check-ap-stream -loop-simplify -eliminate-keepreads -extract-dataflow-in-loop -loop-simplify -dce -gvn -deadargelim -dse -duplicate-dataflow-processes -check-dataflow-syntax -legalize-stream-variable -globaldce -legalize-global -extract-subproc -dce -dead-channel-elimination -canonicalize-gep -globaldce -dce -gvn -hls-dead-arg-elim -deadargelim -directive-preproc -canonicalize-dataflow -dce -globaldce -scalar-preprocessing -scalar-propagation2 -scalar-stream -deadargelim -globaldce -mem2reg -check-dataflow-channels -function-stream -dce -globaldce -prop-fifo-spec -internal-stream-gen -canonicalize-gep -globaldce -dce -gvn -deadargelim -mergereturn -indvars -loop-simplify -instcombine -array-stream -array-seg-normalize -array-partition -clean-array-spec -func-legal -instcombine -simplifycfg -dce -bundle-memfifo-ops -deadargelim -directive-preproc -mem2reg -dse -dce -group-axi-access -licm -simplifycfg -dce -loop-delete -hls-display -norm-name D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.o.1.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.o.1.tmp.bc -f 
+INFO: [XFORM 203-712] Applying dataflow to function 'filter2d_accel' (filter2d.cpp:197:3), detected/extracted 5 process function(s): 
+	 'entry_proc'
+	 'ReadFromMem'
+	 'Window2D'
+	 'Filter2D'
+	 'WriteToMem'.
+INFO-FLOW: Presyn 2...
+Execute         transform -hls -keep-callgraph -scalarrepl -mem2reg -port-alignment -attach-range -dce -pipe-mux-gen -indvars -loop-bound -inst-simplify -instcombine -dce -merge-array-access -mem2reg -dce -clean-region -mergereturn -if-conv -instcombine -dce -constprop -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -gvn -gvn -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -adse -adce -scalarrepl -mem2reg -global-constprop -deadargelim -deadargelim -instcombine -dce -simplifycfg -ptrArgReplace -mem2reg -function-inline -globaldce -mem2reg -instcombine -dce -expr-balance -instcombine -dce -bitwidthmin2 -bitwidthmin2 -interface-preproc -directive-preproc -inst-rectify -instcombine -dce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -functionattrs -constprop -instcombine -bit-constprop -simplify-global-access -globalopt -globaldce -inst-simplify -instcombine -elimdeaddata -dce -loop-delete -simplifycfg -loop-simplify -barrier -norm-name D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.o.1.tmp.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.o.2.bc -f -phase presyn 
+INFO: [XFORM 203-11] Balancing expressions in function 'Filter2D' (filter2d.cpp:135:15)...15 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.135 seconds; current allocated memory: 658.160 MB.
+Execute         transform -hls -auto-function-inline -globaldce -ptrArgReplace -mem2reg -dce -reset-lda -loop-simplify -indvars -aggr-aa -licm -loop-dep -loop-bound -licm -loop-simplify -loop-sink-hoist -flattenloopnest -array-flatten -gvn -instcombine -dce -array-map -dce -func-legal -gvn -adce -instcombine -cfgopt -simplifycfg-lite -loop-simplify -array-burst -promote-global-argument -dce -array-seg-normalize -basicaa -aggrmodref-aa -globalsmodref-aa -aggr-aa -gvn -gvn -basicaa -aggrmodref-aa -globalsmodref-aa -aggr-aa -dse -adse -adce -licm -inst-simplify -dce -globaldce -instcombine -array-stream -eliminate-keepreads -instcombine -dce -deadargelim -doublePtrSimplify -doublePtrElim -dce -doublePtrSimplify -promote-dbg-pointer -dce -scalarrepl -mem2reg -norm-name -mem2reg -instcombine -dse -adse -adce -ptrLegalization -dce -array-flatten -dce -instcombine -check-doubleptr -loop-rot -constprop -inst-simplify -cfgopt -simplifycfg-lite -loop-simplify -indvars -pointer-simplify -dce -loop-bound -loop-simplify -loop-preproc -constprop -global-constprop -gvn -mem2reg -instcombine -dce -loop-bound -loop-merge -dce -deadargelim -dce -canonicalize-dataflow -dce -deadargelim -globaldce -mem2reg -bram-byte-enable -inst-simplify -inst-rectify -instcombine -adce -deadargelim -load-elim -read-loop-dep -loop-simplify -loop-rewind-sink-hoist -loop-outline -hls-dead-arg-elim -directive-preproc -bitwidthmin2 -bitwidthmin2 -read-loop-dep -interface-preproc -directive-preproc -interface-gen -bram-byte-enable-spec-prop -mul2addshift -deadargelim -inst-simplify -dce -mem2reg -instcombine -gvn -dce -adse -loop-bound -instcombine -cfgopt -simplifycfg-lite -loop-simplify -clean-region -io-protocol -find-region -mem2reg -bitop-raise -complex-op-raise -inst-simplify -inst-rectify -instcombine -adce -deadargelim -float-op-raise -loop-simplify -phi-opt -bitop-raise -cfgopt -simplifycfg-lite -strip-dead-prototypes -interface-lower -bitop-lower -intrinsic-lower -auto-function-inline -basicaa -aggrmodref-aa -globalsmodref-aa -aggr-aa -inst-simplify -simplifycfg-lite -loop-simplify -mergereturn -inst-simplify -inst-rectify -globaldce -dce -load-elim -bitop-lower -float-op-raise -fma-raise -loop-rewind -pointer-simplify -dce -cfgopt -dce -loop-bound -loop-dep -read-loop-dep -dce -dyn-mem-reuse -dce -recurrence-min -dce -share-scalar-alloca -deadargelim -dce -check-stream -norm-name -legalize -inst-clarity -bitwidth -dce -validate-dataflow -dump-loop-dep-to-ir -check-all-ssdm -dump-complexity-metric D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.o.2.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.o.3.bc -f -phase build-ssdm 
+INFO: [HLS 200-2061] Successfully converted nested loops 'load_coefs'(filter2d.cpp:151:14) and 'VITIS_LOOP_152_1'(filter2d.cpp:152:27) in function 'Filter2D' into perfectly nested loops.
+INFO: [XFORM 203-541] Flattening a loop nest 'load_coefs' (filter2d.cpp:151:14) in function 'Filter2D'.
+INFO: [XFORM 203-541] Flattening a loop nest 'Loop1' (filter2d.cpp:160:12) in function 'Filter2D'.
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'LineBuffer.1' (filter2d.cpp:78).
+WARNING: [ANALYSIS 214-52] Found false inter dependency for variable 'LineBuffer' (filter2d.cpp:78).
+WARNING: [ANALYSIS 214-52] Found false intra dependency for variable 'LineBuffer.1' (filter2d.cpp:78).
+WARNING: [ANALYSIS 214-52] Found false intra dependency for variable 'LineBuffer' (filter2d.cpp:78).
+Execute           auto_get_db
+Command         transform done; 0.105 sec.
+INFO-FLOW: Building ssdm...
+Execute         transform -hls -cdfg-build D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.o.3.bc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/a.o.3.bc -f -phase build-ssdm 
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.17 seconds; current allocated memory: 747.840 MB.
+INFO-FLOW: Finish building internal data model.
+Command       opt_and_import_c done; 2.121 sec.
+Command     elaborate done; 14.201 sec.
+Execute     ap_eval exec zip -j D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/dut.hcp $dbDir/a.o.3.bc $dbDir/${topname}.rtl_wrap.cfg.tcl $dbDir/apatb_${topname}.cpp $dbDir/apatb_${topname}_util.cpp $dbDir/apatb_${topname}_ir.ll $dbDir/mapper_${topname}.cpp $dbDir/top-io-fe.xml $dbDir/kernel.internal.xml $workdir/../hls.app 
+Execute     autosyn -from_csynth_design=1 
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO-FLOW: Synthesizing C/C++ design ...
+INFO: [HLS 200-10] Synthesizing 'filter2d_accel' ...
+Execute       ap_set_top_model filter2d_accel 
+Execute       get_model_list filter2d_accel -filter all-wo-channel -topdown 
+Execute       preproc_iomode -model filter2d_accel 
+Execute       preproc_iomode -model WriteToMem 
+Execute       preproc_iomode -model WriteToMem_Pipeline_write_image 
+Execute       preproc_iomode -model Filter2D 
+Execute       preproc_iomode -model Filter2D_Pipeline_Loop1_Loop2 
+Execute       preproc_iomode -model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+Execute       preproc_iomode -model Window2D 
+Execute       preproc_iomode -model Window2D_Pipeline_update_window 
+Execute       preproc_iomode -model ReadFromMem 
+Execute       preproc_iomode -model ReadFromMem_Pipeline_read_image 
+Execute       preproc_iomode -model ReadFromMem_Pipeline_read_coefs 
+Execute       preproc_iomode -model entry_proc 
+Execute       create_clock 
+Execute         ap_set_clock -name default -period 10 -unit ns -default=false 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+Execute       get_model_list filter2d_accel -filter all-wo-channel 
+INFO-FLOW: Model list for configure: entry_proc ReadFromMem_Pipeline_read_coefs ReadFromMem_Pipeline_read_image ReadFromMem Window2D_Pipeline_update_window Window2D Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 Filter2D_Pipeline_Loop1_Loop2 Filter2D WriteToMem_Pipeline_write_image WriteToMem filter2d_accel
+INFO-FLOW: Configuring Module : entry_proc ...
+Execute       set_default_model entry_proc 
+Execute       apply_spec_resource_limit entry_proc 
+INFO-FLOW: Configuring Module : ReadFromMem_Pipeline_read_coefs ...
+Execute       set_default_model ReadFromMem_Pipeline_read_coefs 
+Execute       apply_spec_resource_limit ReadFromMem_Pipeline_read_coefs 
+INFO-FLOW: Configuring Module : ReadFromMem_Pipeline_read_image ...
+Execute       set_default_model ReadFromMem_Pipeline_read_image 
+Execute       apply_spec_resource_limit ReadFromMem_Pipeline_read_image 
+INFO-FLOW: Configuring Module : ReadFromMem ...
+Execute       set_default_model ReadFromMem 
+Execute       apply_spec_resource_limit ReadFromMem 
+INFO-FLOW: Configuring Module : Window2D_Pipeline_update_window ...
+Execute       set_default_model Window2D_Pipeline_update_window 
+Execute       apply_spec_resource_limit Window2D_Pipeline_update_window 
+INFO-FLOW: Configuring Module : Window2D ...
+Execute       set_default_model Window2D 
+Execute       apply_spec_resource_limit Window2D 
+INFO-FLOW: Configuring Module : Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 ...
+Execute       set_default_model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+Execute       apply_spec_resource_limit Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+INFO-FLOW: Configuring Module : Filter2D_Pipeline_Loop1_Loop2 ...
+Execute       set_default_model Filter2D_Pipeline_Loop1_Loop2 
+Execute       apply_spec_resource_limit Filter2D_Pipeline_Loop1_Loop2 
+INFO-FLOW: Configuring Module : Filter2D ...
+Execute       set_default_model Filter2D 
+Execute       apply_spec_resource_limit Filter2D 
+INFO-FLOW: Configuring Module : WriteToMem_Pipeline_write_image ...
+Execute       set_default_model WriteToMem_Pipeline_write_image 
+Execute       apply_spec_resource_limit WriteToMem_Pipeline_write_image 
+INFO-FLOW: Configuring Module : WriteToMem ...
+Execute       set_default_model WriteToMem 
+Execute       apply_spec_resource_limit WriteToMem 
+INFO-FLOW: Configuring Module : filter2d_accel ...
+Execute       set_default_model filter2d_accel 
+Execute       apply_spec_resource_limit filter2d_accel 
+INFO-FLOW: Model list for preprocess: entry_proc ReadFromMem_Pipeline_read_coefs ReadFromMem_Pipeline_read_image ReadFromMem Window2D_Pipeline_update_window Window2D Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 Filter2D_Pipeline_Loop1_Loop2 Filter2D WriteToMem_Pipeline_write_image WriteToMem filter2d_accel
+INFO-FLOW: Preprocessing Module: entry_proc ...
+Execute       set_default_model entry_proc 
+Execute       cdfg_preprocess -model entry_proc 
+Execute       rtl_gen_preprocess entry_proc 
+INFO-FLOW: Preprocessing Module: ReadFromMem_Pipeline_read_coefs ...
+Execute       set_default_model ReadFromMem_Pipeline_read_coefs 
+Execute       cdfg_preprocess -model ReadFromMem_Pipeline_read_coefs 
+Execute       rtl_gen_preprocess ReadFromMem_Pipeline_read_coefs 
+INFO-FLOW: Preprocessing Module: ReadFromMem_Pipeline_read_image ...
+Execute       set_default_model ReadFromMem_Pipeline_read_image 
+Execute       cdfg_preprocess -model ReadFromMem_Pipeline_read_image 
+Execute       rtl_gen_preprocess ReadFromMem_Pipeline_read_image 
+INFO-FLOW: Preprocessing Module: ReadFromMem ...
+Execute       set_default_model ReadFromMem 
+Execute       cdfg_preprocess -model ReadFromMem 
+Execute       rtl_gen_preprocess ReadFromMem 
+INFO-FLOW: Preprocessing Module: Window2D_Pipeline_update_window ...
+Execute       set_default_model Window2D_Pipeline_update_window 
+Execute       cdfg_preprocess -model Window2D_Pipeline_update_window 
+Execute       rtl_gen_preprocess Window2D_Pipeline_update_window 
+INFO-FLOW: Preprocessing Module: Window2D ...
+Execute       set_default_model Window2D 
+Execute       cdfg_preprocess -model Window2D 
+Execute       rtl_gen_preprocess Window2D 
+INFO-FLOW: Preprocessing Module: Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 ...
+Execute       set_default_model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+Execute       cdfg_preprocess -model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+Execute       rtl_gen_preprocess Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+INFO-FLOW: Preprocessing Module: Filter2D_Pipeline_Loop1_Loop2 ...
+Execute       set_default_model Filter2D_Pipeline_Loop1_Loop2 
+Execute       cdfg_preprocess -model Filter2D_Pipeline_Loop1_Loop2 
+Execute       rtl_gen_preprocess Filter2D_Pipeline_Loop1_Loop2 
+INFO-FLOW: Preprocessing Module: Filter2D ...
+Execute       set_default_model Filter2D 
+Execute       cdfg_preprocess -model Filter2D 
+Execute       rtl_gen_preprocess Filter2D 
+INFO-FLOW: Preprocessing Module: WriteToMem_Pipeline_write_image ...
+Execute       set_default_model WriteToMem_Pipeline_write_image 
+Execute       cdfg_preprocess -model WriteToMem_Pipeline_write_image 
+Execute       rtl_gen_preprocess WriteToMem_Pipeline_write_image 
+INFO-FLOW: Preprocessing Module: WriteToMem ...
+Execute       set_default_model WriteToMem 
+Execute       cdfg_preprocess -model WriteToMem 
+Execute       rtl_gen_preprocess WriteToMem 
+INFO-FLOW: Preprocessing Module: filter2d_accel ...
+Execute       set_default_model filter2d_accel 
+Execute       cdfg_preprocess -model filter2d_accel 
+Execute       rtl_gen_preprocess filter2d_accel 
+INFO-FLOW: Model list for synthesis: entry_proc ReadFromMem_Pipeline_read_coefs ReadFromMem_Pipeline_read_image ReadFromMem Window2D_Pipeline_update_window Window2D Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 Filter2D_Pipeline_Loop1_Loop2 Filter2D WriteToMem_Pipeline_write_image WriteToMem filter2d_accel
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model entry_proc 
+Execute       schedule -model entry_proc 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.134 seconds; current allocated memory: 750.680 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.sched.adb -f 
+INFO-FLOW: Finish scheduling entry_proc.
+Execute       set_default_model entry_proc 
+Execute       bind -model entry_proc 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.034 seconds; current allocated memory: 751.871 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.bind.adb -f 
+INFO-FLOW: Finish binding entry_proc.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ReadFromMem_Pipeline_read_coefs' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model ReadFromMem_Pipeline_read_coefs 
+Execute       schedule -model ReadFromMem_Pipeline_read_coefs 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'read_coefs'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'read_coefs'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.047 seconds; current allocated memory: 752.918 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.sched.adb -f 
+INFO-FLOW: Finish scheduling ReadFromMem_Pipeline_read_coefs.
+Execute       set_default_model ReadFromMem_Pipeline_read_coefs 
+Execute       bind -model ReadFromMem_Pipeline_read_coefs 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.036 seconds; current allocated memory: 753.043 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.bind.adb -f 
+INFO-FLOW: Finish binding ReadFromMem_Pipeline_read_coefs.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ReadFromMem_Pipeline_read_image' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model ReadFromMem_Pipeline_read_image 
+Execute       schedule -model ReadFromMem_Pipeline_read_image 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'read_image'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'read_image'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.049 seconds; current allocated memory: 753.305 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.sched.adb -f 
+INFO-FLOW: Finish scheduling ReadFromMem_Pipeline_read_image.
+Execute       set_default_model ReadFromMem_Pipeline_read_image 
+Execute       bind -model ReadFromMem_Pipeline_read_image 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.038 seconds; current allocated memory: 753.312 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.bind.adb -f 
+INFO-FLOW: Finish binding ReadFromMem_Pipeline_read_image.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'ReadFromMem' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model ReadFromMem 
+Execute       schedule -model ReadFromMem 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.055 seconds; current allocated memory: 753.609 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.sched.adb -f 
+INFO-FLOW: Finish scheduling ReadFromMem.
+Execute       set_default_model ReadFromMem 
+Execute       bind -model ReadFromMem 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 753.695 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.bind.adb -f 
+INFO-FLOW: Finish binding ReadFromMem.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Window2D_Pipeline_update_window' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model Window2D_Pipeline_update_window 
+Execute       schedule -model Window2D_Pipeline_update_window 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'update_window'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'update_window'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.067 seconds; current allocated memory: 754.418 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.sched.adb -f 
+INFO-FLOW: Finish scheduling Window2D_Pipeline_update_window.
+Execute       set_default_model Window2D_Pipeline_update_window 
+Execute       bind -model Window2D_Pipeline_update_window 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.045 seconds; current allocated memory: 754.551 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.bind.adb -f 
+INFO-FLOW: Finish binding Window2D_Pipeline_update_window.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Window2D' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model Window2D 
+Execute       schedule -model Window2D 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.053 seconds; current allocated memory: 754.617 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.sched.adb -f 
+INFO-FLOW: Finish scheduling Window2D.
+Execute       set_default_model Window2D 
+Execute       bind -model Window2D 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.039 seconds; current allocated memory: 754.707 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.bind.adb -f 
+INFO-FLOW: Finish binding Window2D.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+Execute       schedule -model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'load_coefs_VITIS_LOOP_152_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'load_coefs_VITIS_LOOP_152_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.067 seconds; current allocated memory: 755.371 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.sched.adb -f 
+INFO-FLOW: Finish scheduling Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.
+Execute       set_default_model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+Execute       bind -model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.048 seconds; current allocated memory: 755.449 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.bind.adb -f 
+INFO-FLOW: Finish binding Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Filter2D_Pipeline_Loop1_Loop2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model Filter2D_Pipeline_Loop1_Loop2 
+Execute       schedule -model Filter2D_Pipeline_Loop1_Loop2 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln184_5) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln184_4) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln184_3) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln184_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln184) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'Loop1_Loop2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 8, loop 'Loop1_Loop2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.633 seconds; current allocated memory: 756.172 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.sched.adb -f 
+INFO-FLOW: Finish scheduling Filter2D_Pipeline_Loop1_Loop2.
+Execute       set_default_model Filter2D_Pipeline_Loop1_Loop2 
+Execute       bind -model Filter2D_Pipeline_Loop1_Loop2 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 756.266 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.bind.adb -f 
+INFO-FLOW: Finish binding Filter2D_Pipeline_Loop1_Loop2.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Filter2D' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model Filter2D 
+Execute       schedule -model Filter2D 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.058 seconds; current allocated memory: 756.426 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.sched.adb -f 
+INFO-FLOW: Finish scheduling Filter2D.
+Execute       set_default_model Filter2D 
+Execute       bind -model Filter2D 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.041 seconds; current allocated memory: 756.555 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.bind.adb -f 
+INFO-FLOW: Finish binding Filter2D.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'WriteToMem_Pipeline_write_image' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model WriteToMem_Pipeline_write_image 
+Execute       schedule -model WriteToMem_Pipeline_write_image 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'write_image'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 8, loop 'write_image'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 757.012 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.sched.adb -f 
+INFO-FLOW: Finish scheduling WriteToMem_Pipeline_write_image.
+Execute       set_default_model WriteToMem_Pipeline_write_image 
+Execute       bind -model WriteToMem_Pipeline_write_image 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.043 seconds; current allocated memory: 757.016 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.bind.adb -f 
+INFO-FLOW: Finish binding WriteToMem_Pipeline_write_image.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'WriteToMem' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model WriteToMem 
+Execute       schedule -model WriteToMem 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.052 seconds; current allocated memory: 757.316 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.sched.adb -f 
+INFO-FLOW: Finish scheduling WriteToMem.
+Execute       set_default_model WriteToMem 
+Execute       bind -model WriteToMem 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+Command       bind done; 1.596 sec.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.624 seconds; current allocated memory: 757.523 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.bind.adb -f 
+INFO-FLOW: Finish binding WriteToMem.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'filter2d_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model filter2d_accel 
+Execute       schedule -model filter2d_accel 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+WARNING: [HLS 200-1020] Increasing the depth of FIFO start_for_Filter2D_U0 (from ReadFromMem_U0 to Filter2D_U0) to 3 to improve performance and/or avoid deadlocks.
+WARNING: [HLS 200-1020] Increasing the depth of FIFO start_for_WriteToMem_U0 (from entry_proc_U0 to WriteToMem_U0) to 4 to improve performance and/or avoid deadlocks.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.061 seconds; current allocated memory: 757.910 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.sched.adb -f 
+INFO-FLOW: Finish scheduling filter2d_accel.
+Execute       set_default_model filter2d_accel 
+Execute       bind -model filter2d_accel 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.048 seconds; current allocated memory: 758.086 MB.
+Execute       syn_report -verbosereport -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.bind.adb -f 
+INFO-FLOW: Finish binding filter2d_accel.
+Execute       get_model_list filter2d_accel -filter all-wo-channel 
+INFO-FLOW: Preprocessing for RTLGen ...
+Execute       rtl_gen_preprocess entry_proc 
+Execute       rtl_gen_preprocess ReadFromMem_Pipeline_read_coefs 
+Execute       rtl_gen_preprocess ReadFromMem_Pipeline_read_image 
+Execute       rtl_gen_preprocess ReadFromMem 
+Execute       rtl_gen_preprocess Window2D_Pipeline_update_window 
+Execute       rtl_gen_preprocess Window2D 
+Execute       rtl_gen_preprocess Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+Execute       rtl_gen_preprocess Filter2D_Pipeline_Loop1_Loop2 
+Execute       rtl_gen_preprocess Filter2D 
+Execute       rtl_gen_preprocess WriteToMem_Pipeline_write_image 
+Execute       rtl_gen_preprocess WriteToMem 
+Execute       rtl_gen_preprocess filter2d_accel 
+INFO-FLOW: Model list for RTL generation: entry_proc ReadFromMem_Pipeline_read_coefs ReadFromMem_Pipeline_read_image ReadFromMem Window2D_Pipeline_update_window Window2D Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 Filter2D_Pipeline_Loop1_Loop2 Filter2D WriteToMem_Pipeline_write_image WriteToMem filter2d_accel
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model entry_proc -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.compgen.tcl 
+INFO: [RTGEN 206-100] Finished creating RTL model for 'entry_proc'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.091 seconds; current allocated memory: 759.391 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl entry_proc -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_entry_proc 
+Execute       gen_rtl entry_proc -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_entry_proc 
+Execute       syn_report -csynth -model entry_proc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/entry_proc_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model entry_proc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/entry_proc_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model entry_proc -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model entry_proc -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.adb 
+Execute       db_write -model entry_proc -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info entry_proc -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ReadFromMem_Pipeline_read_coefs' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model ReadFromMem_Pipeline_read_coefs -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.compgen.tcl 
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'ReadFromMem_Pipeline_read_coefs' pipeline 'read_coefs' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ReadFromMem_Pipeline_read_coefs'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.128 seconds; current allocated memory: 761.102 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl ReadFromMem_Pipeline_read_coefs -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_ReadFromMem_Pipeline_read_coefs 
+Execute       gen_rtl ReadFromMem_Pipeline_read_coefs -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_ReadFromMem_Pipeline_read_coefs 
+Execute       syn_report -csynth -model ReadFromMem_Pipeline_read_coefs -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/ReadFromMem_Pipeline_read_coefs_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model ReadFromMem_Pipeline_read_coefs -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/ReadFromMem_Pipeline_read_coefs_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model ReadFromMem_Pipeline_read_coefs -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model ReadFromMem_Pipeline_read_coefs -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.adb 
+Execute       db_write -model ReadFromMem_Pipeline_read_coefs -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info ReadFromMem_Pipeline_read_coefs -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ReadFromMem_Pipeline_read_image' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model ReadFromMem_Pipeline_read_image -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.compgen.tcl 
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'ReadFromMem_Pipeline_read_image' pipeline 'read_image' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ReadFromMem_Pipeline_read_image/m_axi_msrc_0_ARUSER' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ReadFromMem_Pipeline_read_image'.
+Command       create_rtl_model done; 1.547 sec.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.682 seconds; current allocated memory: 762.281 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl ReadFromMem_Pipeline_read_image -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_ReadFromMem_Pipeline_read_image 
+Execute       gen_rtl ReadFromMem_Pipeline_read_image -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_ReadFromMem_Pipeline_read_image 
+Execute       syn_report -csynth -model ReadFromMem_Pipeline_read_image -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/ReadFromMem_Pipeline_read_image_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model ReadFromMem_Pipeline_read_image -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/ReadFromMem_Pipeline_read_image_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model ReadFromMem_Pipeline_read_image -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model ReadFromMem_Pipeline_read_image -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.adb 
+Execute       db_write -model ReadFromMem_Pipeline_read_image -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info ReadFromMem_Pipeline_read_image -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'ReadFromMem' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model ReadFromMem -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.compgen.tcl 
+INFO: [RTGEN 206-100] Generating core module 'mul_26s_26s_26_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'ReadFromMem'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.162 seconds; current allocated memory: 763.820 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl ReadFromMem -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_ReadFromMem 
+Execute       gen_rtl ReadFromMem -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_ReadFromMem 
+Execute       syn_report -csynth -model ReadFromMem -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/ReadFromMem_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model ReadFromMem -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/ReadFromMem_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model ReadFromMem -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model ReadFromMem -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.adb 
+Execute       db_write -model ReadFromMem -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info ReadFromMem -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Window2D_Pipeline_update_window' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model Window2D_Pipeline_update_window -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.compgen.tcl 
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'Window2D_Pipeline_update_window' pipeline 'update_window' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Window2D_Pipeline_update_window'.
+INFO: [RTMG 210-278] Implementing memory 'filter2d_accel_Window2D_Pipeline_update_window_LineBuffer_1_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.197 seconds; current allocated memory: 765.332 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl Window2D_Pipeline_update_window -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_Window2D_Pipeline_update_window 
+Execute       gen_rtl Window2D_Pipeline_update_window -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_Window2D_Pipeline_update_window 
+Execute       syn_report -csynth -model Window2D_Pipeline_update_window -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Window2D_Pipeline_update_window_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model Window2D_Pipeline_update_window -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Window2D_Pipeline_update_window_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model Window2D_Pipeline_update_window -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model Window2D_Pipeline_update_window -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.adb 
+Execute       db_write -model Window2D_Pipeline_update_window -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info Window2D_Pipeline_update_window -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Window2D' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model Window2D -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.compgen.tcl 
+WARNING: [RTGEN 206-101] Register 'col_ptr' is power-on initialization.
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_32s_32_2_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Window2D'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.254 seconds; current allocated memory: 766.543 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl Window2D -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_Window2D 
+Execute       gen_rtl Window2D -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_Window2D 
+Execute       syn_report -csynth -model Window2D -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Window2D_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model Window2D -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Window2D_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model Window2D -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model Window2D -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.adb 
+Execute       db_write -model Window2D -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info Window2D -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.compgen.tcl 
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1' pipeline 'load_coefs_VITIS_LOOP_152_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.162 seconds; current allocated memory: 767.211 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+Execute       gen_rtl Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+Execute       syn_report -csynth -model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.adb 
+Execute       db_write -model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Filter2D_Pipeline_Loop1_Loop2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model Filter2D_Pipeline_Loop1_Loop2 -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.compgen.tcl 
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'Filter2D_Pipeline_Loop1_Loop2' pipeline 'Loop1_Loop2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8ns_8s_16ns_16_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8ns_8s_16s_16_4_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_8ns_8s_16_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Filter2D_Pipeline_Loop1_Loop2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.273 seconds; current allocated memory: 769.418 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl Filter2D_Pipeline_Loop1_Loop2 -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_Filter2D_Pipeline_Loop1_Loop2 
+Execute       gen_rtl Filter2D_Pipeline_Loop1_Loop2 -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_Filter2D_Pipeline_Loop1_Loop2 
+Execute       syn_report -csynth -model Filter2D_Pipeline_Loop1_Loop2 -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Filter2D_Pipeline_Loop1_Loop2_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model Filter2D_Pipeline_Loop1_Loop2 -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Filter2D_Pipeline_Loop1_Loop2_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model Filter2D_Pipeline_Loop1_Loop2 -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model Filter2D_Pipeline_Loop1_Loop2 -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.adb 
+Execute       db_write -model Filter2D_Pipeline_Loop1_Loop2 -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info Filter2D_Pipeline_Loop1_Loop2 -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Filter2D' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model Filter2D -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.compgen.tcl 
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Filter2D'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.959 seconds; current allocated memory: 771.688 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl Filter2D -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_Filter2D 
+Execute       gen_rtl Filter2D -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_Filter2D 
+Execute       syn_report -csynth -model Filter2D -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Filter2D_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model Filter2D -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/Filter2D_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model Filter2D -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model Filter2D -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.adb 
+Execute       db_write -model Filter2D -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info Filter2D -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'WriteToMem_Pipeline_write_image' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model WriteToMem_Pipeline_write_image -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.compgen.tcl 
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'WriteToMem_Pipeline_write_image' pipeline 'write_image' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'printint': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'WriteToMem_Pipeline_write_image'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.153 seconds; current allocated memory: 772.727 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl WriteToMem_Pipeline_write_image -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_WriteToMem_Pipeline_write_image 
+Execute       gen_rtl WriteToMem_Pipeline_write_image -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_WriteToMem_Pipeline_write_image 
+Execute       syn_report -csynth -model WriteToMem_Pipeline_write_image -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/WriteToMem_Pipeline_write_image_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model WriteToMem_Pipeline_write_image -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/WriteToMem_Pipeline_write_image_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model WriteToMem_Pipeline_write_image -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model WriteToMem_Pipeline_write_image -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.adb 
+Execute       db_write -model WriteToMem_Pipeline_write_image -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info WriteToMem_Pipeline_write_image -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'WriteToMem' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model WriteToMem -top_prefix filter2d_accel_ -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.compgen.tcl 
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_32s_32_2_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'WriteToMem'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.182 seconds; current allocated memory: 773.785 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl WriteToMem -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel_WriteToMem 
+Execute       gen_rtl WriteToMem -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel_WriteToMem 
+Execute       syn_report -csynth -model WriteToMem -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/WriteToMem_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model WriteToMem -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/WriteToMem_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model WriteToMem -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model WriteToMem -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.adb 
+Execute       db_write -model WriteToMem -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info WriteToMem -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'filter2d_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model filter2d_accel -top_prefix  -sub_prefix filter2d_accel_ -mg_file D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.compgen.tcl 
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'filter2d_accel/msrc' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'filter2d_accel/kernel' to 's_axilite & ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'filter2d_accel/height' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'filter2d_accel/width' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'filter2d_accel/src' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'filter2d_accel/dst' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'filter2d_accel' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'kernel', 'height', 'width', 'src', 'dst' and 'return' to AXI-Lite port CTRL.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'filter2d_accel'.
+INFO: [RTMG 210-285] Implementing FIFO 'dst_c_U(filter2d_accel_fifo_w64_d5_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'coefs_stream_U(filter2d_accel_fifo_w8_d3_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'pixel_stream_U(filter2d_accel_fifo_w8_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'height_c2_U(filter2d_accel_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'width_c4_U(filter2d_accel_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'window_stream_U(filter2d_accel_fifo_w72_d3_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'height_c1_U(filter2d_accel_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'width_c3_U(filter2d_accel_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'output_stream_U(filter2d_accel_fifo_w8_d64_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'height_c_U(filter2d_accel_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'width_c_U(filter2d_accel_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'start_for_WriteToMem_U0_U(filter2d_accel_start_for_WriteToMem_U0)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'start_for_Window2D_U0_U(filter2d_accel_start_for_Window2D_U0)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'start_for_Filter2D_U0_U(filter2d_accel_start_for_Filter2D_U0)' using Shift Registers.
+Command       create_rtl_model done; 1.55 sec.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.668 seconds; current allocated memory: 776.117 MB.
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       gen_rtl filter2d_accel -istop -style xilinx -f -lang vhdl -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/vhdl/filter2d_accel 
+Execute       gen_rtl filter2d_accel -istop -style xilinx -f -lang vlog -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/verilog/filter2d_accel 
+Execute       syn_report -csynth -model filter2d_accel -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/filter2d_accel_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model filter2d_accel -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/filter2d_accel_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model filter2d_accel -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model filter2d_accel -f -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.adb 
+Execute       db_write -model filter2d_accel -bindview -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info filter2d_accel -p D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel 
+Execute       export_constraint_db -f -tool general -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.constraint.tcl 
+Execute       syn_report -designview -model filter2d_accel -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.design.xml 
+Execute       syn_report -csynthDesign -model filter2d_accel -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth.rpt -MHOut D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/kernel_module_hierarchy.tcl 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -wcfg -model filter2d_accel -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel_dataflow_ana.wcfg 
+Execute       syn_report -protoinst -model filter2d_accel -o D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.protoinst 
+Execute       sc_get_clocks filter2d_accel 
+Execute       sc_get_portdomain filter2d_accel 
+INFO-FLOW: Model list for RTL component generation: entry_proc ReadFromMem_Pipeline_read_coefs ReadFromMem_Pipeline_read_image ReadFromMem Window2D_Pipeline_update_window Window2D Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 Filter2D_Pipeline_Loop1_Loop2 Filter2D WriteToMem_Pipeline_write_image WriteToMem filter2d_accel
+INFO-FLOW: Handling components in module [entry_proc] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.compgen.tcl 
+INFO-FLOW: Handling components in module [ReadFromMem_Pipeline_read_coefs] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.compgen.tcl 
+INFO-FLOW: Found component filter2d_accel_flow_control_loop_pipe_sequential_init.
+INFO-FLOW: Append model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: Handling components in module [ReadFromMem_Pipeline_read_image] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.compgen.tcl 
+INFO-FLOW: Found component filter2d_accel_flow_control_loop_pipe_sequential_init.
+INFO-FLOW: Append model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: Handling components in module [ReadFromMem] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.compgen.tcl 
+INFO-FLOW: Found component filter2d_accel_mul_26s_26s_26_1_1.
+INFO-FLOW: Append model filter2d_accel_mul_26s_26s_26_1_1
+INFO-FLOW: Handling components in module [Window2D_Pipeline_update_window] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.compgen.tcl 
+INFO-FLOW: Found component filter2d_accel_Window2D_Pipeline_update_window_LineBuffer_1_RAM_AUTO_1R1W.
+INFO-FLOW: Append model filter2d_accel_Window2D_Pipeline_update_window_LineBuffer_1_RAM_AUTO_1R1W
+INFO-FLOW: Found component filter2d_accel_flow_control_loop_pipe_sequential_init.
+INFO-FLOW: Append model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: Handling components in module [Window2D] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.compgen.tcl 
+INFO-FLOW: Found component filter2d_accel_mul_32s_32s_32_2_1.
+INFO-FLOW: Append model filter2d_accel_mul_32s_32s_32_2_1
+INFO-FLOW: Handling components in module [Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.compgen.tcl 
+INFO-FLOW: Found component filter2d_accel_flow_control_loop_pipe_sequential_init.
+INFO-FLOW: Append model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: Handling components in module [Filter2D_Pipeline_Loop1_Loop2] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.compgen.tcl 
+INFO-FLOW: Found component filter2d_accel_mul_8ns_8s_16_1_1.
+INFO-FLOW: Append model filter2d_accel_mul_8ns_8s_16_1_1
+INFO-FLOW: Found component filter2d_accel_mac_muladd_8ns_8s_16s_16_4_1.
+INFO-FLOW: Append model filter2d_accel_mac_muladd_8ns_8s_16s_16_4_1
+INFO-FLOW: Found component filter2d_accel_mac_muladd_8ns_8s_16ns_16_4_1.
+INFO-FLOW: Append model filter2d_accel_mac_muladd_8ns_8s_16ns_16_4_1
+INFO-FLOW: Found component filter2d_accel_flow_control_loop_pipe_sequential_init.
+INFO-FLOW: Append model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: Handling components in module [Filter2D] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.compgen.tcl 
+INFO-FLOW: Handling components in module [WriteToMem_Pipeline_write_image] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.compgen.tcl 
+INFO-FLOW: Found component filter2d_accel_printint.
+INFO-FLOW: Append model filter2d_accel_printint
+INFO-FLOW: Found component filter2d_accel_flow_control_loop_pipe_sequential_init.
+INFO-FLOW: Append model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: Handling components in module [WriteToMem] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.compgen.tcl 
+INFO-FLOW: Handling components in module [filter2d_accel] ... 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.compgen.tcl 
+INFO-FLOW: Found component filter2d_accel_fifo_w64_d5_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w64_d5_S
+INFO-FLOW: Found component filter2d_accel_fifo_w8_d3_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w8_d3_S
+INFO-FLOW: Found component filter2d_accel_fifo_w8_d2_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w8_d2_S
+INFO-FLOW: Found component filter2d_accel_fifo_w32_d2_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: Found component filter2d_accel_fifo_w32_d2_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: Found component filter2d_accel_fifo_w72_d3_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w72_d3_S
+INFO-FLOW: Found component filter2d_accel_fifo_w32_d2_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: Found component filter2d_accel_fifo_w32_d2_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: Found component filter2d_accel_fifo_w8_d64_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w8_d64_S
+INFO-FLOW: Found component filter2d_accel_fifo_w32_d2_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: Found component filter2d_accel_fifo_w32_d2_S.
+INFO-FLOW: Append model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: Found component filter2d_accel_start_for_WriteToMem_U0.
+INFO-FLOW: Append model filter2d_accel_start_for_WriteToMem_U0
+INFO-FLOW: Found component filter2d_accel_start_for_Window2D_U0.
+INFO-FLOW: Append model filter2d_accel_start_for_Window2D_U0
+INFO-FLOW: Found component filter2d_accel_start_for_Filter2D_U0.
+INFO-FLOW: Append model filter2d_accel_start_for_Filter2D_U0
+INFO-FLOW: Found component filter2d_accel_msrc_m_axi.
+INFO-FLOW: Append model filter2d_accel_msrc_m_axi
+INFO-FLOW: Found component filter2d_accel_CTRL_s_axi.
+INFO-FLOW: Append model filter2d_accel_CTRL_s_axi
+INFO-FLOW: Append model entry_proc
+INFO-FLOW: Append model ReadFromMem_Pipeline_read_coefs
+INFO-FLOW: Append model ReadFromMem_Pipeline_read_image
+INFO-FLOW: Append model ReadFromMem
+INFO-FLOW: Append model Window2D_Pipeline_update_window
+INFO-FLOW: Append model Window2D
+INFO-FLOW: Append model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1
+INFO-FLOW: Append model Filter2D_Pipeline_Loop1_Loop2
+INFO-FLOW: Append model Filter2D
+INFO-FLOW: Append model WriteToMem_Pipeline_write_image
+INFO-FLOW: Append model WriteToMem
+INFO-FLOW: Append model filter2d_accel
+INFO-FLOW: Generating RTL model list ...
+INFO-FLOW: All models in this session: filter2d_accel_flow_control_loop_pipe_sequential_init filter2d_accel_flow_control_loop_pipe_sequential_init filter2d_accel_mul_26s_26s_26_1_1 filter2d_accel_Window2D_Pipeline_update_window_LineBuffer_1_RAM_AUTO_1R1W filter2d_accel_flow_control_loop_pipe_sequential_init filter2d_accel_mul_32s_32s_32_2_1 filter2d_accel_flow_control_loop_pipe_sequential_init filter2d_accel_mul_8ns_8s_16_1_1 filter2d_accel_mac_muladd_8ns_8s_16s_16_4_1 filter2d_accel_mac_muladd_8ns_8s_16ns_16_4_1 filter2d_accel_flow_control_loop_pipe_sequential_init filter2d_accel_printint filter2d_accel_flow_control_loop_pipe_sequential_init filter2d_accel_fifo_w64_d5_S filter2d_accel_fifo_w8_d3_S filter2d_accel_fifo_w8_d2_S filter2d_accel_fifo_w32_d2_S filter2d_accel_fifo_w32_d2_S filter2d_accel_fifo_w72_d3_S filter2d_accel_fifo_w32_d2_S filter2d_accel_fifo_w32_d2_S filter2d_accel_fifo_w8_d64_S filter2d_accel_fifo_w32_d2_S filter2d_accel_fifo_w32_d2_S filter2d_accel_start_for_WriteToMem_U0 filter2d_accel_start_for_Window2D_U0 filter2d_accel_start_for_Filter2D_U0 filter2d_accel_msrc_m_axi filter2d_accel_CTRL_s_axi entry_proc ReadFromMem_Pipeline_read_coefs ReadFromMem_Pipeline_read_image ReadFromMem Window2D_Pipeline_update_window Window2D Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 Filter2D_Pipeline_Loop1_Loop2 Filter2D WriteToMem_Pipeline_write_image WriteToMem filter2d_accel
+INFO-FLOW: Generating D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/autopilot.rtl.models.txt file...
+INFO-FLOW: To file: write model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: To file: write model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: To file: write model filter2d_accel_mul_26s_26s_26_1_1
+INFO-FLOW: To file: write model filter2d_accel_Window2D_Pipeline_update_window_LineBuffer_1_RAM_AUTO_1R1W
+INFO-FLOW: To file: write model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: To file: write model filter2d_accel_mul_32s_32s_32_2_1
+INFO-FLOW: To file: write model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: To file: write model filter2d_accel_mul_8ns_8s_16_1_1
+INFO-FLOW: To file: write model filter2d_accel_mac_muladd_8ns_8s_16s_16_4_1
+INFO-FLOW: To file: write model filter2d_accel_mac_muladd_8ns_8s_16ns_16_4_1
+INFO-FLOW: To file: write model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: To file: write model filter2d_accel_printint
+INFO-FLOW: To file: write model filter2d_accel_flow_control_loop_pipe_sequential_init
+INFO-FLOW: To file: write model filter2d_accel_fifo_w64_d5_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w8_d3_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w8_d2_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w72_d3_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w8_d64_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: To file: write model filter2d_accel_fifo_w32_d2_S
+INFO-FLOW: To file: write model filter2d_accel_start_for_WriteToMem_U0
+INFO-FLOW: To file: write model filter2d_accel_start_for_Window2D_U0
+INFO-FLOW: To file: write model filter2d_accel_start_for_Filter2D_U0
+INFO-FLOW: To file: write model filter2d_accel_msrc_m_axi
+INFO-FLOW: To file: write model filter2d_accel_CTRL_s_axi
+INFO-FLOW: To file: write model entry_proc
+INFO-FLOW: To file: write model ReadFromMem_Pipeline_read_coefs
+INFO-FLOW: To file: write model ReadFromMem_Pipeline_read_image
+INFO-FLOW: To file: write model ReadFromMem
+INFO-FLOW: To file: write model Window2D_Pipeline_update_window
+INFO-FLOW: To file: write model Window2D
+INFO-FLOW: To file: write model Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1
+INFO-FLOW: To file: write model Filter2D_Pipeline_Loop1_Loop2
+INFO-FLOW: To file: write model Filter2D
+INFO-FLOW: To file: write model WriteToMem_Pipeline_write_image
+INFO-FLOW: To file: write model WriteToMem
+INFO-FLOW: To file: write model filter2d_accel
+INFO-FLOW: Generating D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/autopilot.rtl.models.tcl file...
+INFO-FLOW: Finished generating RTL model list.
+
+
+INFO-FLOW: RTL Generation done.
+INFO-FLOW: CAS Generation done.
+INFO-FLOW: CBC Generation done.
+INFO-FLOW: DBG:PROC: ::AESL_AUTOMG::auto_generate_csynth_design
+INFO-FLOW: DBG:PUTS: read_platform_lib D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/global.setting.tcl
+Execute       source D:/amd/Vitis/2024.2/common/technology/generic/autopilot/common.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/generic/autopilot/APCoreGen.gen 
+Execute       source D:/amd/Vitis/2024.2/common/technology/generic/autopilot/op.gen 
+Execute       source D:/amd/Vitis/2024.2/common/technology/generic/autopilot/op_simcore.gen 
+Execute       source D:/amd/Vitis/2024.2/common/technology/generic/autopilot/interface.gen 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/global.setting.tcl 
+Execute       source D:/amd/Vitis/2024.2/common/technology/xilinx/common/xilinx.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/plb46.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/axi4.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/saxilite.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/ip/util.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/ip/xfft.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/ip/xfir.gen 
+Execute         source D:/amd/Vitis/2024.2/common/technology/xilinx/DSP48/dsp48.gen 
+INFO-FLOW: DBG:PUTS:   using AESL_AUTOCG::g_clock_period=10.000 (was NA)
+INFO-FLOW: DBG:PROC: ::AESL_AUTOMG::generate_ip_cores gen_sim_model='1' gen_fp_models='0' gen_for_export='0' dstSCDir='' dstVhdlDir='D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/vhdl' dstVlogDir='D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/vlog' tclDir='D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db' modelList='filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_mul_26s_26s_26_1_1
+filter2d_accel_Window2D_Pipeline_update_window_LineBuffer_1_RAM_AUTO_1R1W
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_mul_32s_32s_32_2_1
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_mul_8ns_8s_16_1_1
+filter2d_accel_mac_muladd_8ns_8s_16s_16_4_1
+filter2d_accel_mac_muladd_8ns_8s_16ns_16_4_1
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_printint
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_fifo_w64_d5_S
+filter2d_accel_fifo_w8_d3_S
+filter2d_accel_fifo_w8_d2_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w72_d3_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w8_d64_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_start_for_WriteToMem_U0
+filter2d_accel_start_for_Window2D_U0
+filter2d_accel_start_for_Filter2D_U0
+filter2d_accel_msrc_m_axi
+filter2d_accel_CTRL_s_axi
+entry_proc
+ReadFromMem_Pipeline_read_coefs
+ReadFromMem_Pipeline_read_image
+ReadFromMem
+Window2D_Pipeline_update_window
+Window2D
+Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1
+Filter2D_Pipeline_Loop1_Loop2
+Filter2D
+WriteToMem_Pipeline_write_image
+WriteToMem
+filter2d_accel
+' expOnly='0'
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/global.setting.tcl 
+Execute       ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute       ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/global.setting.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/global.setting.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.compgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.compgen.tcl 
+Execute         source ./CTRL.slave.tcl 
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.04 seconds; current allocated memory: 780.043 MB.
+INFO-FLOW: DBG:PROC: ::HLSREPORTS::create_csynth_xml bind_info_var='bind_info' RtlSubPrefix='filter2d_accel_' outfile=''
+INFO-FLOW: Running: create_csynth_xml read xml data
+INFO-FLOW: Done: create_csynth_xml read xml data time: 0 seconds per iteration
+INFO-FLOW: Running: create_csynth_xml bind info
+INFO-FLOW: No bind nodes found for module_name entry_proc
+INFO-FLOW: No bind nodes found for module_name Filter2D
+INFO-FLOW: Done: create_csynth_xml bind info time: 0 seconds per iteration
+INFO-FLOW: Running: create_csynth_xml config info
+INFO-FLOW: Done: create_csynth_xml config info time: 0.6 seconds per iteration
+INFO-FLOW: Running: create_csynth_xml write xml
+INFO-FLOW: Done: create_csynth_xml write xml time: 0 seconds per iteration
+INFO-FLOW: DBG:PUTS:      create_csynth_xml wrote csynth_xml=D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/syn/report/csynth.xml
+INFO-FLOW: DBG:PROC: ::AP::DESIGN_DATA::generate_json generate_bd_files='0' generate_xo_files='0' modelList='filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_mul_26s_26s_26_1_1
+filter2d_accel_Window2D_Pipeline_update_window_LineBuffer_1_RAM_AUTO_1R1W
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_mul_32s_32s_32_2_1
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_mul_8ns_8s_16_1_1
+filter2d_accel_mac_muladd_8ns_8s_16s_16_4_1
+filter2d_accel_mac_muladd_8ns_8s_16ns_16_4_1
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_printint
+filter2d_accel_flow_control_loop_pipe_sequential_init
+filter2d_accel_fifo_w64_d5_S
+filter2d_accel_fifo_w8_d3_S
+filter2d_accel_fifo_w8_d2_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w72_d3_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w8_d64_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_fifo_w32_d2_S
+filter2d_accel_start_for_WriteToMem_U0
+filter2d_accel_start_for_Window2D_U0
+filter2d_accel_start_for_Filter2D_U0
+filter2d_accel_msrc_m_axi
+filter2d_accel_CTRL_s_axi
+entry_proc
+ReadFromMem_Pipeline_read_coefs
+ReadFromMem_Pipeline_read_image
+ReadFromMem
+Window2D_Pipeline_update_window
+Window2D
+Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1
+Filter2D_Pipeline_Loop1_Loop2
+Filter2D
+WriteToMem_Pipeline_write_image
+WriteToMem
+filter2d_accel
+' rtl_lang='both' bootstrap_tcl='false' outdir='' outfilename=''
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/global.setting.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/global.setting.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/top-io-be.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.compgen.dataonly.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.compgen.dataonly.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.rtl_wrap.cfg.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.compgen.dataonly.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/entry_proc.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_coefs.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem_Pipeline_read_image.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/ReadFromMem.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D_Pipeline_update_window.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Window2D.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D_Pipeline_Loop1_Loop2.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/Filter2D.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem_Pipeline_write_image.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/WriteToMem.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.tbgen.tcl 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/global.setting.tcl 
+Execute       ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute       ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d_accel.constraint.tcl 
+Execute       sc_get_clocks filter2d_accel 
+Execute       source D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/global.setting.tcl 
+INFO-FLOW: DBG:PROC: ::HLSREPORTS::add_csynth_report_sections bind_info_dict='adapter_nodes {{BINDTYPE adapter ID {} IMPL {} LATENCY {} OPTYPE {} PRAGMA {} RTLNAME CTRL_s_axi_U SOURCE {} VARIABLE {} LOOP {} BUNDLEDNAME CTRL DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE s_axilite STORAGESIZE {} STORAGEUSAGE interface DISPNAME {bind_adapter }} {BINDTYPE adapter ID {} IMPL {} LATENCY {} OPTYPE {} PRAGMA {} RTLNAME msrc_m_axi_U SOURCE {} VARIABLE {} LOOP {} BUNDLEDNAME msrc DSP 0 BRAM 3 URAM 0 STORAGESUBTYPE m_axi STORAGESIZE {} STORAGEUSAGE interface DISPNAME {bind_adapter }}} cache_nodes {} report_dict {TOPINST filter2d_accel MODULE2INSTS {filter2d_accel filter2d_accel entry_proc entry_proc_U0 ReadFromMem ReadFromMem_U0 ReadFromMem_Pipeline_read_coefs grp_ReadFromMem_Pipeline_read_coefs_fu_148 ReadFromMem_Pipeline_read_image grp_ReadFromMem_Pipeline_read_image_fu_156 Window2D Window2D_U0 Window2D_Pipeline_update_window grp_Window2D_Pipeline_update_window_fu_116 Filter2D Filter2D_U0 Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 grp_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_fu_148 Filter2D_Pipeline_Loop1_Loop2 grp_Filter2D_Pipeline_Loop1_Loop2_fu_163 WriteToMem WriteToMem_U0 WriteToMem_Pipeline_write_image grp_WriteToMem_Pipeline_write_image_fu_94} INST2MODULE {filter2d_accel filter2d_accel entry_proc_U0 entry_proc ReadFromMem_U0 ReadFromMem grp_ReadFromMem_Pipeline_read_coefs_fu_148 ReadFromMem_Pipeline_read_coefs grp_ReadFromMem_Pipeline_read_image_fu_156 ReadFromMem_Pipeline_read_image Window2D_U0 Window2D grp_Window2D_Pipeline_update_window_fu_116 Window2D_Pipeline_update_window Filter2D_U0 Filter2D grp_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_fu_148 Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 grp_Filter2D_Pipeline_Loop1_Loop2_fu_163 Filter2D_Pipeline_Loop1_Loop2 WriteToMem_U0 WriteToMem grp_WriteToMem_Pipeline_write_image_fu_94 WriteToMem_Pipeline_write_image} INSTDATA {filter2d_accel {DEPTH 1 CHILDREN {entry_proc_U0 ReadFromMem_U0 Window2D_U0 Filter2D_U0 WriteToMem_U0}} entry_proc_U0 {DEPTH 2 CHILDREN {}} ReadFromMem_U0 {DEPTH 2 CHILDREN {grp_ReadFromMem_Pipeline_read_coefs_fu_148 grp_ReadFromMem_Pipeline_read_image_fu_156}} grp_ReadFromMem_Pipeline_read_coefs_fu_148 {DEPTH 3 CHILDREN {}} grp_ReadFromMem_Pipeline_read_image_fu_156 {DEPTH 3 CHILDREN {}} Window2D_U0 {DEPTH 2 CHILDREN grp_Window2D_Pipeline_update_window_fu_116} grp_Window2D_Pipeline_update_window_fu_116 {DEPTH 3 CHILDREN {}} Filter2D_U0 {DEPTH 2 CHILDREN {grp_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_fu_148 grp_Filter2D_Pipeline_Loop1_Loop2_fu_163}} grp_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_fu_148 {DEPTH 3 CHILDREN {}} grp_Filter2D_Pipeline_Loop1_Loop2_fu_163 {DEPTH 3 CHILDREN {}} WriteToMem_U0 {DEPTH 2 CHILDREN grp_WriteToMem_Pipeline_write_image_fu_94} grp_WriteToMem_Pipeline_write_image_fu_94 {DEPTH 3 CHILDREN {}}} MODULEDATA {ReadFromMem_Pipeline_read_coefs {BINDINFO {{BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE seteq PRAGMA {} RTLNAME icmp_ln29_fu_79_p2 SOURCE filter2d.cpp:29 VARIABLE icmp_ln29 LOOP read_coefs BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op seteq} VISIBLE false} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln29_fu_85_p2 SOURCE filter2d.cpp:29 VARIABLE add_ln29 LOOP read_coefs BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true}} AREA {DSP 0 BRAM 0 URAM 0}} ReadFromMem_Pipeline_read_image {BINDINFO {{BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE setlt PRAGMA {} RTLNAME icmp_ln39_fu_96_p2 SOURCE filter2d.cpp:39 VARIABLE icmp_ln39 LOOP read_image BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op setlt} VISIBLE false} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln39_fu_102_p2 SOURCE filter2d.cpp:39 VARIABLE add_ln39 LOOP read_image BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true}} AREA {DSP 0 BRAM 0 URAM 0}} ReadFromMem {BINDINFO {{BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE sub PRAGMA {} RTLNAME sub_ln35_fu_178_p2 SOURCE filter2d.cpp:35 VARIABLE sub_ln35 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op sub} VISIBLE true} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE sub PRAGMA {} RTLNAME sub_ln35_1_fu_194_p2 SOURCE filter2d.cpp:35 VARIABLE sub_ln35_1 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op sub} VISIBLE true} {BINDTYPE op ID {} IMPL auto_sel LATENCY 0 OPTYPE select PRAGMA {} RTLNAME select_ln35_fu_210_p3 SOURCE filter2d.cpp:35 VARIABLE select_ln35 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op select} VISIBLE false} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_26s_26s_26_1_1_U9 SOURCE filter2d.cpp:35 VARIABLE mul512 LOOP {} BUNDLEDNAME {} DSP 3 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE setgt PRAGMA {} RTLNAME icmp_ln39_fu_238_p2 SOURCE filter2d.cpp:39 VARIABLE icmp_ln39 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op setgt} VISIBLE false} {BINDTYPE op ID {} IMPL auto_sel LATENCY 0 OPTYPE select PRAGMA {} RTLNAME empty_86_fu_250_p3 SOURCE filter2d.cpp:39 VARIABLE empty_86 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op select} VISIBLE false}} AREA {DSP 3 BRAM 0 URAM 0}} Window2D_Pipeline_update_window {BINDINFO {{BINDTYPE storage ID {} IMPL auto LATENCY 1 OPTYPE ram_s2p PRAGMA {} RTLNAME LineBuffer_1_U SOURCE filter2d.cpp:78 VARIABLE LineBuffer_1 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 1 URAM 0 STORAGESUBTYPE {} STORAGESIZE {8 128 1} STORAGEUSAGE {ram_s2p array} DISPNAME {bind_storage ram_s2p} VISIBLE true} {BINDTYPE storage ID {} IMPL auto LATENCY 1 OPTYPE ram_s2p PRAGMA {} RTLNAME LineBuffer_U SOURCE filter2d.cpp:78 VARIABLE LineBuffer LOOP {} BUNDLEDNAME {} DSP 0 BRAM 1 URAM 0 STORAGESUBTYPE {} STORAGESIZE {8 128 1} STORAGEUSAGE {ram_s2p array} DISPNAME {bind_storage ram_s2p} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE seteq PRAGMA {} RTLNAME icmp_ln95_fu_192_p2 SOURCE filter2d.cpp:95 VARIABLE icmp_ln95 LOOP update_window BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op seteq} VISIBLE false} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME n_3_fu_197_p2 SOURCE filter2d.cpp:95 VARIABLE n_3 LOOP update_window BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE setlt PRAGMA {} RTLNAME icmp_ln119_fu_209_p2 SOURCE filter2d.cpp:119 VARIABLE icmp_ln119 LOOP update_window BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op setlt} VISIBLE false} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE seteq PRAGMA {} RTLNAME icmp_ln119_1_fu_224_p2 SOURCE filter2d.cpp:119 VARIABLE icmp_ln119_1 LOOP update_window BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op seteq} VISIBLE false} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE or PRAGMA {} RTLNAME or_ln119_fu_230_p2 SOURCE filter2d.cpp:119 VARIABLE or_ln119 LOOP update_window BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op or} VISIBLE false} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE seteq PRAGMA {} RTLNAME icmp_ln125_fu_236_p2 SOURCE filter2d.cpp:125 VARIABLE icmp_ln125 LOOP update_window BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op seteq} VISIBLE false} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln128_fu_241_p2 SOURCE filter2d.cpp:128 VARIABLE add_ln128 LOOP update_window BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL auto_sel LATENCY 0 OPTYPE select PRAGMA {} RTLNAME select_ln125_fu_247_p3 SOURCE filter2d.cpp:125 VARIABLE select_ln125 LOOP update_window BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op select} VISIBLE false}} AREA {DSP 0 BRAM 2 URAM 0}} Window2D {BINDINFO {{BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME ramp_up_fu_156_p2 SOURCE filter2d.cpp:88 VARIABLE ramp_up LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 1 OPTYPE mul PRAGMA {} RTLNAME mul_32s_32s_32_2_1_U28 SOURCE filter2d.cpp:89 VARIABLE num_pixels LOOP {} BUNDLEDNAME {} DSP 3 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME sub_fu_163_p2 SOURCE {} VARIABLE sub LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE seteq PRAGMA {} RTLNAME icmp_ln95_fu_169_p2 SOURCE filter2d.cpp:95 VARIABLE icmp_ln95 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op seteq} VISIBLE false}} AREA {DSP 3 BRAM 2 URAM 0}} Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1 {BINDINFO {{BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE seteq PRAGMA {} RTLNAME icmp_ln151_fu_193_p2 SOURCE filter2d.cpp:151 VARIABLE icmp_ln151 LOOP load_coefs_VITIS_LOOP_152_1 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op seteq} VISIBLE false} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln151_fu_199_p2 SOURCE filter2d.cpp:151 VARIABLE add_ln151 LOOP load_coefs_VITIS_LOOP_152_1 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE seteq PRAGMA {} RTLNAME icmp_ln152_fu_211_p2 SOURCE filter2d.cpp:152 VARIABLE icmp_ln152 LOOP load_coefs_VITIS_LOOP_152_1 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op seteq} VISIBLE false} {BINDTYPE op ID {} IMPL auto_sel LATENCY 0 OPTYPE select PRAGMA {} RTLNAME select_ln151_fu_217_p3 SOURCE filter2d.cpp:151 VARIABLE select_ln151 LOOP load_coefs_VITIS_LOOP_152_1 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op select} VISIBLE false} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln151_1_fu_225_p2 SOURCE filter2d.cpp:151 VARIABLE add_ln151_1 LOOP load_coefs_VITIS_LOOP_152_1 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL auto_sel LATENCY 0 OPTYPE select PRAGMA {} RTLNAME select_ln151_1_fu_231_p3 SOURCE filter2d.cpp:151 VARIABLE select_ln151_1 LOOP load_coefs_VITIS_LOOP_152_1 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op select} VISIBLE false} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln152_fu_239_p2 SOURCE filter2d.cpp:152 VARIABLE add_ln152 LOOP load_coefs_VITIS_LOOP_152_1 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true}} AREA {DSP 0 BRAM 0 URAM 0}} Filter2D_Pipeline_Loop1_Loop2 {BINDINFO {{BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE seteq PRAGMA {} RTLNAME icmp_ln160_fu_213_p2 SOURCE filter2d.cpp:160 VARIABLE icmp_ln160 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op seteq} VISIBLE false} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln160_fu_219_p2 SOURCE filter2d.cpp:160 VARIABLE add_ln160 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U50 SOURCE filter2d.cpp:184 VARIABLE mul_ln184 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_8ns_8s_16_1_1_U46 SOURCE filter2d.cpp:184 VARIABLE mul_ln184_1 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_8ns_8s_16_1_1_U47 SOURCE filter2d.cpp:184 VARIABLE mul_ln184_2 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U51 SOURCE filter2d.cpp:184 VARIABLE mul_ln184_3 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_8s_16ns_16_4_1_U54 SOURCE filter2d.cpp:184 VARIABLE mul_ln184_4 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_8ns_8s_16_1_1_U48 SOURCE filter2d.cpp:184 VARIABLE mul_ln184_5 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U52 SOURCE filter2d.cpp:184 VARIABLE mul_ln184_6 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_8ns_8s_16_1_1_U49 SOURCE filter2d.cpp:184 VARIABLE mul_ln184_7 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U53 SOURCE filter2d.cpp:184 VARIABLE mul_ln184_8 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U50 SOURCE filter2d.cpp:184 VARIABLE add_ln184 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U51 SOURCE filter2d.cpp:184 VARIABLE add_ln184_1 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U52 SOURCE filter2d.cpp:184 VARIABLE add_ln184_3 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U53 SOURCE filter2d.cpp:184 VARIABLE add_ln184_4 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL dsp_slice LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_8s_16ns_16_4_1_U54 SOURCE filter2d.cpp:184 VARIABLE add_ln184_5 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln184_6_fu_365_p2 SOURCE filter2d.cpp:184 VARIABLE add_ln184_6 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE setlt PRAGMA {} RTLNAME icmp_ln187_fu_386_p2 SOURCE filter2d.cpp:187 VARIABLE icmp_ln187 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op setlt} VISIBLE false} {BINDTYPE op ID {} IMPL auto_sel LATENCY 0 OPTYPE select PRAGMA {} RTLNAME select_ln187_fu_396_p3 SOURCE filter2d.cpp:187 VARIABLE select_ln187 LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op select} VISIBLE false} {BINDTYPE op ID {} IMPL auto_sel LATENCY 0 OPTYPE select PRAGMA {} RTLNAME outpix_fu_404_p3 SOURCE filter2d.cpp:187 VARIABLE outpix LOOP Loop1_Loop2 BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op select} VISIBLE false}} AREA {DSP 5 BRAM 0 URAM 0}} WriteToMem_Pipeline_write_image {BINDINFO {{BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE setlt PRAGMA {} RTLNAME icmp_ln60_fu_114_p2 SOURCE filter2d.cpp:60 VARIABLE icmp_ln60 LOOP write_image BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op setlt} VISIBLE false} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln60_fu_120_p2 SOURCE filter2d.cpp:60 VARIABLE add_ln60 LOOP write_image BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln63_fu_130_p2 SOURCE filter2d.cpp:63 VARIABLE add_ln63 LOOP write_image BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE printint PRAGMA {} RTLNAME printint_U76 SOURCE {D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h:27} VARIABLE _ln27 LOOP write_image BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op printint} VISIBLE false} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE printint PRAGMA {} RTLNAME printint_U77 SOURCE {D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h:27} VARIABLE _ln27 LOOP write_image BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op printint} VISIBLE false}} AREA {DSP 0 BRAM 0 URAM 0}} WriteToMem {BINDINFO {{BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME sub_fu_108_p2 SOURCE {} VARIABLE sub LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME sub3_fu_114_p2 SOURCE {} VARIABLE sub3 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op add} VISIBLE true} {BINDTYPE op ID {} IMPL auto LATENCY 1 OPTYPE mul PRAGMA {} RTLNAME mul_32s_32s_32_2_1_U83 SOURCE {} VARIABLE mul LOOP {} BUNDLEDNAME {} DSP 3 BRAM 0 URAM 0 STORAGESUBTYPE {} DISPNAME {bind_op mul} VISIBLE true}} AREA {DSP 3 BRAM 0 URAM 0}} filter2d_accel {BINDINFO {{BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME dst_c_U SOURCE filter2d.cpp:213 VARIABLE dst_c LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {scalar prop} STORAGESIZE {64 5 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME coefs_stream_U SOURCE filter2d.cpp:217 VARIABLE coefs_stream LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE stream STORAGESIZE {8 3 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME pixel_stream_U SOURCE filter2d.cpp:218 VARIABLE pixel_stream LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE stream STORAGESIZE {8 2 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME height_c2_U SOURCE filter2d.cpp:213 VARIABLE height_c2 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {scalar prop} STORAGESIZE {32 2 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME width_c4_U SOURCE filter2d.cpp:213 VARIABLE width_c4 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {scalar prop} STORAGESIZE {32 2 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME window_stream_U SOURCE :0 VARIABLE window_stream LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE stream STORAGESIZE {72 3 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME height_c1_U SOURCE filter2d.cpp:213 VARIABLE height_c1 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {scalar prop} STORAGESIZE {32 2 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME width_c3_U SOURCE filter2d.cpp:213 VARIABLE width_c3 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {scalar prop} STORAGESIZE {32 2 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME output_stream_U SOURCE filter2d.cpp:220 VARIABLE output_stream LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE stream STORAGESIZE {8 64 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME height_c_U SOURCE filter2d.cpp:213 VARIABLE height_c LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {scalar prop} STORAGESIZE {32 2 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME width_c_U SOURCE filter2d.cpp:213 VARIABLE width_c LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 STORAGESUBTYPE {scalar prop} STORAGESIZE {32 2 1} STORAGEUSAGE {fifo channel} DISPNAME {bind_storage fifo} VISIBLE true}} AREA {DSP 14 BRAM 5 URAM 0}} entry_proc {AREA {DSP 0 BRAM 0 URAM 0}} Filter2D {AREA {DSP 5 BRAM 0 URAM 0}}}}'
+INFO-FLOW: DBG:PUTS:      update_csynth_reports json2rpt_hw_sw_interfaces
+Execute       send_msg_by_id INFO @200-1603@%s  and missed bursts 
+INFO: [HLS 200-1603] Design has inferred MAXI bursts and missed bursts, see Vitis HLS GUI synthesis summary report for detailed information.
+INFO-FLOW: Running: gen_csynth_sec_pragma
+INFO-FLOW: Done: gen_csynth_sec_pragma time: 0 seconds per iteration
+INFO-FLOW: DBG:PUTS:      update_csynth_reports wrote xml
+INFO-FLOW: DBG:PUTS:      update_csynth_reports appended to csynth rpt file
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.261 seconds; current allocated memory: 787.875 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for filter2d_accel.
+INFO: [VLOG 209-307] Generating Verilog RTL for filter2d_accel.
+Execute       syn_report -model filter2d_accel -printsummary 
+INFO: [HLS 200-789] **** Estimated Fmax: 136.99 MHz
+Command     autosyn done; 14.178 sec.
+Command   csynth_design done; 28.562 sec.
+Execute   close_project 
+Execute     close_solution 
+Execute       cleanup_all 
+Execute       cleanup_all 

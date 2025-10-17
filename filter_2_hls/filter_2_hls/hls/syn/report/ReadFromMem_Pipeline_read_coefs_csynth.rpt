@@ -1,0 +1,145 @@
+
+
+================================================================
+== Vitis HLS Report for 'ReadFromMem_Pipeline_read_coefs'
+================================================================
+* Date:           Mon Oct 13 19:55:54 2025
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        filter_2_hls
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  5.956 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |       11|       11|  0.110 us|  0.110 us|   10|   10|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+        |              |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |   Loop Name  |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- read_coefs  |        9|        9|         2|          1|          1|     9|       yes|
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     30|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     45|    -|
+|Register         |        -|    -|       7|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|       7|     75|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |add_ln29_fu_85_p2          |         +|   0|  0|  13|           4|           1|
+    |ap_block_pp0_stage0_01001  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln29_fu_79_p2         |      icmp|   0|  0|  13|           4|           4|
+    |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |Total                      |          |   0|  0|  30|          10|           8|
+    +---------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_i_1     |   9|          2|    4|          8|
+    |coefs_stream_blk_n       |   9|          2|    1|          2|
+    |i_fu_46                  |   9|          2|    4|          8|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  45|         10|   11|         22|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------+---+----+-----+-----------+
+    |           Name          | FF| LUT| Bits| Const Bits|
+    +-------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                |  1|   0|    1|          0|
+    |ap_done_reg              |  1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1  |  1|   0|    1|          0|
+    |i_fu_46                  |  4|   0|    4|          0|
+    +-------------------------+---+----+-----+-----------+
+    |Total                    |  7|   0|    7|          0|
+    +-------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------------+-----+-----+------------+---------------------------------+--------------+
+|          RTL Ports          | Dir | Bits|  Protocol  |          Source Object          |    C Type    |
++-----------------------------+-----+-----+------------+---------------------------------+--------------+
+|ap_clk                       |   in|    1|  ap_ctrl_hs|  ReadFromMem_Pipeline_read_coefs|  return value|
+|ap_rst                       |   in|    1|  ap_ctrl_hs|  ReadFromMem_Pipeline_read_coefs|  return value|
+|ap_start                     |   in|    1|  ap_ctrl_hs|  ReadFromMem_Pipeline_read_coefs|  return value|
+|ap_done                      |  out|    1|  ap_ctrl_hs|  ReadFromMem_Pipeline_read_coefs|  return value|
+|ap_idle                      |  out|    1|  ap_ctrl_hs|  ReadFromMem_Pipeline_read_coefs|  return value|
+|ap_ready                     |  out|    1|  ap_ctrl_hs|  ReadFromMem_Pipeline_read_coefs|  return value|
+|coefs_stream_din             |  out|    8|     ap_fifo|                     coefs_stream|       pointer|
+|coefs_stream_full_n          |   in|    1|     ap_fifo|                     coefs_stream|       pointer|
+|coefs_stream_write           |  out|    1|     ap_fifo|                     coefs_stream|       pointer|
+|coefs_stream_num_data_valid  |   in|   32|     ap_fifo|                     coefs_stream|       pointer|
+|coefs_stream_fifo_cap        |   in|   32|     ap_fifo|                     coefs_stream|       pointer|
+|kernel_address0              |  out|    4|   ap_memory|                           kernel|         array|
+|kernel_ce0                   |  out|    1|   ap_memory|                           kernel|         array|
+|kernel_q0                    |   in|    8|   ap_memory|                           kernel|         array|
++-----------------------------+-----+-----+------------+---------------------------------+--------------+
+

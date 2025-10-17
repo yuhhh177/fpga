@@ -1,0 +1,114 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:40:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="ReadFromMem" ARG_PragmaIsValid="1" ARG_PragmaOptions="max=16384" ARG_PragmaType="loop_tripcount" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:61:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="WriteToMem" ARG_PragmaIsValid="1" ARG_PragmaOptions="max= 15876" ARG_PragmaType="loop_tripcount" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:79:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Window2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=LineBuffer dim=1 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:80:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Window2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=LineBuffer inter false" ARG_PragmaType="dependence" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:81:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Window2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=LineBuffer intra false" ARG_PragmaType="dependence" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:97:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Window2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="max=max_iterations" ARG_PragmaType="loop_tripcount" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:98:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Window2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:147:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Filter2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=coeffs complete dim=0" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:153:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Filter2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:162:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Filter2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="max=126" ARG_PragmaType="loop_tripcount" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:167:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Filter2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="max=126" ARG_PragmaType="loop_tripcount" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:168:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Filter2D" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=filter2d_accel" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:206:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=m_axi bundle=msrc depth=16384 port=src" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:207:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=m_axi bundle=msrc depth=15876 port=dst" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:208:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=kernel bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:209:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=height bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:210:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=width bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:211:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=return bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:213:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="filter2d.cpp:174:20" msg_body="Loop 'Loop3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="Loop3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="filter2d.cpp:178:24" msg_body="Loop 'Loop4' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="Loop4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="filter2d.cpp:105:27" msg_body="Loop 'VITIS_LOOP_105_1' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_105_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="filter2d.cpp:106:31" msg_body="Loop 'VITIS_LOOP_106_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_106_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="filter2d.cpp:113:27" msg_body="Loop 'VITIS_LOOP_113_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_113_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_LOOP_TRIPCOUNT" msg_id="214-398" msg_severity="WARNING" msg_loc="filter2d.cpp:141:0" msg_body="Updating loop lower bound from 0 to 126 for loop 'Loop2' (filter2d.cpp:165:16) in function 'Filter2D'.">
+        <args LoopLoc="filter2d.cpp:165:16" LoopName="Loop2" NewBound="126" OldBound="0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_LOOP_TRIPCOUNT" msg_id="214-398" msg_severity="WARNING" msg_loc="filter2d.cpp:141:0" msg_body="Updating loop lower bound from 0 to 126 for loop 'Loop1' (filter2d.cpp:160:12) in function 'Filter2D'.">
+        <args LoopLoc="filter2d.cpp:160:12" LoopName="Loop1" NewBound="126" OldBound="0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="filter2d.cpp:141:0" msg_body="Unrolling loop 'Loop3' (filter2d.cpp:174:20) in function 'Filter2D' completely with a factor of 3">
+        <args Factor="3" LoopLoc="filter2d.cpp:174:20" LoopName="Loop3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="filter2d.cpp:141:0" msg_body="Unrolling loop 'Loop4' (filter2d.cpp:178:24) in function 'Filter2D' completely with a factor of 3">
+        <args Factor="3" LoopLoc="filter2d.cpp:178:24" LoopName="Loop4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="filter2d.cpp:76:0" msg_body="Unrolling loop 'VITIS_LOOP_105_1' (filter2d.cpp:105:27) in function 'Window2D' completely with a factor of 3">
+        <args Factor="3" LoopLoc="filter2d.cpp:105:27" LoopName="VITIS_LOOP_105_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="filter2d.cpp:76:0" msg_body="Unrolling loop 'VITIS_LOOP_106_2' (filter2d.cpp:106:31) in function 'Window2D' completely with a factor of 2">
+        <args Factor="2" LoopLoc="filter2d.cpp:106:31" LoopName="VITIS_LOOP_106_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="filter2d.cpp:76:0" msg_body="Unrolling loop 'VITIS_LOOP_113_3' (filter2d.cpp:113:27) in function 'Window2D' completely with a factor of 2">
+        <args Factor="2" LoopLoc="filter2d.cpp:113:27" LoopName="VITIS_LOOP_113_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="filter2d.cpp:52:0" msg_body="Inlining function 'void hls::print&lt;int&gt;(char const*, int)' into 'WriteToMem(int, int, hls::stream&lt;unsigned char, 0&gt;&amp;, unsigned char*)'">
+        <args Callee="void hls::print&lt;int&gt;(char const*, int)" Callee-DebugLoc="File {D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h} Line 25 Column 0" Caller="WriteToMem(int, int, hls::stream&lt;unsigned char, 0&gt;&amp;, unsigned char*)" Caller-DebugLoc="File filter2d.cpp Line 52 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="filter2d.cpp:52:0" msg_body="Inlining function 'void hls::print&lt;unsigned char&gt;(char const*, unsigned char)' into 'WriteToMem(int, int, hls::stream&lt;unsigned char, 0&gt;&amp;, unsigned char*)'">
+        <args Callee="void hls::print&lt;unsigned char&gt;(char const*, unsigned char)" Callee-DebugLoc="File {D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h} Line 25 Column 0" Caller="WriteToMem(int, int, hls::stream&lt;unsigned char, 0&gt;&amp;, unsigned char*)" Caller-DebugLoc="File filter2d.cpp Line 52 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="filter2d.cpp:78:8" msg_body="Applying array_partition to 'LineBuffer': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="LineBuffer"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="filter2d.cpp:146:10" msg_body="Applying array_partition to 'coeffs': Complete partitioning on dimension 1. Complete partitioning on dimension 2.">
+        <args Dim="islist 1 2" Mode="islist Complete Complete" UOName="coeffs"/>
+    </msg>
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="filter2d.cpp:219:27" msg_body="Aggregating fifo (hls::stream) variable 'window_stream' with compact=bit mode in 72-bits">
+        <args AggregateTypeName="compact=bit" Bitwidth="72" HwTyName="fifo (hls::stream)" Name="window_stream"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

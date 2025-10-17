@@ -1,0 +1,10 @@
+<pragmas>
+<pragma file="filter2d.cpp" line="34" pragmaType="loop_tripcount" parentfunction="filter2d_accel" min="0" max="126" avg="63"/>
+<pragma file="filter2d.cpp" line="37" pragmaType="loop_tripcount" parentfunction="filter2d_accel" min="0" max="126" avg="63"/>
+<pragma file="filter2d.cpp" line="25" pragmaType="interface" parentfunction="filter2d_accel" mode="m_axi" port="kernel" bundle="" offset="" name="" depth="9" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="filter2d.cpp" line="26" pragmaType="interface" parentfunction="filter2d_accel" mode="m_axi" port="img_in" bundle="" offset="" name="" depth="16384" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="filter2d.cpp" line="27" pragmaType="interface" parentfunction="filter2d_accel" mode="m_axi" port="img_out" bundle="" offset="" name="" depth="15876" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="filter2d.cpp" line="28" pragmaType="interface" parentfunction="filter2d_accel" mode="s_axilite" port="rows" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="filter2d.cpp" line="29" pragmaType="interface" parentfunction="filter2d_accel" mode="s_axilite" port="cols" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="filter2d.cpp" line="30" pragmaType="interface" parentfunction="filter2d_accel" mode="s_axilite" port="" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+</pragmas>

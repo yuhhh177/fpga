@@ -1,0 +1,246 @@
+<ENTRY>
+{
+ "thisFile": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\filter_2_hls.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "10/13/25 19:55:25",
+ "timestampMillis": "1760356525017",
+ "buildStep": {
+  "cmdId": "e18d7adc-ea11-4358-b284-957fb3198d7f",
+  "name": "v++",
+  "logFile": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\logs\\filter_2_hls.steps.log",
+  "commandLine": "D:/amd/Vitis/2024.2/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config D:\\fpgaproject\\filter\\filter_2_hls\\hls_config.cfg --work_dir filter_2_hls ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "D:\\fpgaproject\\filter\\filter_2_hls\\hls_config.cfg",
+   "--work_dir",
+   "filter_2_hls"
+  ],
+  "iniFiles": [
+   {
+    "path": "D:/fpgaproject\\filter\\filter_2_hls\\hls_config.cfg",
+    "content": "part=xc7z020clg400-1\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nsyn.top=filter2d_accel\nsyn.file=filter2d.cpp\nsyn.file=filter2d.h\ntb.file=filter2d_test.cpp"
+   }
+  ],
+  "cwd": "D:\\fpgaproject\\filter\\filter_2_hls"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "10/13/25 19:55:25",
+ "timestampMillis": "1760356525018",
+ "status": {
+  "cmdId": "e18d7adc-ea11-4358-b284-957fb3198d7f",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "10/13/25 19:55:34",
+ "timestampMillis": "1760356534241",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "filter2d_accel",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "D:/fpgaproject\\filter\\filter_2_hls\\filter2d.cpp",
+     "D:/fpgaproject\\filter\\filter_2_hls\\filter2d.h"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "10/13/25 19:55:34",
+ "timestampMillis": "1760356534243",
+ "buildStep": {
+  "cmdId": "5a1abeee-fc78-4062-9826-5d6379c3b9cd",
+  "name": "",
+  "logFile": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "D:\\fpgaproject\\filter\\filter_2_hls"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "10/13/25 19:55:34",
+ "timestampMillis": "1760356534244",
+ "status": {
+  "cmdId": "5a1abeee-fc78-4062-9826-5d6379c3b9cd",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "10/13/25 19:55:34",
+ "timestampMillis": "1760356534244",
+ "report": {
+  "path": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "10/13/25 19:55:34",
+ "timestampMillis": "1760356534245",
+ "report": {
+  "path": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "10/13/25 19:55:34",
+ "timestampMillis": "1760356534246",
+ "report": {
+  "path": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "10/13/25 19:56:02",
+ "timestampMillis": "1760356562805",
+ "report": {
+  "path": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "10/13/25 19:56:02",
+ "timestampMillis": "1760356562806",
+ "report": {
+  "path": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "10/13/25 19:56:02",
+ "timestampMillis": "1760356562807",
+ "report": {
+  "path": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "10/13/25 19:56:02",
+ "timestampMillis": "1760356562808",
+ "status": {
+  "cmdId": "5a1abeee-fc78-4062-9826-5d6379c3b9cd",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "10/13/25 19:56:03",
+ "timestampMillis": "1760356563018",
+ "status": {
+  "cmdId": "e18d7adc-ea11-4358-b284-957fb3198d7f",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "10/13/25 19:56:03",
+ "timestampMillis": "1760356563074",
+ "report": {
+  "path": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\reports\\v++_compile_filter_2_hls_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "10/13/25 19:56:03",
+ "timestampMillis": "1760356563076",
+ "report": {
+  "path": "D:/fpgaproject\\filter\\filter_2_hls\\filter_2_hls\\reports\\.db\\v++_compile_filter_2_hls_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

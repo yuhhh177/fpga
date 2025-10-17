@@ -1,0 +1,12 @@
+{
+  "name": "filter_1_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "filter2d_accel"
+  },
+  "template": "empty_hls_component"
+}

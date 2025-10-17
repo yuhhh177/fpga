@@ -1,0 +1,85 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "2 3 6 1",
+    "file": "filter2d.cpp",
+    "fileloc": 197,
+    "instructions": 23,
+    "name": "filter2d_accel",
+    "total_instructions": 242
+  },
+  "1": {
+    "basicblocks": 4,
+    "calls": "4 5",
+    "file": "filter2d.cpp",
+    "fileloc": 46,
+    "instructions": 21,
+    "name": "WriteToMem",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 26
+  },
+  "2": {
+    "basicblocks": 6,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 16,
+    "instructions": 28,
+    "loads": {
+      "L": 2
+    },
+    "name": "ReadFromMem",
+    "total_instructions": 28
+  },
+  "3": {
+    "basicblocks": 9,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 71,
+    "instructions": 57,
+    "loads": {
+      "G": 1,
+      "L": 2
+    },
+    "name": "Window2D",
+    "stores": {
+      "G": 1,
+      "L": 2
+    },
+    "total_instructions": 57
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_print.h",
+    "fileloc": 25,
+    "instructions": 2,
+    "name": "print<int>",
+    "total_instructions": 2
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "hls_print.h",
+    "fileloc": 25,
+    "instructions": 3,
+    "name": "print<unsigned char>",
+    "total_instructions": 3
+  },
+  "6": {
+    "basicblocks": 9,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 134,
+    "instructions": 108,
+    "loads": {
+      "L": 9
+    },
+    "name": "Filter2D",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 108
+  }
+}

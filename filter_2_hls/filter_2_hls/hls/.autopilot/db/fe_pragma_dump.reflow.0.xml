@@ -1,0 +1,41 @@
+<pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<unsigned char, 64>::stream()" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="stream" parentfunction="hls::stream<unsigned char, 64>::stream()" depth="64" type="fifo" variable="this"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="filter2d.cpp" line="213" pragmaType="dataflow" parentfunction="filter2d_accel" disable_start_propagation="0"/>
+<pragma file="filter2d.cpp" line="206" pragmaType="interface" parentfunction="filter2d_accel" mode="m_axi" port="src" bundle="msrc" offset="" name="" depth="16384" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="filter2d.cpp" line="207" pragmaType="interface" parentfunction="filter2d_accel" mode="m_axi" port="dst" bundle="msrc" offset="" name="" depth="15876" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="filter2d.cpp" line="208" pragmaType="interface" parentfunction="filter2d_accel" mode="s_axilite" port="kernel" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="filter2d.cpp" line="209" pragmaType="interface" parentfunction="filter2d_accel" mode="s_axilite" port="height" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="filter2d.cpp" line="210" pragmaType="interface" parentfunction="filter2d_accel" mode="s_axilite" port="width" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="filter2d.cpp" line="211" pragmaType="interface" parentfunction="filter2d_accel" mode="s_axilite" port="" bundle="CTRL" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="filter2d.cpp" line="162" pragmaType="loop_tripcount" parentfunction="Filter2D" min="0" max="126" avg="63"/>
+<pragma file="filter2d.cpp" line="168" pragmaType="pipeline" parentfunction="Filter2D" off="0" ii="1" rewind="0" style=""/>
+<pragma file="filter2d.cpp" line="167" pragmaType="loop_tripcount" parentfunction="Filter2D" min="0" max="126" avg="63"/>
+<pragma file="filter2d.cpp" line="153" pragmaType="pipeline" parentfunction="Filter2D" off="0" ii="1" rewind="0" style=""/>
+<pragma file="filter2d.cpp" line="147" pragmaType="array_partition" parentfunction="Filter2D" dim="0" factor="0" mode="complete" dynamic="0" variable="coeffs"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<unsigned char, 2>::stream()" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="stream" parentfunction="hls::stream<unsigned char, 2>::stream()" depth="2" type="fifo" variable="this"/>
+<pragma file="filter2d.cpp" line="98" pragmaType="pipeline" parentfunction="Window2D" off="0" ii="1" rewind="0" style=""/>
+<pragma file="filter2d.cpp" line="97" pragmaType="loop_tripcount" parentfunction="Window2D" min="0" max="16513" avg="8256"/>
+<pragma file="filter2d.cpp" line="79" pragmaType="array_partition" parentfunction="Window2D" dim="1" factor="0" mode="complete" dynamic="0" variable="LineBuffer"/>
+<pragma file="filter2d.cpp" line="80" pragmaType="dependence" parentfunction="Window2D" class="" direction="NODIR" type="inter" distance="0" variable="LineBuffer"/>
+<pragma file="filter2d.cpp" line="81" pragmaType="dependence" parentfunction="Window2D" class="" direction="NODIR" type="intra" distance="0" variable="LineBuffer"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<window, 3>::stream()" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="stream" parentfunction="hls::stream<window, 3>::stream()" depth="3" type="fifo" variable="this"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<char, 3>::stream()" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="stream" parentfunction="hls::stream<char, 3>::stream()" depth="3" type="fifo" variable="this"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
+<pragma file="filter2d.cpp" line="40" pragmaType="loop_tripcount" parentfunction="ReadFromMem" min="0" max="16384" avg="8192"/>
+<pragma file="filter2d.cpp" line="61" pragmaType="loop_tripcount" parentfunction="WriteToMem" min="0" max="15876" avg="7938"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<char, 0>::stream()" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<window, 0>::stream()" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<unsigned char, 0>::stream()" off="0" region="0" recursive="0"/>
+</pragmas>

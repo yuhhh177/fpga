@@ -1,0 +1,20 @@
+D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp:28236:9: warning: Added loop label VITIS_LOOP_105_1:   [xilinx-label-all-loops]
+        for(int i = 0; i < 3; i++) {
+        ^~~
+        VITIS_LOOP_105_1: 
+D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp:28236:9: note: FIX-IT applied suggested code changes
+D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp:28237:13: warning: Added loop label VITIS_LOOP_106_2:   [xilinx-label-all-loops]
+            for(int j = 0; j < 3 -1; j++) {
+            ^~~
+            VITIS_LOOP_106_2: 
+D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp:28237:13: note: FIX-IT applied suggested code changes
+D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp:28244:9: warning: Added loop label VITIS_LOOP_113_3:   [xilinx-label-all-loops]
+        for(int i = 0; i < 3 -1; i++) {
+        ^~~
+        VITIS_LOOP_113_3: 
+D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp:28244:9: note: FIX-IT applied suggested code changes
+D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp:28283:9: warning: Added loop label VITIS_LOOP_152_1:   [xilinx-label-all-loops]
+        for (char j=0; j<3; j++) {
+        ^~~
+        VITIS_LOOP_152_1: 
+D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp:28283:9: note: FIX-IT applied suggested code changes
