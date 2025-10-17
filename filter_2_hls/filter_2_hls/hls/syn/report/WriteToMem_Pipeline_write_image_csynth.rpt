@@ -1,0 +1,220 @@
+
+
+================================================================
+== Vitis HLS Report for 'WriteToMem_Pipeline_write_image'
+================================================================
+* Date:           Mon Oct 13 19:55:58 2025
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        filter_2_hls
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.300 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+----------+-----+-------+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute)  |   Interval  |                    Pipeline                    |
+    |   min   |   max   |    min    |    max   | min |  max  |                      Type                      |
+    +---------+---------+-----------+----------+-----+-------+------------------------------------------------+
+    |        2|    15884|  20.000 ns|  0.159 ms|    1|  15877|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+-----------+----------+-----+-------+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +---------------+---------+---------+----------+-----------+-----------+-----------+----------+
+        |               |  Latency (cycles) | Iteration|  Initiation Interval  |    Trip   |          |
+        |   Loop Name   |   min   |   max   |  Latency |  achieved |   target  |   Count   | Pipelined|
+        +---------------+---------+---------+----------+-----------+-----------+-----------+----------+
+        |- write_image  |        0|    15882|         8|          1|          1|  0 ~ 15876|       yes|
+        +---------------+---------+---------+----------+-----------+-----------+-----------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|    158|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     72|    -|
+|Register         |        -|    -|     120|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|     120|    230|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +--------------+----------+---------+----+---+----+-----+
+    |   Instance   |  Module  | BRAM_18K| DSP| FF| LUT| URAM|
+    +--------------+----------+---------+----+---+----+-----+
+    |printint_U76  |printint  |        0|   0|  0|   0|    0|
+    |printint_U77  |printint  |        0|   0|  0|   0|    0|
+    +--------------+----------+---------+----+---+----+-----+
+    |Total         |          |        0|   0|  0|   0|    0|
+    +--------------+----------+---------+----+---+----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +--------------------------------+----------+----+---+----+------------+------------+
+    |          Variable Name         | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------------+----------+----+---+----+------------+------------+
+    |add_ln60_fu_120_p2              |         +|   0|  0|  38|          31|           1|
+    |add_ln63_fu_130_p2              |         +|   0|  0|  71|          64|          64|
+    |ap_block_pp0_stage0_01001_grp1  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln60_fu_114_p2             |      icmp|   0|  0|  39|          32|          32|
+    |ap_block_pp0_stage0_11001       |        or|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001_grp1  |        or|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001_grp2  |        or|   0|  0|   2|           1|           1|
+    |ap_enable_pp0                   |       xor|   0|  0|   2|           1|           2|
+    +--------------------------------+----------+----+---+----+------------+------------+
+    |Total                           |          |   0|  0| 158|         132|         103|
+    +--------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_n_1     |   9|          2|   31|         62|
+    |msrc_blk_n_AW            |   9|          2|    1|          2|
+    |msrc_blk_n_B             |   9|          2|    1|          2|
+    |msrc_blk_n_W             |   9|          2|    1|          2|
+    |n_fu_64                  |   9|          2|   31|         62|
+    |output_stream_blk_n      |   9|          2|    1|          2|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  72|         16|   68|        136|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------------------------+----+----+-----+-----------+
+    |                    Name                   | FF | LUT| Bits| Const Bits|
+    +-------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                  |   1|   0|    1|          0|
+    |ap_block_pp0_stage0_subdone_grp1_done_reg  |   1|   0|    1|          0|
+    |ap_block_pp0_stage0_subdone_grp2_done_reg  |   1|   0|    1|          0|
+    |ap_done_reg                                |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter3                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter4                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter5                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter6                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter7                    |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter2_reg           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter3_reg           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter4_reg           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter5_reg           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter6_reg           |   1|   0|    1|          0|
+    |msrc_addr_reg_174                          |  64|   0|   64|          0|
+    |n_fu_64                                    |  31|   0|   31|          0|
+    |pix_reg_180                                |   8|   0|    8|          0|
+    +-------------------------------------------+----+----+-----+-----------+
+    |Total                                      | 120|   0|  120|          0|
+    +-------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++------------------------------+-----+-----+------------+---------------------------------+--------------+
+|           RTL Ports          | Dir | Bits|  Protocol  |          Source Object          |    C Type    |
++------------------------------+-----+-----+------------+---------------------------------+--------------+
+|ap_clk                        |   in|    1|  ap_ctrl_hs|  WriteToMem_Pipeline_write_image|  return value|
+|ap_rst                        |   in|    1|  ap_ctrl_hs|  WriteToMem_Pipeline_write_image|  return value|
+|ap_start                      |   in|    1|  ap_ctrl_hs|  WriteToMem_Pipeline_write_image|  return value|
+|ap_done                       |  out|    1|  ap_ctrl_hs|  WriteToMem_Pipeline_write_image|  return value|
+|ap_idle                       |  out|    1|  ap_ctrl_hs|  WriteToMem_Pipeline_write_image|  return value|
+|ap_ready                      |  out|    1|  ap_ctrl_hs|  WriteToMem_Pipeline_write_image|  return value|
+|output_stream_dout            |   in|    8|     ap_fifo|                    output_stream|       pointer|
+|output_stream_empty_n         |   in|    1|     ap_fifo|                    output_stream|       pointer|
+|output_stream_read            |  out|    1|     ap_fifo|                    output_stream|       pointer|
+|output_stream_num_data_valid  |   in|    7|     ap_fifo|                    output_stream|       pointer|
+|output_stream_fifo_cap        |   in|    7|     ap_fifo|                    output_stream|       pointer|
+|m_axi_msrc_0_AWVALID          |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWREADY          |   in|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWADDR           |  out|   64|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWID             |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWLEN            |  out|   32|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWSIZE           |  out|    3|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWBURST          |  out|    2|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWLOCK           |  out|    2|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWCACHE          |  out|    4|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWPROT           |  out|    3|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWQOS            |  out|    4|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWREGION         |  out|    4|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_AWUSER           |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_WVALID           |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_WREADY           |   in|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_WDATA            |  out|    8|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_WSTRB            |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_WLAST            |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_WID              |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_WUSER            |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARVALID          |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARREADY          |   in|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARADDR           |  out|   64|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARID             |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARLEN            |  out|   32|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARSIZE           |  out|    3|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARBURST          |  out|    2|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARLOCK           |  out|    2|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARCACHE          |  out|    4|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARPROT           |  out|    3|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARQOS            |  out|    4|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARREGION         |  out|    4|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_ARUSER           |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_RVALID           |   in|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_RREADY           |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_RDATA            |   in|    8|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_RLAST            |   in|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_RID              |   in|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_RFIFONUM         |   in|   11|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_RUSER            |   in|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_RRESP            |   in|    2|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_BVALID           |   in|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_BREADY           |  out|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_BRESP            |   in|    2|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_BID              |   in|    1|       m_axi|                             msrc|       pointer|
+|m_axi_msrc_0_BUSER            |   in|    1|       m_axi|                             msrc|       pointer|
+|mul                           |   in|   32|     ap_none|                              mul|        scalar|
+|dst_1                         |   in|   64|     ap_none|                            dst_1|        scalar|
++------------------------------+-----+-----+------------+---------------------------------+--------------+
+

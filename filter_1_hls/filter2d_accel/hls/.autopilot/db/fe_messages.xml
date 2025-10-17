@@ -1,0 +1,42 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=filter2d_accel" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:25:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=m_axi port=kernel depth=9" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:26:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=m_axi port=img_in depth=16384" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:27:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=m_axi port=img_out depth=15876" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:28:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=rows bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:29:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=cols bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:30:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=return bundle=CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:34:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="max=126" ARG_PragmaType="loop_tripcount" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="filter2d.cpp:37:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="filter2d_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="max=126" ARG_PragmaType="loop_tripcount" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="filter2d.cpp:39:24" msg_body="Loop 'VITIS_LOOP_39_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_39_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="filter2d.cpp:40:25" msg_body="Loop 'VITIS_LOOP_40_4' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_40_4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="filter2d.cpp:24:0" msg_body="Unrolling loop 'VITIS_LOOP_39_3' (filter2d.cpp:39:24) in function 'filter2d_accel' completely with a factor of 3">
+        <args Factor="3" LoopLoc="filter2d.cpp:39:24" LoopName="VITIS_LOOP_39_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="filter2d.cpp:24:0" msg_body="Unrolling loop 'VITIS_LOOP_40_4' (filter2d.cpp:40:25) in function 'filter2d_accel' completely with a factor of 3">
+        <args Factor="3" LoopLoc="filter2d.cpp:40:25" LoopName="VITIS_LOOP_40_4"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

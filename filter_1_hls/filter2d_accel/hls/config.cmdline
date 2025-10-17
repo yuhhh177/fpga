@@ -1,0 +1,3 @@
+relativeroot=D:/fpgaproject/filter/filter_1_hls
+original_argv=-c --mode hls --config D:\fpgaproject\filter\filter_1_hls\hls_config.cfg --work_dir filter2d_accel 
+

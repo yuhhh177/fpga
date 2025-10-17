@@ -1,0 +1,67 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "2 1 4 3",
+    "file": "filter2d.cpp",
+    "fileloc": 197,
+    "instructions": 28,
+    "name": "filter2d_accel",
+    "total_instructions": 270
+  },
+  "1": {
+    "basicblocks": 7,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 71,
+    "instructions": 61,
+    "loads": {
+      "G": 1,
+      "L": 2
+    },
+    "name": "Window2D",
+    "stores": {
+      "G": 1,
+      "L": 2
+    },
+    "total_instructions": 61
+  },
+  "2": {
+    "basicblocks": 6,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 16,
+    "instructions": 27,
+    "loads": {
+      "L": 2
+    },
+    "name": "ReadFromMem",
+    "total_instructions": 27
+  },
+  "3": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 46,
+    "instructions": 23,
+    "name": "WriteToMem",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 23
+  },
+  "4": {
+    "basicblocks": 25,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 134,
+    "instructions": 131,
+    "loads": {
+      "L": 9
+    },
+    "name": "Filter2D",
+    "stores": {
+      "L": 9
+    },
+    "total_instructions": 131
+  }
+}

@@ -1,0 +1,1393 @@
+
+
+================================================================
+== Vitis HLS Report for 'Filter2D'
+================================================================
+* Date:           Mon Oct 13 19:55:58 2025
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        filter_2_hls
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.299 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-------+-------+---------+
+    |  Latency (cycles) |  Latency (absolute) |    Interval   | Pipeline|
+    |   min   |   max   |    min   |    max   |  min  |  max  |   Type  |
+    +---------+---------+----------+----------+-------+-------+---------+
+    |    15899|    15899|  0.159 ms|  0.159 ms|  15899|  15899|       no|
+    +---------+---------+----------+----------+-------+-------+---------+
+
+    + Detail: 
+        * Instance: 
+        +----------------------------------------------------------+-----------------------------------------------+---------+---------+----------+----------+-------+-------+------------------------------------------------+
+        |                                                          |                                               |  Latency (cycles) |  Latency (absolute) |    Interval   |                    Pipeline                    |
+        |                         Instance                         |                     Module                    |   min   |   max   |    min   |    max   |  min  |  max  |                      Type                      |
+        +----------------------------------------------------------+-----------------------------------------------+---------+---------+----------+----------+-------+-------+------------------------------------------------+
+        |grp_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_fu_148  |Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1  |       11|       11|  0.110 us|  0.110 us|     10|     10|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_Filter2D_Pipeline_Loop1_Loop2_fu_163                  |Filter2D_Pipeline_Loop1_Loop2                  |    15884|    15884|  0.159 ms|  0.159 ms|  15877|  15877|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        +----------------------------------------------------------+-----------------------------------------------+---------+---------+----------+----------+-------+-------+------------------------------------------------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|      2|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    5|     436|    495|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     76|    -|
+|Register         |        -|    -|       8|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    5|     444|    573|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    2|      ~0|      1|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +----------------------------------------------------------+-----------------------------------------------+---------+----+-----+-----+-----+
+    |                         Instance                         |                     Module                    | BRAM_18K| DSP|  FF | LUT | URAM|
+    +----------------------------------------------------------+-----------------------------------------------+---------+----+-----+-----+-----+
+    |grp_Filter2D_Pipeline_Loop1_Loop2_fu_163                  |Filter2D_Pipeline_Loop1_Loop2                  |        0|   5|  349|  350|    0|
+    |grp_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_fu_148  |Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1  |        0|   0|   87|  145|    0|
+    +----------------------------------------------------------+-----------------------------------------------+---------+----+-----+-----+-----+
+    |Total                                                     |                                               |        0|   5|  436|  495|    0|
+    +----------------------------------------------------------+-----------------------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-----------------+----------+----+---+----+------------+------------+
+    |  Variable Name  | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |ap_block_state1  |        or|   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+    |Total            |          |   0|  0|   2|           1|           1|
+    +-----------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------+----+-----------+-----+-----------+
+    |      Name      | LUT| Input Size| Bits| Total Bits|
+    +----------------+----+-----------+-----+-----------+
+    |ap_NS_fsm       |  31|          6|    1|          6|
+    |ap_done         |   9|          2|    1|          2|
+    |height_blk_n    |   9|          2|    1|          2|
+    |height_c_blk_n  |   9|          2|    1|          2|
+    |width_blk_n     |   9|          2|    1|          2|
+    |width_c_blk_n   |   9|          2|    1|          2|
+    +----------------+----+-----------+-----+-----------+
+    |Total           |  76|         16|    6|         16|
+    +----------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-----------------------------------------------------------------------+---+----+-----+-----------+
+    |                                  Name                                 | FF| LUT| Bits| Const Bits|
+    +-----------------------------------------------------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                                                              |  5|   0|    5|          0|
+    |ap_done_reg                                                            |  1|   0|    1|          0|
+    |grp_Filter2D_Pipeline_Loop1_Loop2_fu_163_ap_start_reg                  |  1|   0|    1|          0|
+    |grp_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_fu_148_ap_start_reg  |  1|   0|    1|          0|
+    +-----------------------------------------------------------------------+---+----+-----+-----------+
+    |Total                                                                  |  8|   0|    8|          0|
+    +-----------------------------------------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++------------------------------+-----+-----+------------+---------------+--------------+
+|           RTL Ports          | Dir | Bits|  Protocol  | Source Object |    C Type    |
++------------------------------+-----+-----+------------+---------------+--------------+
+|ap_clk                        |   in|    1|  ap_ctrl_hs|       Filter2D|  return value|
+|ap_rst                        |   in|    1|  ap_ctrl_hs|       Filter2D|  return value|
+|ap_start                      |   in|    1|  ap_ctrl_hs|       Filter2D|  return value|
+|ap_done                       |  out|    1|  ap_ctrl_hs|       Filter2D|  return value|
+|ap_continue                   |   in|    1|  ap_ctrl_hs|       Filter2D|  return value|
+|ap_idle                       |  out|    1|  ap_ctrl_hs|       Filter2D|  return value|
+|ap_ready                      |  out|    1|  ap_ctrl_hs|       Filter2D|  return value|
+|width_dout                    |   in|   32|     ap_fifo|          width|       pointer|
+|width_empty_n                 |   in|    1|     ap_fifo|          width|       pointer|
+|width_read                    |  out|    1|     ap_fifo|          width|       pointer|
+|width_num_data_valid          |   in|    3|     ap_fifo|          width|       pointer|
+|width_fifo_cap                |   in|    3|     ap_fifo|          width|       pointer|
+|height_dout                   |   in|   32|     ap_fifo|         height|       pointer|
+|height_empty_n                |   in|    1|     ap_fifo|         height|       pointer|
+|height_read                   |  out|    1|     ap_fifo|         height|       pointer|
+|height_num_data_valid         |   in|    3|     ap_fifo|         height|       pointer|
+|height_fifo_cap               |   in|    3|     ap_fifo|         height|       pointer|
+|coefs_stream_dout             |   in|    8|     ap_fifo|   coefs_stream|       pointer|
+|coefs_stream_empty_n          |   in|    1|     ap_fifo|   coefs_stream|       pointer|
+|coefs_stream_read             |  out|    1|     ap_fifo|   coefs_stream|       pointer|
+|coefs_stream_num_data_valid   |   in|    3|     ap_fifo|   coefs_stream|       pointer|
+|coefs_stream_fifo_cap         |   in|    3|     ap_fifo|   coefs_stream|       pointer|
+|window_stream_dout            |   in|   72|     ap_fifo|  window_stream|       pointer|
+|window_stream_empty_n         |   in|    1|     ap_fifo|  window_stream|       pointer|
+|window_stream_read            |  out|    1|     ap_fifo|  window_stream|       pointer|
+|window_stream_num_data_valid  |   in|    3|     ap_fifo|  window_stream|       pointer|
+|window_stream_fifo_cap        |   in|    3|     ap_fifo|  window_stream|       pointer|
+|output_stream_din             |  out|    8|     ap_fifo|  output_stream|       pointer|
+|output_stream_full_n          |   in|    1|     ap_fifo|  output_stream|       pointer|
+|output_stream_write           |  out|    1|     ap_fifo|  output_stream|       pointer|
+|output_stream_num_data_valid  |   in|   32|     ap_fifo|  output_stream|       pointer|
+|output_stream_fifo_cap        |   in|   32|     ap_fifo|  output_stream|       pointer|
+|height_c_din                  |  out|   32|     ap_fifo|       height_c|       pointer|
+|height_c_full_n               |   in|    1|     ap_fifo|       height_c|       pointer|
+|height_c_write                |  out|    1|     ap_fifo|       height_c|       pointer|
+|height_c_num_data_valid       |   in|    3|     ap_fifo|       height_c|       pointer|
+|height_c_fifo_cap             |   in|    3|     ap_fifo|       height_c|       pointer|
+|width_c_din                   |  out|   32|     ap_fifo|        width_c|       pointer|
+|width_c_full_n                |   in|    1|     ap_fifo|        width_c|       pointer|
+|width_c_write                 |  out|    1|     ap_fifo|        width_c|       pointer|
+|width_c_num_data_valid        |   in|    3|     ap_fifo|        width_c|       pointer|
+|width_c_fifo_cap              |   in|    3|     ap_fifo|        width_c|       pointer|
++------------------------------+-----+-----+------------+---------------+--------------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 5
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 7.26>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%p_loc45 = alloca i64 1"   --->   Operation 6 'alloca' 'p_loc45' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%p_loc44 = alloca i64 1"   --->   Operation 7 'alloca' 'p_loc44' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%p_loc43 = alloca i64 1"   --->   Operation 8 'alloca' 'p_loc43' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%p_loc42 = alloca i64 1"   --->   Operation 9 'alloca' 'p_loc42' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%p_loc41 = alloca i64 1"   --->   Operation 10 'alloca' 'p_loc41' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%p_loc40 = alloca i64 1"   --->   Operation 11 'alloca' 'p_loc40' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%p_loc39 = alloca i64 1"   --->   Operation 12 'alloca' 'p_loc39' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%p_loc38 = alloca i64 1"   --->   Operation 13 'alloca' 'p_loc38' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%p_loc = alloca i64 1"   --->   Operation 14 'alloca' 'p_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] ( I:3.63ns O:3.63ns )   --->   "%width_3 = read i32 @_ssdm_op_Read.ap_fifo.i32P0A, i32 %width"   --->   Operation 15 'read' 'width_3' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_1 : Operation 16 [1/1] ( I:3.63ns O:3.63ns )   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.i32P0A, i32 %width_c, i32 %width_3"   --->   Operation 16 'write' 'write_ln0' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_1 : Operation 17 [1/1] ( I:3.63ns O:3.63ns )   --->   "%height_3 = read i32 @_ssdm_op_Read.ap_fifo.i32P0A, i32 %height"   --->   Operation 17 'read' 'height_3' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_1 : Operation 18 [1/1] ( I:3.63ns O:3.63ns )   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_fifo.i32P0A, i32 %height_c, i32 %height_3"   --->   Operation 18 'write' 'write_ln0' <Predicate = true> <Delay = 3.63> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 19 [1/1] (0.00ns)   --->   "%fence_ln151 = fence void @_ssdm_op_Fence, i32 %width, i32 %width_c, i32 %height, i32 %height_c, i32 4294967295, i8 %coefs_stream" [filter2d.cpp:151]   --->   Operation 19 'fence' 'fence_ln151' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 20 [2/2] (0.00ns)   --->   "%call_ln0 = call void @Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1, i8 %coefs_stream, i8 %p_loc, i8 %p_loc38, i8 %p_loc39, i8 %p_loc40, i8 %p_loc41, i8 %p_loc42, i8 %p_loc43, i8 %p_loc44, i8 %p_loc45"   --->   Operation 20 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 3 <SV = 2> <Delay = 4.91>
+ST_3 : Operation 21 [1/2] (4.91ns)   --->   "%call_ln0 = call void @Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1, i8 %coefs_stream, i8 %p_loc, i8 %p_loc38, i8 %p_loc39, i8 %p_loc40, i8 %p_loc41, i8 %p_loc42, i8 %p_loc43, i8 %p_loc44, i8 %p_loc45"   --->   Operation 21 'call' 'call_ln0' <Predicate = true> <Delay = 4.91> <CoreType = "Generic">   --->   Generic Core
+
+State 4 <SV = 3> <Delay = 0.00>
+ST_4 : Operation 22 [1/1] (0.00ns)   --->   "%fence_ln0 = fence void @_ssdm_op_Fence, i8 %coefs_stream, i32 4294967295, i72 %window_stream, i8 %output_stream"   --->   Operation 22 'fence' 'fence_ln0' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 23 [1/1] (0.00ns)   --->   "%p_loc_load = load i8 %p_loc"   --->   Operation 23 'load' 'p_loc_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 24 [1/1] (0.00ns)   --->   "%p_loc38_load = load i8 %p_loc38"   --->   Operation 24 'load' 'p_loc38_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 25 [1/1] (0.00ns)   --->   "%p_loc39_load = load i8 %p_loc39"   --->   Operation 25 'load' 'p_loc39_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 26 [1/1] (0.00ns)   --->   "%p_loc40_load = load i8 %p_loc40"   --->   Operation 26 'load' 'p_loc40_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 27 [1/1] (0.00ns)   --->   "%p_loc41_load = load i8 %p_loc41"   --->   Operation 27 'load' 'p_loc41_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 28 [1/1] (0.00ns)   --->   "%p_loc42_load = load i8 %p_loc42"   --->   Operation 28 'load' 'p_loc42_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 29 [1/1] (0.00ns)   --->   "%p_loc43_load = load i8 %p_loc43"   --->   Operation 29 'load' 'p_loc43_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 30 [1/1] (0.00ns)   --->   "%p_loc44_load = load i8 %p_loc44"   --->   Operation 30 'load' 'p_loc44_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 31 [1/1] (0.00ns)   --->   "%p_loc45_load = load i8 %p_loc45"   --->   Operation 31 'load' 'p_loc45_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 32 [1/1] (0.00ns)   --->   "%fence_ln160 = fence void @_ssdm_op_Fence, i32 %width, i32 %width_c, i32 %height, i32 %height_c, i8 %coefs_stream, i32 4294967295, i72 %window_stream, i8 %output_stream" [filter2d.cpp:160]   --->   Operation 32 'fence' 'fence_ln160' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 33 [2/2] (0.00ns)   --->   "%call_ln0 = call void @Filter2D_Pipeline_Loop1_Loop2, i72 %window_stream, i8 %p_loc38_load, i8 %p_loc45_load, i8 %p_loc39_load, i8 %p_loc41_load, i8 %p_loc42_load, i8 %p_loc40_load, i8 %p_loc44_load, i8 %p_loc43_load, i8 %p_loc_load, i8 %output_stream"   --->   Operation 33 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 5 <SV = 4> <Delay = 0.00>
+ST_5 : Operation 34 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %width, void @ap_fifo_str, i32 0, i32 0, void @p_str94, i32 0, i32 0, void @p_str95, void @p_str96, void @p_str97, i32 2, i32 2, i32 16, i32 16, void @p_str98, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 34 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 35 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %width_c, void @ap_fifo_str, i32 0, i32 0, void @p_str69, i32 0, i32 0, void @p_str70, void @p_str71, void @p_str72, i32 2, i32 2, i32 16, i32 16, void @p_str73, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 35 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %height, void @ap_fifo_str, i32 0, i32 0, void @p_str37, i32 0, i32 0, void @p_str38, void @p_str39, void @p_str40, i32 2, i32 2, i32 16, i32 16, void @p_str41, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 37 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %height_c, void @ap_fifo_str, i32 0, i32 0, void @p_str12, i32 0, i32 0, void @p_str13, void @p_str14, void @p_str15, i32 2, i32 2, i32 16, i32 16, void @p_str16, void @ScalarProp_str, i32 4294967295, i32 0, i32 0"   --->   Operation 37 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 38 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %output_stream, void @empty_15, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 38 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 39 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i72 %window_stream, void @empty_15, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 39 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 40 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %coefs_stream, void @empty_15, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 40 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 41 [1/2] (0.00ns)   --->   "%call_ln0 = call void @Filter2D_Pipeline_Loop1_Loop2, i72 %window_stream, i8 %p_loc38_load, i8 %p_loc45_load, i8 %p_loc39_load, i8 %p_loc41_load, i8 %p_loc42_load, i8 %p_loc40_load, i8 %p_loc44_load, i8 %p_loc43_load, i8 %p_loc_load, i8 %output_stream"   --->   Operation 41 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_5 : Operation 42 [1/1] (0.00ns)   --->   "%ret_ln191 = ret" [filter2d.cpp:191]   --->   Operation 42 'ret' 'ret_ln191' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 0
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ width]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ height]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ coefs_stream]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ window_stream]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ output_stream]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ height_c]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+Port [ width_c]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=3; pingpong=0; private_global=0; IO mode=ap_fifo:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+p_loc45           (alloca       ) [ 001110]
+p_loc44           (alloca       ) [ 001110]
+p_loc43           (alloca       ) [ 001110]
+p_loc42           (alloca       ) [ 001110]
+p_loc41           (alloca       ) [ 001110]
+p_loc40           (alloca       ) [ 001110]
+p_loc39           (alloca       ) [ 001110]
+p_loc38           (alloca       ) [ 001110]
+p_loc             (alloca       ) [ 001110]
+width_3           (read         ) [ 000000]
+write_ln0         (write        ) [ 000000]
+height_3          (read         ) [ 000000]
+write_ln0         (write        ) [ 000000]
+fence_ln151       (fence        ) [ 000000]
+call_ln0          (call         ) [ 000000]
+fence_ln0         (fence        ) [ 000000]
+p_loc_load        (load         ) [ 000001]
+p_loc38_load      (load         ) [ 000001]
+p_loc39_load      (load         ) [ 000001]
+p_loc40_load      (load         ) [ 000001]
+p_loc41_load      (load         ) [ 000001]
+p_loc42_load      (load         ) [ 000001]
+p_loc43_load      (load         ) [ 000001]
+p_loc44_load      (load         ) [ 000001]
+p_loc45_load      (load         ) [ 000001]
+fence_ln160       (fence        ) [ 000000]
+specinterface_ln0 (specinterface) [ 000000]
+specinterface_ln0 (specinterface) [ 000000]
+specinterface_ln0 (specinterface) [ 000000]
+specinterface_ln0 (specinterface) [ 000000]
+specinterface_ln0 (specinterface) [ 000000]
+specinterface_ln0 (specinterface) [ 000000]
+specinterface_ln0 (specinterface) [ 000000]
+call_ln0          (call         ) [ 000000]
+ret_ln191         (ret          ) [ 000000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="width">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="width"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="height">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="height"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="coefs_stream">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="coefs_stream"/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1000" name="window_stream">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="window_stream"/></StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1000" name="output_stream">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="output_stream"/></StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1000" name="height_c">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="height_c"/></StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1000" name="width_c">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="width_c"/></StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1001" name="const_14">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1001" name="const_16">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.ap_fifo.i32P0A"/></StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1001" name="const_18">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Write.ap_fifo.i32P0A"/></StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1001" name="const_20">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Fence"/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1001" name="const_22">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1001" name="const_24">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1"/></StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1001" name="const_26">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="Filter2D_Pipeline_Loop1_Loop2"/></StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1001" name="const_28">
+<pin_list>
+<pin id="29" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="30" class="1001" name="const_30">
+<pin_list>
+<pin id="31" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ap_fifo_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="32" class="1001" name="const_32">
+<pin_list>
+<pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="34" class="1001" name="const_34">
+<pin_list>
+<pin id="35" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str94"/></StgValue>
+</bind>
+</comp>
+
+<comp id="36" class="1001" name="const_36">
+<pin_list>
+<pin id="37" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str95"/></StgValue>
+</bind>
+</comp>
+
+<comp id="38" class="1001" name="const_38">
+<pin_list>
+<pin id="39" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str96"/></StgValue>
+</bind>
+</comp>
+
+<comp id="40" class="1001" name="const_40">
+<pin_list>
+<pin id="41" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str97"/></StgValue>
+</bind>
+</comp>
+
+<comp id="42" class="1001" name="const_42">
+<pin_list>
+<pin id="43" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="44" class="1001" name="const_44">
+<pin_list>
+<pin id="45" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="46" class="1001" name="const_46">
+<pin_list>
+<pin id="47" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str98"/></StgValue>
+</bind>
+</comp>
+
+<comp id="48" class="1001" name="const_48">
+<pin_list>
+<pin id="49" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ScalarProp_str"/></StgValue>
+</bind>
+</comp>
+
+<comp id="50" class="1001" name="const_50">
+<pin_list>
+<pin id="51" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str69"/></StgValue>
+</bind>
+</comp>
+
+<comp id="52" class="1001" name="const_52">
+<pin_list>
+<pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str70"/></StgValue>
+</bind>
+</comp>
+
+<comp id="54" class="1001" name="const_54">
+<pin_list>
+<pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str71"/></StgValue>
+</bind>
+</comp>
+
+<comp id="56" class="1001" name="const_56">
+<pin_list>
+<pin id="57" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str72"/></StgValue>
+</bind>
+</comp>
+
+<comp id="58" class="1001" name="const_58">
+<pin_list>
+<pin id="59" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str73"/></StgValue>
+</bind>
+</comp>
+
+<comp id="60" class="1001" name="const_60">
+<pin_list>
+<pin id="61" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str37"/></StgValue>
+</bind>
+</comp>
+
+<comp id="62" class="1001" name="const_62">
+<pin_list>
+<pin id="63" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str38"/></StgValue>
+</bind>
+</comp>
+
+<comp id="64" class="1001" name="const_64">
+<pin_list>
+<pin id="65" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str39"/></StgValue>
+</bind>
+</comp>
+
+<comp id="66" class="1001" name="const_66">
+<pin_list>
+<pin id="67" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str40"/></StgValue>
+</bind>
+</comp>
+
+<comp id="68" class="1001" name="const_68">
+<pin_list>
+<pin id="69" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str41"/></StgValue>
+</bind>
+</comp>
+
+<comp id="70" class="1001" name="const_70">
+<pin_list>
+<pin id="71" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str12"/></StgValue>
+</bind>
+</comp>
+
+<comp id="72" class="1001" name="const_72">
+<pin_list>
+<pin id="73" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str13"/></StgValue>
+</bind>
+</comp>
+
+<comp id="74" class="1001" name="const_74">
+<pin_list>
+<pin id="75" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str14"/></StgValue>
+</bind>
+</comp>
+
+<comp id="76" class="1001" name="const_76">
+<pin_list>
+<pin id="77" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str15"/></StgValue>
+</bind>
+</comp>
+
+<comp id="78" class="1001" name="const_78">
+<pin_list>
+<pin id="79" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_str16"/></StgValue>
+</bind>
+</comp>
+
+<comp id="80" class="1001" name="const_80">
+<pin_list>
+<pin id="81" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_15"/></StgValue>
+</bind>
+</comp>
+
+<comp id="82" class="1001" name="const_82">
+<pin_list>
+<pin id="83" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_1"/></StgValue>
+</bind>
+</comp>
+
+<comp id="84" class="1004" name="p_loc45_fu_84">
+<pin_list>
+<pin id="85" dir="0" index="0" bw="1" slack="0"/>
+<pin id="86" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="p_loc45/1 "/>
+</bind>
+</comp>
+
+<comp id="88" class="1004" name="p_loc44_fu_88">
+<pin_list>
+<pin id="89" dir="0" index="0" bw="1" slack="0"/>
+<pin id="90" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="p_loc44/1 "/>
+</bind>
+</comp>
+
+<comp id="92" class="1004" name="p_loc43_fu_92">
+<pin_list>
+<pin id="93" dir="0" index="0" bw="1" slack="0"/>
+<pin id="94" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="p_loc43/1 "/>
+</bind>
+</comp>
+
+<comp id="96" class="1004" name="p_loc42_fu_96">
+<pin_list>
+<pin id="97" dir="0" index="0" bw="1" slack="0"/>
+<pin id="98" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="p_loc42/1 "/>
+</bind>
+</comp>
+
+<comp id="100" class="1004" name="p_loc41_fu_100">
+<pin_list>
+<pin id="101" dir="0" index="0" bw="1" slack="0"/>
+<pin id="102" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="p_loc41/1 "/>
+</bind>
+</comp>
+
+<comp id="104" class="1004" name="p_loc40_fu_104">
+<pin_list>
+<pin id="105" dir="0" index="0" bw="1" slack="0"/>
+<pin id="106" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="p_loc40/1 "/>
+</bind>
+</comp>
+
+<comp id="108" class="1004" name="p_loc39_fu_108">
+<pin_list>
+<pin id="109" dir="0" index="0" bw="1" slack="0"/>
+<pin id="110" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="p_loc39/1 "/>
+</bind>
+</comp>
+
+<comp id="112" class="1004" name="p_loc38_fu_112">
+<pin_list>
+<pin id="113" dir="0" index="0" bw="1" slack="0"/>
+<pin id="114" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="p_loc38/1 "/>
+</bind>
+</comp>
+
+<comp id="116" class="1004" name="p_loc_fu_116">
+<pin_list>
+<pin id="117" dir="0" index="0" bw="1" slack="0"/>
+<pin id="118" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="p_loc/1 "/>
+</bind>
+</comp>
+
+<comp id="120" class="1004" name="width_3_read_fu_120">
+<pin_list>
+<pin id="121" dir="0" index="0" bw="32" slack="0"/>
+<pin id="122" dir="0" index="1" bw="32" slack="0"/>
+<pin id="123" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="width_3/1 "/>
+</bind>
+</comp>
+
+<comp id="126" class="1004" name="write_ln0_write_fu_126">
+<pin_list>
+<pin id="127" dir="0" index="0" bw="0" slack="0"/>
+<pin id="128" dir="0" index="1" bw="32" slack="0"/>
+<pin id="129" dir="0" index="2" bw="32" slack="0"/>
+<pin id="130" dir="1" index="3" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="write(1151) " fcode="write"/>
+<opset="write_ln0/1 "/>
+</bind>
+</comp>
+
+<comp id="134" class="1004" name="height_3_read_fu_134">
+<pin_list>
+<pin id="135" dir="0" index="0" bw="32" slack="0"/>
+<pin id="136" dir="0" index="1" bw="32" slack="0"/>
+<pin id="137" dir="1" index="2" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="height_3/1 "/>
+</bind>
+</comp>
+
+<comp id="140" class="1004" name="write_ln0_write_fu_140">
+<pin_list>
+<pin id="141" dir="0" index="0" bw="0" slack="0"/>
+<pin id="142" dir="0" index="1" bw="32" slack="0"/>
+<pin id="143" dir="0" index="2" bw="32" slack="0"/>
+<pin id="144" dir="1" index="3" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="write(1151) " fcode="write"/>
+<opset="write_ln0/1 "/>
+</bind>
+</comp>
+
+<comp id="148" class="1004" name="grp_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_fu_148">
+<pin_list>
+<pin id="149" dir="0" index="0" bw="0" slack="0"/>
+<pin id="150" dir="0" index="1" bw="8" slack="0"/>
+<pin id="151" dir="0" index="2" bw="8" slack="1"/>
+<pin id="152" dir="0" index="3" bw="8" slack="1"/>
+<pin id="153" dir="0" index="4" bw="8" slack="1"/>
+<pin id="154" dir="0" index="5" bw="8" slack="1"/>
+<pin id="155" dir="0" index="6" bw="8" slack="1"/>
+<pin id="156" dir="0" index="7" bw="8" slack="1"/>
+<pin id="157" dir="0" index="8" bw="8" slack="1"/>
+<pin id="158" dir="0" index="9" bw="8" slack="1"/>
+<pin id="159" dir="0" index="10" bw="8" slack="1"/>
+<pin id="160" dir="1" index="11" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/2 "/>
+</bind>
+</comp>
+
+<comp id="163" class="1004" name="grp_Filter2D_Pipeline_Loop1_Loop2_fu_163">
+<pin_list>
+<pin id="164" dir="0" index="0" bw="0" slack="0"/>
+<pin id="165" dir="0" index="1" bw="72" slack="0"/>
+<pin id="166" dir="0" index="2" bw="8" slack="0"/>
+<pin id="167" dir="0" index="3" bw="8" slack="0"/>
+<pin id="168" dir="0" index="4" bw="8" slack="0"/>
+<pin id="169" dir="0" index="5" bw="8" slack="0"/>
+<pin id="170" dir="0" index="6" bw="8" slack="0"/>
+<pin id="171" dir="0" index="7" bw="8" slack="0"/>
+<pin id="172" dir="0" index="8" bw="8" slack="0"/>
+<pin id="173" dir="0" index="9" bw="8" slack="0"/>
+<pin id="174" dir="0" index="10" bw="8" slack="0"/>
+<pin id="175" dir="0" index="11" bw="8" slack="0"/>
+<pin id="176" dir="1" index="12" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/4 "/>
+</bind>
+</comp>
+
+<comp id="180" class="1004" name="fence_ln151_fu_180">
+<pin_list>
+<pin id="181" dir="0" index="0" bw="0" slack="0"/>
+<pin id="182" dir="0" index="1" bw="32" slack="0"/>
+<pin id="183" dir="0" index="2" bw="32" slack="0"/>
+<pin id="184" dir="0" index="3" bw="32" slack="0"/>
+<pin id="185" dir="0" index="4" bw="32" slack="0"/>
+<pin id="186" dir="0" index="5" bw="1" slack="0"/>
+<pin id="187" dir="0" index="6" bw="8" slack="0"/>
+<pin id="188" dir="1" index="7" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="fence(30) " fcode="fence"/>
+<opset="fence_ln151/2 "/>
+</bind>
+</comp>
+
+<comp id="196" class="1004" name="fence_ln0_fu_196">
+<pin_list>
+<pin id="197" dir="0" index="0" bw="0" slack="0"/>
+<pin id="198" dir="0" index="1" bw="8" slack="0"/>
+<pin id="199" dir="0" index="2" bw="1" slack="0"/>
+<pin id="200" dir="0" index="3" bw="72" slack="0"/>
+<pin id="201" dir="0" index="4" bw="8" slack="0"/>
+<pin id="202" dir="1" index="5" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="fence(30) " fcode="fence"/>
+<opset="fence_ln0/4 "/>
+</bind>
+</comp>
+
+<comp id="208" class="1004" name="p_loc_load_load_fu_208">
+<pin_list>
+<pin id="209" dir="0" index="0" bw="8" slack="3"/>
+<pin id="210" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="p_loc_load/4 "/>
+</bind>
+</comp>
+
+<comp id="212" class="1004" name="p_loc38_load_load_fu_212">
+<pin_list>
+<pin id="213" dir="0" index="0" bw="8" slack="3"/>
+<pin id="214" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="p_loc38_load/4 "/>
+</bind>
+</comp>
+
+<comp id="216" class="1004" name="p_loc39_load_load_fu_216">
+<pin_list>
+<pin id="217" dir="0" index="0" bw="8" slack="3"/>
+<pin id="218" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="p_loc39_load/4 "/>
+</bind>
+</comp>
+
+<comp id="220" class="1004" name="p_loc40_load_load_fu_220">
+<pin_list>
+<pin id="221" dir="0" index="0" bw="8" slack="3"/>
+<pin id="222" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="p_loc40_load/4 "/>
+</bind>
+</comp>
+
+<comp id="224" class="1004" name="p_loc41_load_load_fu_224">
+<pin_list>
+<pin id="225" dir="0" index="0" bw="8" slack="3"/>
+<pin id="226" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="p_loc41_load/4 "/>
+</bind>
+</comp>
+
+<comp id="228" class="1004" name="p_loc42_load_load_fu_228">
+<pin_list>
+<pin id="229" dir="0" index="0" bw="8" slack="3"/>
+<pin id="230" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="p_loc42_load/4 "/>
+</bind>
+</comp>
+
+<comp id="232" class="1004" name="p_loc43_load_load_fu_232">
+<pin_list>
+<pin id="233" dir="0" index="0" bw="8" slack="3"/>
+<pin id="234" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="p_loc43_load/4 "/>
+</bind>
+</comp>
+
+<comp id="236" class="1004" name="p_loc44_load_load_fu_236">
+<pin_list>
+<pin id="237" dir="0" index="0" bw="8" slack="3"/>
+<pin id="238" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="p_loc44_load/4 "/>
+</bind>
+</comp>
+
+<comp id="240" class="1004" name="p_loc45_load_load_fu_240">
+<pin_list>
+<pin id="241" dir="0" index="0" bw="8" slack="3"/>
+<pin id="242" dir="1" index="1" bw="8" slack="0"/>
+</pin_list>
+<bind>
+<opcode="load(27) " fcode="load"/>
+<opset="p_loc45_load/4 "/>
+</bind>
+</comp>
+
+<comp id="244" class="1004" name="fence_ln160_fu_244">
+<pin_list>
+<pin id="245" dir="0" index="0" bw="0" slack="0"/>
+<pin id="246" dir="0" index="1" bw="32" slack="0"/>
+<pin id="247" dir="0" index="2" bw="32" slack="0"/>
+<pin id="248" dir="0" index="3" bw="32" slack="0"/>
+<pin id="249" dir="0" index="4" bw="32" slack="0"/>
+<pin id="250" dir="0" index="5" bw="8" slack="0"/>
+<pin id="251" dir="0" index="6" bw="1" slack="0"/>
+<pin id="252" dir="0" index="7" bw="72" slack="0"/>
+<pin id="253" dir="0" index="8" bw="8" slack="0"/>
+<pin id="254" dir="1" index="9" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="fence(30) " fcode="fence"/>
+<opset="fence_ln160/4 "/>
+</bind>
+</comp>
+
+<comp id="264" class="1005" name="p_loc45_reg_264">
+<pin_list>
+<pin id="265" dir="0" index="0" bw="8" slack="1"/>
+<pin id="266" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="p_loc45 "/>
+</bind>
+</comp>
+
+<comp id="270" class="1005" name="p_loc44_reg_270">
+<pin_list>
+<pin id="271" dir="0" index="0" bw="8" slack="1"/>
+<pin id="272" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="p_loc44 "/>
+</bind>
+</comp>
+
+<comp id="276" class="1005" name="p_loc43_reg_276">
+<pin_list>
+<pin id="277" dir="0" index="0" bw="8" slack="1"/>
+<pin id="278" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="p_loc43 "/>
+</bind>
+</comp>
+
+<comp id="282" class="1005" name="p_loc42_reg_282">
+<pin_list>
+<pin id="283" dir="0" index="0" bw="8" slack="1"/>
+<pin id="284" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="p_loc42 "/>
+</bind>
+</comp>
+
+<comp id="288" class="1005" name="p_loc41_reg_288">
+<pin_list>
+<pin id="289" dir="0" index="0" bw="8" slack="1"/>
+<pin id="290" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="p_loc41 "/>
+</bind>
+</comp>
+
+<comp id="294" class="1005" name="p_loc40_reg_294">
+<pin_list>
+<pin id="295" dir="0" index="0" bw="8" slack="1"/>
+<pin id="296" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="p_loc40 "/>
+</bind>
+</comp>
+
+<comp id="300" class="1005" name="p_loc39_reg_300">
+<pin_list>
+<pin id="301" dir="0" index="0" bw="8" slack="1"/>
+<pin id="302" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="p_loc39 "/>
+</bind>
+</comp>
+
+<comp id="306" class="1005" name="p_loc38_reg_306">
+<pin_list>
+<pin id="307" dir="0" index="0" bw="8" slack="1"/>
+<pin id="308" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="p_loc38 "/>
+</bind>
+</comp>
+
+<comp id="312" class="1005" name="p_loc_reg_312">
+<pin_list>
+<pin id="313" dir="0" index="0" bw="8" slack="1"/>
+<pin id="314" dir="1" index="1" bw="8" slack="1"/>
+</pin_list>
+<bind>
+<opset="p_loc "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="87"><net_src comp="14" pin="0"/><net_sink comp="84" pin=0"/></net>
+
+<net id="91"><net_src comp="14" pin="0"/><net_sink comp="88" pin=0"/></net>
+
+<net id="95"><net_src comp="14" pin="0"/><net_sink comp="92" pin=0"/></net>
+
+<net id="99"><net_src comp="14" pin="0"/><net_sink comp="96" pin=0"/></net>
+
+<net id="103"><net_src comp="14" pin="0"/><net_sink comp="100" pin=0"/></net>
+
+<net id="107"><net_src comp="14" pin="0"/><net_sink comp="104" pin=0"/></net>
+
+<net id="111"><net_src comp="14" pin="0"/><net_sink comp="108" pin=0"/></net>
+
+<net id="115"><net_src comp="14" pin="0"/><net_sink comp="112" pin=0"/></net>
+
+<net id="119"><net_src comp="14" pin="0"/><net_sink comp="116" pin=0"/></net>
+
+<net id="124"><net_src comp="16" pin="0"/><net_sink comp="120" pin=0"/></net>
+
+<net id="125"><net_src comp="0" pin="0"/><net_sink comp="120" pin=1"/></net>
+
+<net id="131"><net_src comp="18" pin="0"/><net_sink comp="126" pin=0"/></net>
+
+<net id="132"><net_src comp="12" pin="0"/><net_sink comp="126" pin=1"/></net>
+
+<net id="133"><net_src comp="120" pin="2"/><net_sink comp="126" pin=2"/></net>
+
+<net id="138"><net_src comp="16" pin="0"/><net_sink comp="134" pin=0"/></net>
+
+<net id="139"><net_src comp="2" pin="0"/><net_sink comp="134" pin=1"/></net>
+
+<net id="145"><net_src comp="18" pin="0"/><net_sink comp="140" pin=0"/></net>
+
+<net id="146"><net_src comp="10" pin="0"/><net_sink comp="140" pin=1"/></net>
+
+<net id="147"><net_src comp="134" pin="2"/><net_sink comp="140" pin=2"/></net>
+
+<net id="161"><net_src comp="24" pin="0"/><net_sink comp="148" pin=0"/></net>
+
+<net id="162"><net_src comp="4" pin="0"/><net_sink comp="148" pin=1"/></net>
+
+<net id="177"><net_src comp="26" pin="0"/><net_sink comp="163" pin=0"/></net>
+
+<net id="178"><net_src comp="6" pin="0"/><net_sink comp="163" pin=1"/></net>
+
+<net id="179"><net_src comp="8" pin="0"/><net_sink comp="163" pin=11"/></net>
+
+<net id="189"><net_src comp="20" pin="0"/><net_sink comp="180" pin=0"/></net>
+
+<net id="190"><net_src comp="0" pin="0"/><net_sink comp="180" pin=1"/></net>
+
+<net id="191"><net_src comp="12" pin="0"/><net_sink comp="180" pin=2"/></net>
+
+<net id="192"><net_src comp="2" pin="0"/><net_sink comp="180" pin=3"/></net>
+
+<net id="193"><net_src comp="10" pin="0"/><net_sink comp="180" pin=4"/></net>
+
+<net id="194"><net_src comp="22" pin="0"/><net_sink comp="180" pin=5"/></net>
+
+<net id="195"><net_src comp="4" pin="0"/><net_sink comp="180" pin=6"/></net>
+
+<net id="203"><net_src comp="20" pin="0"/><net_sink comp="196" pin=0"/></net>
+
+<net id="204"><net_src comp="4" pin="0"/><net_sink comp="196" pin=1"/></net>
+
+<net id="205"><net_src comp="22" pin="0"/><net_sink comp="196" pin=2"/></net>
+
+<net id="206"><net_src comp="6" pin="0"/><net_sink comp="196" pin=3"/></net>
+
+<net id="207"><net_src comp="8" pin="0"/><net_sink comp="196" pin=4"/></net>
+
+<net id="211"><net_src comp="208" pin="1"/><net_sink comp="163" pin=10"/></net>
+
+<net id="215"><net_src comp="212" pin="1"/><net_sink comp="163" pin=2"/></net>
+
+<net id="219"><net_src comp="216" pin="1"/><net_sink comp="163" pin=4"/></net>
+
+<net id="223"><net_src comp="220" pin="1"/><net_sink comp="163" pin=7"/></net>
+
+<net id="227"><net_src comp="224" pin="1"/><net_sink comp="163" pin=5"/></net>
+
+<net id="231"><net_src comp="228" pin="1"/><net_sink comp="163" pin=6"/></net>
+
+<net id="235"><net_src comp="232" pin="1"/><net_sink comp="163" pin=9"/></net>
+
+<net id="239"><net_src comp="236" pin="1"/><net_sink comp="163" pin=8"/></net>
+
+<net id="243"><net_src comp="240" pin="1"/><net_sink comp="163" pin=3"/></net>
+
+<net id="255"><net_src comp="20" pin="0"/><net_sink comp="244" pin=0"/></net>
+
+<net id="256"><net_src comp="0" pin="0"/><net_sink comp="244" pin=1"/></net>
+
+<net id="257"><net_src comp="12" pin="0"/><net_sink comp="244" pin=2"/></net>
+
+<net id="258"><net_src comp="2" pin="0"/><net_sink comp="244" pin=3"/></net>
+
+<net id="259"><net_src comp="10" pin="0"/><net_sink comp="244" pin=4"/></net>
+
+<net id="260"><net_src comp="4" pin="0"/><net_sink comp="244" pin=5"/></net>
+
+<net id="261"><net_src comp="22" pin="0"/><net_sink comp="244" pin=6"/></net>
+
+<net id="262"><net_src comp="6" pin="0"/><net_sink comp="244" pin=7"/></net>
+
+<net id="263"><net_src comp="8" pin="0"/><net_sink comp="244" pin=8"/></net>
+
+<net id="267"><net_src comp="84" pin="1"/><net_sink comp="264" pin=0"/></net>
+
+<net id="268"><net_src comp="264" pin="1"/><net_sink comp="148" pin=10"/></net>
+
+<net id="269"><net_src comp="264" pin="1"/><net_sink comp="240" pin=0"/></net>
+
+<net id="273"><net_src comp="88" pin="1"/><net_sink comp="270" pin=0"/></net>
+
+<net id="274"><net_src comp="270" pin="1"/><net_sink comp="148" pin=9"/></net>
+
+<net id="275"><net_src comp="270" pin="1"/><net_sink comp="236" pin=0"/></net>
+
+<net id="279"><net_src comp="92" pin="1"/><net_sink comp="276" pin=0"/></net>
+
+<net id="280"><net_src comp="276" pin="1"/><net_sink comp="148" pin=8"/></net>
+
+<net id="281"><net_src comp="276" pin="1"/><net_sink comp="232" pin=0"/></net>
+
+<net id="285"><net_src comp="96" pin="1"/><net_sink comp="282" pin=0"/></net>
+
+<net id="286"><net_src comp="282" pin="1"/><net_sink comp="148" pin=7"/></net>
+
+<net id="287"><net_src comp="282" pin="1"/><net_sink comp="228" pin=0"/></net>
+
+<net id="291"><net_src comp="100" pin="1"/><net_sink comp="288" pin=0"/></net>
+
+<net id="292"><net_src comp="288" pin="1"/><net_sink comp="148" pin=6"/></net>
+
+<net id="293"><net_src comp="288" pin="1"/><net_sink comp="224" pin=0"/></net>
+
+<net id="297"><net_src comp="104" pin="1"/><net_sink comp="294" pin=0"/></net>
+
+<net id="298"><net_src comp="294" pin="1"/><net_sink comp="148" pin=5"/></net>
+
+<net id="299"><net_src comp="294" pin="1"/><net_sink comp="220" pin=0"/></net>
+
+<net id="303"><net_src comp="108" pin="1"/><net_sink comp="300" pin=0"/></net>
+
+<net id="304"><net_src comp="300" pin="1"/><net_sink comp="148" pin=4"/></net>
+
+<net id="305"><net_src comp="300" pin="1"/><net_sink comp="216" pin=0"/></net>
+
+<net id="309"><net_src comp="112" pin="1"/><net_sink comp="306" pin=0"/></net>
+
+<net id="310"><net_src comp="306" pin="1"/><net_sink comp="148" pin=3"/></net>
+
+<net id="311"><net_src comp="306" pin="1"/><net_sink comp="212" pin=0"/></net>
+
+<net id="315"><net_src comp="116" pin="1"/><net_sink comp="312" pin=0"/></net>
+
+<net id="316"><net_src comp="312" pin="1"/><net_sink comp="148" pin=2"/></net>
+
+<net id="317"><net_src comp="312" pin="1"/><net_sink comp="208" pin=0"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: output_stream | {4 5 }
+	Port: height_c | {1 }
+	Port: width_c | {1 }
+ - Input state : 
+	Port: Filter2D : width | {1 }
+	Port: Filter2D : height | {1 }
+	Port: Filter2D : coefs_stream | {2 3 }
+	Port: Filter2D : window_stream | {4 5 }
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+		call_ln0 : 1
+	State 5
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|----------------------------------------------------------|---------|---------|---------|---------|
+| Operation|                      Functional Unit                     |   DSP   |  Delay  |    FF   |   LUT   |
+|----------|----------------------------------------------------------|---------|---------|---------|---------|
+|   call   | grp_Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1_fu_148 |    0    |    0    |    84   |    60   |
+|          |         grp_Filter2D_Pipeline_Loop1_Loop2_fu_163         |    5    |  8.5365 |   431   |   362   |
+|----------|----------------------------------------------------------|---------|---------|---------|---------|
+|   read   |                    width_3_read_fu_120                   |    0    |    0    |    0    |    0    |
+|          |                   height_3_read_fu_134                   |    0    |    0    |    0    |    0    |
+|----------|----------------------------------------------------------|---------|---------|---------|---------|
+|   write  |                  write_ln0_write_fu_126                  |    0    |    0    |    0    |    0    |
+|          |                  write_ln0_write_fu_140                  |    0    |    0    |    0    |    0    |
+|----------|----------------------------------------------------------|---------|---------|---------|---------|
+|          |                    fence_ln151_fu_180                    |    0    |    0    |    0    |    0    |
+|   fence  |                     fence_ln0_fu_196                     |    0    |    0    |    0    |    0    |
+|          |                    fence_ln160_fu_244                    |    0    |    0    |    0    |    0    |
+|----------|----------------------------------------------------------|---------|---------|---------|---------|
+|   Total  |                                                          |    5    |  8.5365 |   515   |   422   |
+|----------|----------------------------------------------------------|---------|---------|---------|---------|
+
+Memories:
+N/A
+
+* Register list:
++---------------+--------+
+|               |   FF   |
++---------------+--------+
+|p_loc38_reg_306|    8   |
+|p_loc39_reg_300|    8   |
+|p_loc40_reg_294|    8   |
+|p_loc41_reg_288|    8   |
+|p_loc42_reg_282|    8   |
+|p_loc43_reg_276|    8   |
+|p_loc44_reg_270|    8   |
+|p_loc45_reg_264|    8   |
+| p_loc_reg_312 |    8   |
++---------------+--------+
+|     Total     |   72   |
++---------------+--------+
+
+* Multiplexer (MUX) list: 
+|--------|------|------|------|--------|
+|  Comp  |  Pin | Size |  BW  | S x BW |
+|--------|------|------|------|--------|
+|  Total |      |      |      |    0   |
+|--------|------|------|------|--------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+--------+
+|           |   DSP  |  Delay |   FF   |   LUT  |
++-----------+--------+--------+--------+--------+
+|  Function |    5   |    8   |   515  |   422  |
+|   Memory  |    -   |    -   |    -   |    -   |
+|Multiplexer|    -   |    -   |    -   |    -   |
+|  Register |    -   |    -   |   72   |    -   |
++-----------+--------+--------+--------+--------+
+|   Total   |    5   |    8   |   587  |   422  |
++-----------+--------+--------+--------+--------+

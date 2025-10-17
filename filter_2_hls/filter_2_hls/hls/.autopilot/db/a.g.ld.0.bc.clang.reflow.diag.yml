@@ -1,0 +1,779 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 65, Column: 13 }
+Function:        _Z10WriteToMemiiRN3hls6streamIhLi0EEEPh
+Args:            
+  - Callee:          'void hls::print<unsigned char>(char const*, unsigned char)'
+    DebugLoc:        { File: 'D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h', 
+                       Line: 25, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 64, Column: 13 }
+Function:        _Z10WriteToMemiiRN3hls6streamIhLi0EEEPh
+Args:            
+  - Callee:          'void hls::print<int>(char const*, int)'
+    DebugLoc:        { File: 'D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h', 
+                       Line: 25, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 232, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 229, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'Filter2D(int, int, hls::stream<char, 0>&, hls::stream<window, 0>&, hls::stream<unsigned char, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 141, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 226, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'Window2D(int, int, hls::stream<unsigned char, 0>&, hls::stream<window, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 76, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 223, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'ReadFromMem(int, int, char const*, hls::stream<char, 0>&, unsigned char*, hls::stream<unsigned char, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 23, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 174, Column: 20 }
+Function:        _Z8Filter2DiiRN3hls6streamIcLi0EEERNS0_I6windowLi0EEERNS0_IhLi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        Loop3
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 178, Column: 24 }
+Function:        _Z8Filter2DiiRN3hls6streamIcLi0EEERNS0_I6windowLi0EEERNS0_IhLi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        Loop4
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 105, Column: 27 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_105_1
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 106, Column: 31 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_106_2
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 113, Column: 27 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_113_3
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Missed
+Pass:            reflow-infer-loop-tripcount
+Name:            UpdateLoopBound
+DebugLoc:        { File: filter2d.cpp, Line: 141, Column: 0 }
+Function:        _Z8Filter2DiiRN3hls6streamIcLi0EEERNS0_I6windowLi0EEERNS0_IhLi0EEE
+Args:            
+  - String:          'Updating loop '
+  - String:          lower
+  - String:          ' bound from '
+  - OldBound:        '0'
+  - String:          ' to '
+  - NewBound:        '126'
+  - String:          ' for loop '''
+  - LoopName:        Loop2
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:165:16'
+  - String:          ')'
+  - String:          ' in function '''
+  - String:          Filter2D
+  - String:          '''.'
+...
+--- !Missed
+Pass:            reflow-infer-loop-tripcount
+Name:            UpdateLoopBound
+DebugLoc:        { File: filter2d.cpp, Line: 141, Column: 0 }
+Function:        _Z8Filter2DiiRN3hls6streamIcLi0EEERNS0_I6windowLi0EEERNS0_IhLi0EEE
+Args:            
+  - String:          'Updating loop '
+  - String:          lower
+  - String:          ' bound from '
+  - OldBound:        '0'
+  - String:          ' to '
+  - NewBound:        '126'
+  - String:          ' for loop '''
+  - LoopName:        Loop1
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:160:12'
+  - String:          ')'
+  - String:          ' in function '''
+  - String:          Filter2D
+  - String:          '''.'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 141, Column: 0 }
+Function:        _Z8Filter2DiiRN3hls6streamIcLi0EEERNS0_I6windowLi0EEERNS0_IhLi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        Loop3
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:174:20'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Filter2D
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 141, Column: 0 }
+Function:        _Z8Filter2DiiRN3hls6streamIcLi0EEERNS0_I6windowLi0EEERNS0_IhLi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        Loop4
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:178:24'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Filter2D
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 141, Column: 0 }
+Function:        _Z8Filter2DiiRN3hls6streamIcLi0EEERNS0_I6windowLi0EEERNS0_IhLi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        Loop4
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:178:24'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Filter2D
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 141, Column: 0 }
+Function:        _Z8Filter2DiiRN3hls6streamIcLi0EEERNS0_I6windowLi0EEERNS0_IhLi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        Loop4
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:178:24'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Filter2D
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 76, Column: 0 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_105_1
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:105:27'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Window2D
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 76, Column: 0 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_106_2
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:106:31'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Window2D
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 76, Column: 0 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_106_2
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:106:31'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Window2D
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 76, Column: 0 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_106_2
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:106:31'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Window2D
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: filter2d.cpp, Line: 76, Column: 0 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_113_3
+  - String:          ''' ('
+  - LoopLoc:         'filter2d.cpp:113:27'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Window2D
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 64, Column: 13 }
+Function:        _Z10WriteToMemiiRN3hls6streamIhLi0EEEPh
+Args:            
+  - Callee:          'void hls::print<int>(char const*, int)'
+    DebugLoc:        { File: 'D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h', 
+                       Line: 25, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 65, Column: 13 }
+Function:        _Z10WriteToMemiiRN3hls6streamIhLi0EEEPh
+Args:            
+  - Callee:          'void hls::print<unsigned char>(char const*, unsigned char)'
+    DebugLoc:        { File: 'D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h', 
+                       Line: 25, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 223, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'ReadFromMem(int, int, char const*, hls::stream<char, 0>&, unsigned char*, hls::stream<unsigned char, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 23, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 226, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'Window2D(int, int, hls::stream<unsigned char, 0>&, hls::stream<window, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 76, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 229, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'Filter2D(int, int, hls::stream<char, 0>&, hls::stream<window, 0>&, hls::stream<unsigned char, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 141, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 232, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_filter2d_accel_ir
+Args:            
+  - Callee:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_filter2d_accel_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+Function:        _Z10WriteToMemiiRN3hls6streamIhLi0EEEPh
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'void hls::print<int>(char const*, int)'
+    DebugLoc:        { File: 'D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h', 
+                       Line: 25, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+Function:        _Z10WriteToMemiiRN3hls6streamIhLi0EEEPh
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'void hls::print<unsigned char>(char const*, unsigned char)'
+    DebugLoc:        { File: 'D:/amd/Vitis/2024.2/common/technology/autopilot\hls_print.h', 
+                       Line: 25, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: filter2d.cpp, Line: 78, Column: 8 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          LineBuffer
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: filter2d.cpp, Line: 146, Column: 10 }
+Function:        _Z8Filter2DiiRN3hls6streamIcLi0EEERNS0_I6windowLi0EEERNS0_IhLi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          coeffs
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: filter2d.cpp, Line: 219, Column: 27 }
+Function:        filter2d_accel
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        'fifo (hls::stream)'
+  - String:          ' variable '''
+  - Name:            window_stream
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '72'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 17 }
+Function:        _Z11ReadFromMemiiPKcRN3hls6streamIcLi0EEEPhRNS2_IhLi0EEE
+Args:            
+  - String:          'Sequential '
+  - Direction:       read
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        src3seq
+  - ArrayName:       src
+  - String:          ' '
+  - BundleName:      msrc
+  - String:          ' '
+  - LoopName:        read_image
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:39:17'
+  - String:          ' '
+  - Function:        'ReadFromMem(int, int, char const*, hls::stream<char, 0>&, unsigned char*, hls::stream<unsigned char, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 23, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      load
+    DebugLoc:        { File: filter2d.cpp, Line: 41, Column: 11 }
+  - OrigDirection:   read
+  - OrigID:          for.inc11.load.4
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: filter2d.cpp, Line: 60, Column: 18 }
+Function:        _Z10WriteToMemiiRN3hls6streamIhLi0EEEPh
+Args:            
+  - String:          'Sequential '
+  - Direction:       write
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        dst2seq
+  - ArrayName:       dst
+  - String:          ' '
+  - BundleName:      msrc
+  - String:          ' '
+  - LoopName:        write_image
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:60:18'
+  - String:          ' '
+  - Function:        'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      store
+    DebugLoc:        { File: filter2d.cpp, Line: 63, Column: 20 }
+  - OrigDirection:   write
+  - OrigID:          for.inc.store.6
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 17 }
+Function:        _Z11ReadFromMemiiPKcRN3hls6streamIcLi0EEEPhRNS2_IhLi0EEE
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i8
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 17 }
+  - OrigDirection:   read
+  - OrigID:          src3seq
+  - ArrayName:       src
+  - String:          ' '
+  - BundleName:      msrc
+  - String:          ' '
+  - LoopName:        read_image
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:39:17'
+  - String:          ' '
+  - Function:        'ReadFromMem(int, int, char const*, hls::stream<char, 0>&, unsigned char*, hls::stream<unsigned char, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 23, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: filter2d.cpp, Line: 60, Column: 18 }
+Function:        _Z10WriteToMemiiRN3hls6streamIhLi0EEEPh
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i8
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 60, Column: 18 }
+  - OrigDirection:   write
+  - OrigID:          dst2seq
+  - ArrayName:       dst
+  - String:          ' '
+  - BundleName:      msrc
+  - String:          ' '
+  - LoopName:        write_image
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:60:18'
+  - String:          ' '
+  - Function:        'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' '
+...
+--- !Failure
+Pass:            reflow-occurrence-analysis
+Name:            CouldNotAnalyzeBBInfo
+DebugLoc:        { File: filter2d.cpp, Line: 120, Column: 27 }
+Function:        _Z8Window2DiiRN3hls6streamIhLi0EEERNS0_I6windowLi0EEE
+Args:            
+  - String:          'Could not analyze occurrence information for '''
+  - BBName:          if.then
+  - String:          ''' living in '''
+  - LoopName:        update_window
+  - String:          '''('
+  - LoopLoc:         'filter2d.cpp:95:20'
+  - String:          ') .'
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        write_image
+  - String:          '> at '
+  - LoopLoc:         'filter2d.cpp:60:18'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        read_coefs
+  - String:          '> at '
+  - LoopLoc:         'filter2d.cpp:29:17'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        read_image
+  - String:          '> at '
+  - LoopLoc:         'filter2d.cpp:39:17'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredVerboseSummary
+DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 17 }
+Function:        _Z11ReadFromMemiiPKcRN3hls6streamIcLi0EEEPhRNS2_IhLi0EEE.1
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length and bit width '
+  - Width:           '8'
+  - String:          ' has been inferred.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        seq
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      msrc
+  - String:          ' '
+  - LoopName:        read_image
+  - String:          ' '
+  - LoopLoc:         'filter2d.cpp:39:17'
+  - String:          ' '
+  - Function:        'ReadFromMem(int, int, char const*, hls::stream<char, 0>&, unsigned char*, hls::stream<unsigned char, 0>&) (.1)'
+    DebugLoc:        { File: filter2d.cpp, Line: 23, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredSummary
+DebugLoc:        { File: filter2d.cpp, Line: 39, Column: 17 }
+Function:        _Z11ReadFromMemiiPKcRN3hls6streamIcLi0EEEPhRNS2_IhLi0EEE.1
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length and bit width '
+  - Width:           '8'
+  - String:          ' in loop '''
+  - LoopName:        read_image
+  - String:          '''('
+  - LoopLoc:         'filter2d.cpp:39:17'
+  - String:          ')'
+  - String:          ' has been inferred on bundle '''
+  - BundleName:      msrc
+  - String:          '''.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            BurstConflict
+DebugLoc:        { File: filter2d.cpp, Line: 60, Column: 18 }
+Function:        _Z10WriteToMemiiRN3hls6streamIhLi0EEEPh.1
+Args:            
+  - String:          'Could not burst due to multiple potential '
+  - Direction:       writes
+  - String:          ' to the same bundle in the same region.'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: filter2d.cpp, Line: 60, Column: 18 }
+  - OrigDirection:   write
+  - OrigID:          seq
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      msrc
+  - String:          ' '
+  - Function:        'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*) (.1)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 223, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'ReadFromMem(int, int, char const*, hls::stream<char, 0>&, unsigned char*, hls::stream<unsigned char, 0>&) (.1)'
+    DebugLoc:        { File: filter2d.cpp, Line: 23, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 226, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'Window2D(int, int, hls::stream<unsigned char, 0>&, hls::stream<window, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 76, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 229, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'Filter2D(int, int, hls::stream<char, 0>&, hls::stream<window, 0>&, hls::stream<unsigned char, 0>&)'
+    DebugLoc:        { File: filter2d.cpp, Line: 141, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: filter2d.cpp, Line: 232, Column: 5 }
+Function:        filter2d_accel
+Args:            
+  - Callee:          'WriteToMem(int, int, hls::stream<unsigned char, 0>&, unsigned char*) (.1)'
+    DebugLoc:        { File: filter2d.cpp, Line: 52, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          filter2d_accel
+    DebugLoc:        { File: filter2d.cpp, Line: 205, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...

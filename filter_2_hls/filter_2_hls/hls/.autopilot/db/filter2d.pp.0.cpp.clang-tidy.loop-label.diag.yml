@@ -1,0 +1,40 @@
+---
+MainSourceFile:  'D:/fpgaproject/filter/filter_2_hls/filter_2_hls/hls/.autopilot/db/filter2d.pp.0.cpp'
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_105_1:  '
+    FileOffset:      105
+    FilePath:        filter2d.cpp
+    Replacements:    
+      - FilePath:        'D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp'
+        Offset:          815962
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_105_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_106_2:  '
+    FileOffset:      106
+    FilePath:        filter2d.cpp
+    Replacements:    
+      - FilePath:        'D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp'
+        Offset:          816003
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_106_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_113_3:  '
+    FileOffset:      113
+    FilePath:        filter2d.cpp
+    Replacements:    
+      - FilePath:        'D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp'
+        Offset:          816205
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_113_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_152_1:  '
+    FileOffset:      152
+    FilePath:        filter2d.cpp
+    Replacements:    
+      - FilePath:        'D:\fpgaproject\filter\filter_2_hls\filter_2_hls\hls\.autopilot\db\filter2d.pp.0.cpp'
+        Offset:          817041
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_152_1: '
+...

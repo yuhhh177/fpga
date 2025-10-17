@@ -1,0 +1,17 @@
+{
+  "0": {
+    "basicblocks": 13,
+    "calls": "",
+    "file": "filter2d.cpp",
+    "fileloc": 16,
+    "instructions": 64,
+    "loads": {
+      "T": 2
+    },
+    "name": "filter2d_accel",
+    "stores": {
+      "T": 1
+    },
+    "total_instructions": 64
+  }
+}

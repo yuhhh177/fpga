@@ -1,0 +1,175 @@
+{
+    "1": {
+        "name": "Window2D_Pipeline_update_window",
+        "file": "filter2d.cpp",
+        "fileloc": "78",
+        "instructions": "63",
+        "total_instructions": "63",
+        "calls": "",
+        "basicblocks": "6",
+        "loads": {
+            "L": "10"
+        },
+        "stores": {
+            "L": "12"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "2": {
+        "name": "ReadFromMem",
+        "file": "filter2d.cpp",
+        "fileloc": "17",
+        "instructions": "34",
+        "total_instructions": "75",
+        "calls": "5 11",
+        "basicblocks": "1"
+    },
+    "3": {
+        "name": "Filter2D_Pipeline_load_coefs_VITIS_LOOP_152_1",
+        "file": "filter2d.cpp",
+        "fileloc": "146",
+        "instructions": "77",
+        "total_instructions": "77",
+        "calls": "",
+        "basicblocks": "17",
+        "loads": {
+            "L": "12"
+        },
+        "stores": {
+            "L": "15"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "4": {
+        "name": "Window2D",
+        "file": "filter2d.cpp",
+        "fileloc": "72",
+        "instructions": "24",
+        "total_instructions": "87",
+        "calls": "1",
+        "basicblocks": "3",
+        "loads": {
+            "G": "1",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1"
+        }
+    },
+    "5": {
+        "name": "ReadFromMem_Pipeline_read_coefs",
+        "file": "filter2d.cpp",
+        "fileloc": "29",
+        "instructions": "20",
+        "total_instructions": "20",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1",
+            "T": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "6": {
+        "name": "Filter2D_Pipeline_Loop1_Loop2",
+        "file": "filter2d.cpp",
+        "fileloc": "160",
+        "instructions": "75",
+        "total_instructions": "75",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "7": {
+        "name": "entry_proc",
+        "file": "filter2d.cpp",
+        "fileloc": "0",
+        "instructions": "4",
+        "total_instructions": "4",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "0": {
+        "name": "filter2d_accel",
+        "file": "filter2d.cpp",
+        "fileloc": "197",
+        "instructions": "62",
+        "total_instructions": "457",
+        "calls": "7 2 4 10 8",
+        "basicblocks": "1"
+    },
+    "8": {
+        "name": "WriteToMem",
+        "file": "filter2d.cpp",
+        "fileloc": "47",
+        "instructions": "14",
+        "total_instructions": "42",
+        "calls": "9",
+        "basicblocks": "1"
+    },
+    "9": {
+        "name": "WriteToMem_Pipeline_write_image",
+        "file": "filter2d.cpp",
+        "fileloc": "47",
+        "instructions": "28",
+        "total_instructions": "28",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "10": {
+        "name": "Filter2D",
+        "file": "filter2d.cpp",
+        "fileloc": "135",
+        "instructions": "35",
+        "total_instructions": "187",
+        "calls": "3 6",
+        "basicblocks": "1",
+        "loads": {
+            "L": "9"
+        }
+    },
+    "11": {
+        "name": "ReadFromMem_Pipeline_read_image",
+        "file": "filter2d.cpp",
+        "fileloc": "17",
+        "instructions": "21",
+        "total_instructions": "21",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}

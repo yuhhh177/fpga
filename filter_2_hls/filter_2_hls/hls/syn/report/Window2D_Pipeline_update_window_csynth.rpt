@@ -1,0 +1,188 @@
+
+
+================================================================
+== Vitis HLS Report for 'Window2D_Pipeline_update_window'
+================================================================
+* Date:           Mon Oct 13 19:55:56 2025
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        filter_2_hls
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.268 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+----------+-----+-------+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute)  |   Interval  |                    Pipeline                    |
+    |   min   |   max   |    min    |    max   | min |  max  |                      Type                      |
+    +---------+---------+-----------+----------+-----+-------+------------------------------------------------+
+    |        3|    16516|  30.000 ns|  0.165 ms|    1|  16514|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+-----------+----------+-----+-------+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-----------------+---------+---------+----------+-----------+-----------+-----------+----------+
+        |                 |  Latency (cycles) | Iteration|  Initiation Interval  |    Trip   |          |
+        |    Loop Name    |   min   |   max   |  Latency |  achieved |   target  |   Count   | Pipelined|
+        +-----------------+---------+---------+----------+-----------+-----------+-----------+----------+
+        |- update_window  |        1|    16514|         2|          1|          1|  0 ~ 16513|       yes|
+        +-----------------+---------+---------+----------+-----------+-----------+-----------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|    281|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        2|    -|       0|      0|    0|
+|Multiplexer      |        -|    -|       0|     63|    -|
+|Register         |        -|    -|     166|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        2|    0|     166|    344|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |       ~0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +----------------+------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |     Memory     |                           Module                           | BRAM_18K| FF| LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +----------------+------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |LineBuffer_1_U  |Window2D_Pipeline_update_window_LineBuffer_1_RAM_AUTO_1R1W  |        1|  0|   0|    0|   128|    8|     1|         1024|
+    |LineBuffer_U    |Window2D_Pipeline_update_window_LineBuffer_1_RAM_AUTO_1R1W  |        1|  0|   0|    0|   128|    8|     1|         1024|
+    +----------------+------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |Total           |                                                            |        2|  0|   0|    0|   256|   16|     2|         2048|
+    +----------------+------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name           | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------------------------+----------+----+---+----+------------+------------+
+    |add_ln128_fu_241_p2                |         +|   0|  0|  39|          32|           1|
+    |n_3_fu_197_p2                      |         +|   0|  0|  39|          32|           1|
+    |ap_block_pp0                       |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_01001          |       and|   0|  0|   2|           1|           1|
+    |ap_enable_state2_pp0_iter1_stage0  |       and|   0|  0|   2|           1|           1|
+    |ap_enable_state3_pp0_iter2_stage0  |       and|   0|  0|   2|           1|           1|
+    |ap_predicate_op59_write_state3     |       and|   0|  0|   2|           1|           1|
+    |icmp_ln119_1_fu_224_p2             |      icmp|   0|  0|  38|          31|           1|
+    |icmp_ln119_fu_209_p2               |      icmp|   0|  0|  39|          32|          32|
+    |icmp_ln125_fu_236_p2               |      icmp|   0|  0|  39|          32|          32|
+    |icmp_ln95_fu_192_p2                |      icmp|   0|  0|  39|          32|          32|
+    |ap_block_state3_pp0_stage0_iter2   |        or|   0|  0|   2|           1|           1|
+    |or_ln119_fu_230_p2                 |        or|   0|  0|   2|           1|           1|
+    |select_ln125_fu_247_p3             |    select|   0|  0|  32|           1|           1|
+    |ap_enable_pp0                      |       xor|   0|  0|   2|           1|           2|
+    +-----------------------------------+----------+----+---+----+------------+------------+
+    |Total                              |          |   0|  0| 281|         200|         109|
+    +-----------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------------------+----+-----------+-----+-----------+
+    |               Name               | LUT| Input Size| Bits| Total Bits|
+    +----------------------------------+----+-----------+-----+-----------+
+    |ap_done_int                       |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1           |   9|          2|    1|          2|
+    |ap_loop_exit_ready_pp0_iter2_reg  |   9|          2|    1|          2|
+    |n_fu_58                           |   9|          2|   32|         64|
+    |pixel_stream_blk_n                |   9|          2|    1|          2|
+    |storemerge6_fu_62                 |   9|          2|   32|         64|
+    |window_stream_blk_n               |   9|          2|    1|          2|
+    +----------------------------------+----+-----------+-----+-----------+
+    |Total                             |  63|         14|   69|        138|
+    +----------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------------------------+----+----+-----+-----------+
+    |                    Name                   | FF | LUT| Bits| Const Bits|
+    +-------------------------------------------+----+----+-----+-----------+
+    |LineBuffer_1_addr_reg_416                  |   7|   0|    7|          0|
+    |LineBuffer_addr_reg_410                    |   7|   0|    7|          0|
+    |Window_1_fu_82                             |   8|   0|    8|          0|
+    |Window_2_fu_70                             |   8|   0|    8|          0|
+    |Window_3_fu_74                             |   8|   0|    8|          0|
+    |Window_4_fu_86                             |   8|   0|    8|          0|
+    |Window_7_fu_78                             |   8|   0|    8|          0|
+    |Window_fu_66                               |   8|   0|    8|          0|
+    |ap_CS_fsm                                  |   1|   0|    1|          0|
+    |ap_block_pp0_stage0_subdone_grp0_done_reg  |   1|   0|    1|          0|
+    |ap_done_reg                                |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2                    |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter2_reg           |   1|   0|    1|          0|
+    |icmp_ln95_reg_406                          |   1|   0|    1|          0|
+    |n_fu_58                                    |  32|   0|   32|          0|
+    |or_ln119_reg_422                           |   1|   0|    1|          0|
+    |storemerge6_fu_62                          |  32|   0|   32|          0|
+    |storemerge6_load_reg_401                   |  32|   0|   32|          0|
+    +-------------------------------------------+----+----+-----+-----------+
+    |Total                                      | 166|   0|  166|          0|
+    +-------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++------------------------------+-----+-----+------------+---------------------------------+--------------+
+|           RTL Ports          | Dir | Bits|  Protocol  |          Source Object          |    C Type    |
++------------------------------+-----+-----+------------+---------------------------------+--------------+
+|ap_clk                        |   in|    1|  ap_ctrl_hs|  Window2D_Pipeline_update_window|  return value|
+|ap_rst                        |   in|    1|  ap_ctrl_hs|  Window2D_Pipeline_update_window|  return value|
+|ap_start                      |   in|    1|  ap_ctrl_hs|  Window2D_Pipeline_update_window|  return value|
+|ap_done                       |  out|    1|  ap_ctrl_hs|  Window2D_Pipeline_update_window|  return value|
+|ap_idle                       |  out|    1|  ap_ctrl_hs|  Window2D_Pipeline_update_window|  return value|
+|ap_ready                      |  out|    1|  ap_ctrl_hs|  Window2D_Pipeline_update_window|  return value|
+|pixel_stream_dout             |   in|    8|     ap_fifo|                     pixel_stream|       pointer|
+|pixel_stream_empty_n          |   in|    1|     ap_fifo|                     pixel_stream|       pointer|
+|pixel_stream_read             |  out|    1|     ap_fifo|                     pixel_stream|       pointer|
+|pixel_stream_num_data_valid   |   in|    3|     ap_fifo|                     pixel_stream|       pointer|
+|pixel_stream_fifo_cap         |   in|    3|     ap_fifo|                     pixel_stream|       pointer|
+|window_stream_din             |  out|   72|     ap_fifo|                    window_stream|       pointer|
+|window_stream_full_n          |   in|    1|     ap_fifo|                    window_stream|       pointer|
+|window_stream_write           |  out|    1|     ap_fifo|                    window_stream|       pointer|
+|window_stream_num_data_valid  |   in|    3|     ap_fifo|                    window_stream|       pointer|
+|window_stream_fifo_cap        |   in|    3|     ap_fifo|                    window_stream|       pointer|
+|col_ptr_load                  |   in|   32|     ap_none|                     col_ptr_load|        scalar|
+|num_pixels                    |   in|   32|     ap_none|                       num_pixels|        scalar|
+|sub                           |   in|   32|     ap_none|                              sub|        scalar|
+|ramp_up                       |   in|   32|     ap_none|                          ramp_up|        scalar|
+|storemerge6_out               |  out|   32|      ap_vld|                  storemerge6_out|       pointer|
+|storemerge6_out_ap_vld        |  out|    1|      ap_vld|                  storemerge6_out|       pointer|
++------------------------------+-----+-----+------------+---------------------------------+--------------+
+
