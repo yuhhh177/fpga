@@ -1,0 +1,2 @@
+XILINX_VITIS='D:/amd\Vitis\2024.2'
+cmdline: 'D:\amd\Vitis\2024.2\bin\xcd.bat' -p 52752 -t 39db7dc1-946a-11f0-a3e9-106fd9d12374

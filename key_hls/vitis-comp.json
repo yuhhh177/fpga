@@ -1,0 +1,12 @@
+{
+  "name": "key_hls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "key_work"
+  },
+  "template": "empty_hls_component"
+}

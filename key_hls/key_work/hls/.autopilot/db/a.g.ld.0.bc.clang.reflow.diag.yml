@@ -1,0 +1,11 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_key_work_ir
+Args:            
+  - Callee:          'key_work(ap_uint<2>, ap_uint<2>*)'
+    DebugLoc:        { File: key.cpp, Line: 4, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_key_work_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...

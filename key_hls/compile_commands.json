@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "D:\\fpgaproject\\key\\key_hls",
+    "arguments": [
+      "D:\\amd\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=D:\\amd\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=D:\\amd\\Vitis\\2024.2\\common\\technology\\autopilot",
+      "-fhlstoplevel=key_work",
+      "-c",
+      "D:\\fpgaproject\\key\\key_hls\\key.cpp"
+    ],
+    "file": "D:\\fpgaproject\\key\\key_hls\\key.cpp"
+  },
+  {
+    "directory": "D:\\fpgaproject\\key\\key_hls",
+    "arguments": [
+      "D:\\amd\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=D:\\amd\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=D:\\amd\\Vitis\\2024.2\\include",
+      "-c",
+      "D:\\fpgaproject\\key\\key_hls\\key_tb.cpp"
+    ],
+    "file": "D:\\fpgaproject\\key\\key_hls\\key_tb.cpp"
+  }
+]

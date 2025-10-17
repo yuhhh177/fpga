@@ -1,0 +1,9 @@
+verilog xil_defaultlib  \
+"../../../../key_ip_test.gen/sources_1/bd/system/ipshared/4a0e/hdl/verilog/key_work.v" \
+"../../../bd/system/ip/system_key_work_0_0/sim/system_key_work_0_0.v" \
+"../../../bd/system/sim/system.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,3 @@
+relativeroot=D:/fpgaproject/key/key_hls
+original_argv=-c --mode hls --config D:\fpgaproject\key\key_hls\hls_config.cfg --work_dir key_work 
+

@@ -1,0 +1,11 @@
+{
+    "0": {
+        "name": "key_work",
+        "file": "key.cpp",
+        "fileloc": "3",
+        "instructions": "16",
+        "total_instructions": "16",
+        "calls": "",
+        "basicblocks": "6"
+    }
+}

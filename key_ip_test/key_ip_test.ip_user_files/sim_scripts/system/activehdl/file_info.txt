@@ -1,0 +1,4 @@
+key_work.v,verilog,xil_defaultlib,../../../../key_ip_test.gen/sources_1/bd/system/ipshared/4a0e/hdl/verilog/key_work.v,
+system_key_work_0_0.v,verilog,xil_defaultlib,../../../bd/system/ip/system_key_work_0_0/sim/system_key_work_0_0.v,
+system.v,verilog,xil_defaultlib,../../../bd/system/sim/system.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v

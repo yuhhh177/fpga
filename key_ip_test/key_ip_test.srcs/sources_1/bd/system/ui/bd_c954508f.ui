@@ -1,0 +1,19 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.0",
+   "Default View_TopLeft":"-819,-739",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_ap_rst -pg 1 -lvl 0 -x -30 -y -340 -defaultsOSRD
+preplace portBus led -pg 1 -lvl 2 -x 260 -y -360 -defaultsOSRD
+preplace portBus key -pg 1 -lvl 0 -x -30 -y -360 -defaultsOSRD
+preplace inst key_work_0 -pg 1 -lvl 1 -x 120 -y -310 -defaultsOSRD
+preplace netloc key_work_0_led 1 1 1 240 -360n
+preplace netloc key_1 1 0 1 0 -360n
+preplace netloc ap_rst_1 1 0 1 -10 -340n
+levelinfo -pg 1 -30 120 260
+pagesize -pg 1 -db -bbox -sgen -130 -380 360 140
+"
+}
+

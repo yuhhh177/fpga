@@ -1,0 +1,85 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x573905B4F7931F84",
+      "device": "xc7z020clg400-2",
+      "gen_directory": "../../../../key_ip_test.gen/sources_1/bd/system",
+      "name": "system",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2024.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "key_work_0": ""
+    },
+    "ports": {
+      "led": {
+        "type": "data",
+        "direction": "O",
+        "left": "1",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "key": {
+        "type": "data",
+        "direction": "I",
+        "left": "1",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "ap_rst": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_HIGH"
+          }
+        }
+      }
+    },
+    "components": {
+      "key_work_0": {
+        "vlnv": "xilinx.com:hls:key_work:1.0",
+        "ip_revision": "2114266004",
+        "xci_name": "system_key_work_0_0",
+        "xci_path": "ip\\system_key_work_0_0\\system_key_work_0_0.xci",
+        "inst_hier_path": "key_work_0"
+      }
+    },
+    "nets": {
+      "ap_rst_1": {
+        "ports": [
+          "ap_rst",
+          "key_work_0/ap_rst"
+        ]
+      },
+      "key_1": {
+        "ports": [
+          "key",
+          "key_work_0/key"
+        ]
+      },
+      "key_work_0_led": {
+        "ports": [
+          "key_work_0/led",
+          "led"
+        ]
+      }
+    }
+  }
+}

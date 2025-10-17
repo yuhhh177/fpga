@@ -1,0 +1,214 @@
+parallelismSelector::VERBO: Summary of inputs: 
+parallelismSelector::VERBO: Output directory: "D:\fpgaproject\key\key_hls\key_work\hls\csim\code_analyzer\output"
+parallelismSelector::VERBO: spec:0:0: info: Will use basepath at location D:\fpgaproject\key\key_hls
+parallelismSelector::VERBO: FPGA clock frequency is set to 100 MHz
+parallelismSelector::VERBO: Will use user-driven complete partitioning settings
+parallelismSelector::VERBO: Arrays with less than or equal to 4 elements that appear in the codegen directives will be completely partitioned
+parallelismSelector::VERBO: spec:0:0: info: Will use IR Module file at location D:\fpgaproject\key\key_hls\key_work\hls\csim\code_analyzer\.internal\instrument\app_0\annotated.bc
+parallelismSelector::VERBO: FPGA frequency: 100000000 Hz
+parallelismSelector::VERBO: Using FPGA frequency for HLS estimations: 100000000 Hz
+parallelismSelector::VERBO: [Model Builder] Extracting logic model object from: D:\amd\Vitis\2024.2\vcxx\data\platform\logic\zynq.logic
+parallelismSelector::VERBO: Device characteristics: Area -- (LUTs: 53200, FFs: 106400, DSPs: 220, BRAMs: 280, URAMs: 0)
+parallelismSelector::VERBO: Maximum area for the hardware functions: AreaConstraint -- (LUTs: 53200, FFs: 106400, DSPs: 220, BRAMs: 280, URAMs: 0)
+parallelismSelector::VERBO: Code Analyzer Id: 0
+parallelismSelector::VERBO: Dataflow Hardware Function: _Z8key_work7ap_uintILi2EEPS0_
+parallelismSelector::VERBO: Adding outline as primary transformation
+parallelismSelector::VERBO: RecipeFile: "D:\fpgaproject\key\key_hls\key_work\hls\csim\code_analyzer\.internal\dataflow\0\recipe.json"
+parallelismSelector::VERBO: Applying transformation: (region_outline)
+parallelismSelector::VERBO: Applying transformation: (outline)
+parallelismSelector::VERBO: Alias Equivalence: (Var <- { Pointees })
+                              57 <- {57}
+                              58 <- {58}
+                              60 <- {58}
+                            
+parallelismSelector::VERBO: No optimization objective set
+parallelismSelector::VERBO: Variable Infos:
+parallelismSelector::VERBO:     'key' D:/fpgaproject/key/key_hls\key.cpp:3:0 VariableId 57
+                                  ElementBitsize=2
+                                  IsHlsStream=no
+                                  FunctionId= 233
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'led' D:/fpgaproject/key/key_hls\key.cpp:3:0 VariableId 58
+                                  ElementBitsize=2
+                                  IsHlsStream=no
+                                  FunctionId= 233
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'key' D:/fpgaproject/key/key_hls\key.cpp:3:0 VariableId 59
+                                  ElementBitsize=2
+                                  IsHlsStream=no
+                                  FunctionId= 234
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'led' D:/fpgaproject/key/key_hls\key.cpp:3:0 VariableId 60
+                                  ElementBitsize=2
+                                  IsHlsStream=no
+                                  FunctionId= 234
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO: Equivalence table
+                            
+parallelismSelector::VERBO: Nesting structure:
+                            (empty)
+parallelismSelector::VERBO: Nesting structure after dynamic trip count update:
+                            (empty)
+parallelismSelector::VERBO: Function 'key_work' not inlined as per top-levels
+parallelismSelector::VERBO: Function 'Outline_T3_F233_R2_Switch' not inlined as per dataflow task
+parallelismSelector::VERBO: Nesting structure after static trip count upper bound calculation for symbolically bounded loops:
+                            (empty)
+parallelismSelector::VERBO: Initial branch:
+                            FunctionPipelineTopLevel: Maybe
+                            (empty)
+parallelismSelector::VERBO: Initial branch after first round of constraints:
+                            FunctionPipelineTopLevel: Maybe
+                            (empty)
+parallelismSelector::VERBO: Nesting structure after user pragma constraints:
+                            (empty)
+parallelismSelector::VERBO: Initial branch after applying user pragma constraints:
+                            FunctionPipelineTopLevel: Maybe
+                            (empty)
+parallelismSelector::VERBO: Initial branch after applying Xilinx constraints:
+                            FunctionPipelineTopLevel: Maybe
+                            (empty)
+parallelismSelector::VERBO: DataflowConstrainer: Constraining Func/Loop with Id 233
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=57
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=58
+parallelismSelector::VERBO: DataflowConstrainer: No VarIds in Loop/Func to be constrained
+parallelismSelector::VERBO: Initial branch after applying dataflow constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Removing reshape options from the design space because optimizing reshape is disabled
+                            
+parallelismSelector::VERBO: Initial branch after applying heuristic constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Initial branch after applying second round of Xilinx constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Initial branch after performance pragma constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Initial branch after PerfEst evaluation constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Initial constrained branch:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: HPE - Calculating latency and area for design space...
+                            Setting Space: FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Calculating latency for top level hw function: key_work
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(3 F=234) (60->58)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 60 is mapped to the object with value: 58
+                            
+parallelismSelector::VERBO: Analyzing Function "Outline_T3_F233_R2_Switch" (FunctionId 234):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T3_F233_R2_Switch
+parallelismSelector::VERBO:          - EndCycles: NodeBlock -> {1: 2}
+parallelismSelector::VERBO:          - EndCycles: sw.bb -> {1: 3}
+parallelismSelector::VERBO:          - EndCycles: sw.epilog -> {1: 3}
+parallelismSelector::VERBO:          - EndCycles: LeafBlock -> {1: 2}
+parallelismSelector::VERBO:          - EndCycles: sw.bb6 -> {1: 3}
+parallelismSelector::VERBO:          - EndCycles: NewDefault -> {1: 3}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: sw.bb4 -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: NodeBlock, sw.bb, sw.epilog, LeafBlock, sw.bb6, NewDefault, newFuncRoot, sw.bb4
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "key_work" (FunctionId 233):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _Z8key_work7ap_uintILi2EEPS0_
+parallelismSelector::VERBO:          - EndCycles: sw.epilog_iso2 -> {1: 5}
+parallelismSelector::VERBO:          - EndCycles: codeRepl -> {1: 5}
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 1}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 5}
+parallelismSelector::VERBO:        - Critical path: sw.epilog_iso2, codeRepl, entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Filling in latencies and intervals per loop...
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: _Z8key_work7ap_uintILi2EEPS0_ : 233
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(3 F=234) (60->58)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 60 is mapped to the object with value: 58
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T3_F233_R2_Switch : 234
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 6 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 6 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: Is valid space because UsedArea.Max <= GlobalConstr.AreaConstr
+parallelismSelector::VERBO: Initial constrained branch with estimates:
+                            FunctionPipelineTopLevel: No
+                            Id: 0 contains valid solution: --, min-max latency/interval:  lat 5 intv 6, min-max area:  LUTs: 6 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: Initial FPGA area occupied (min): Area -- (LUTs: 6, FFs: 0, DSPs: 0, BRAMs: 0, URAMs: 0)
+parallelismSelector::VERBO: Initial FPGA area occupied (max): Area -- (LUTs: 6, FFs: 0, DSPs: 0, BRAMs: 0, URAMs: 0)
+parallelismSelector::VERBO: HPE - Calculating latency and area for design space...
+                            Setting Space: FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Calculating latency for top level hw function: key_work
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(3 F=234) (60->58)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 60 is mapped to the object with value: 58
+                            
+parallelismSelector::VERBO: Analyzing Function "Outline_T3_F233_R2_Switch" (FunctionId 234):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T3_F233_R2_Switch
+parallelismSelector::VERBO:          - EndCycles: NodeBlock -> {1: 2}
+parallelismSelector::VERBO:          - EndCycles: sw.bb -> {1: 3}
+parallelismSelector::VERBO:          - EndCycles: sw.epilog -> {1: 3}
+parallelismSelector::VERBO:          - EndCycles: LeafBlock -> {1: 2}
+parallelismSelector::VERBO:          - EndCycles: sw.bb6 -> {1: 3}
+parallelismSelector::VERBO:          - EndCycles: NewDefault -> {1: 3}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: sw.bb4 -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: NodeBlock, sw.bb, sw.epilog, LeafBlock, sw.bb6, NewDefault, newFuncRoot, sw.bb4
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "key_work" (FunctionId 233):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _Z8key_work7ap_uintILi2EEPS0_
+parallelismSelector::VERBO:          - EndCycles: sw.epilog_iso2 -> {1: 5}
+parallelismSelector::VERBO:          - EndCycles: codeRepl -> {1: 5}
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 1}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 5}
+parallelismSelector::VERBO:        - Critical path: sw.epilog_iso2, codeRepl, entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Filling in latencies and intervals per loop...
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: _Z8key_work7ap_uintILi2EEPS0_ : 233
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(3 F=234) (60->58)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 60 is mapped to the object with value: 58
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T3_F233_R2_Switch : 234
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 6 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 6 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: Estimated metrics for the application:
+parallelismSelector::VERBO: Function with Id 233:
+parallelismSelector::VERBO:     Interval: 6 - 6
+                                Latency: 5 - 5
+parallelismSelector::VERBO: Function with Id 234:
+parallelismSelector::VERBO:     Interval: 4 - 4
+                                Latency: 3 - 3

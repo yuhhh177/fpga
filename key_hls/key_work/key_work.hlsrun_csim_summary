@@ -1,0 +1,159 @@
+<ENTRY>
+{
+ "thisFile": "D:/fpgaproject\\key\\key_hls\\key_work\\key_work.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "09/18/25 16:34:45",
+ "timestampMillis": "1758184485271",
+ "buildStep": {
+  "cmdId": "452c8984-9cdb-4d83-9532-7633bc77f7dc",
+  "name": "vitis-run",
+  "logFile": "D:/fpgaproject\\key\\key_hls\\key_work\\logs\\key_work.steps.log",
+  "commandLine": "D:/amd/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config D:\\fpgaproject\\key\\key_hls\\key_work\\hls-debug.cfg --config D:\\fpgaproject\\key\\key_hls\\hls_config.cfg --work_dir key_work ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "D:\\fpgaproject\\key\\key_hls\\key_work\\hls-debug.cfg",
+   "--config",
+   "D:\\fpgaproject\\key\\key_hls\\hls_config.cfg",
+   "--work_dir",
+   "key_work"
+  ],
+  "iniFiles": [],
+  "cwd": "D:\\fpgaproject\\key\\key_hls"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "09/18/25 16:34:45",
+ "timestampMillis": "1758184485272",
+ "status": {
+  "cmdId": "452c8984-9cdb-4d83-9532-7633bc77f7dc",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "09/18/25 16:34:54",
+ "timestampMillis": "1758184494882",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "key_work",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "D:/fpgaproject\\key\\key_hls\\key.cpp",
+     "D:/fpgaproject\\key\\key_hls\\key.h"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "09/18/25 16:34:54",
+ "timestampMillis": "1758184494884",
+ "buildStep": {
+  "cmdId": "32eb1047-747c-492a-8ede-0e18698ce4ff",
+  "name": "",
+  "logFile": "D:/fpgaproject\\key\\key_hls\\key_work\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "D:\\fpgaproject\\key\\key_hls"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "09/18/25 16:34:54",
+ "timestampMillis": "1758184494885",
+ "status": {
+  "cmdId": "32eb1047-747c-492a-8ede-0e18698ce4ff",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "09/18/25 16:35:03",
+ "timestampMillis": "1758184503027",
+ "status": {
+  "cmdId": "32eb1047-747c-492a-8ede-0e18698ce4ff",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "09/18/25 16:35:03",
+ "timestampMillis": "1758184503210",
+ "status": {
+  "cmdId": "452c8984-9cdb-4d83-9532-7633bc77f7dc",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "09/18/25 16:35:03",
+ "timestampMillis": "1758184503211",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "09/18/25 16:35:03",
+ "timestampMillis": "1758184503211",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
